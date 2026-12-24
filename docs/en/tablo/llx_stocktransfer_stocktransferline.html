@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_stocktransfer_stocktransferline table: Lines of a stock transfer | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_stocktransfer_stocktransferline: Lines of a stock transfer. Descriptions and types of its 11 fields: rowid, amount, qty, fk_warehouse_source, fk_warehouse_destination, fk_stocktransfer.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_stocktransfer_stocktransferline.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_stocktransfer_stocktransferline.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_stocktransfer_stocktransferline.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_stocktransfer_stocktransferline", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_stocktransfer_stocktransferline.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m2">Stock and Warehouses</a></nav>
+<h1><code>llx_stocktransfer_stocktransferline</code> table</h1>
+<p>Lines of a stock transfer. Part of the Stock and Warehouses module in the Dolibarr database.</p>
+<p class="not">Extra fields are in <code>llx_stocktransfer_stocktransferline_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>amount</code></td><td>Amount</td><td>double</td></tr>
+<tr><td><code>qty</code></td><td>Quantity</td><td>real</td></tr>
+<tr><td><code>fk_warehouse_source</code></td><td>Source warehouse</td><td>integer</td></tr>
+<tr><td><code>fk_warehouse_destination</code></td><td>Destination warehouse</td><td>integer</td></tr>
+<tr><td><code>fk_stocktransfer</code></td><td>Stock transfer</td><td>integer</td></tr>
+<tr><td><code>fk_product</code></td><td>Product</td><td>integer</td></tr>
+<tr><td><code>batch</code></td><td>Lot or serial number</td><td>varchar (128)</td></tr>
+<tr><td><code>pmp</code></td><td>Weighted average cost</td><td>double</td></tr>
+<tr><td><code>rang</code></td><td>Line position</td><td>integer</td></tr>
+<tr><td><code>fk_parent_line</code></td><td>Parent line</td><td>integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_warehouse_source</code></td><td><a href="llx_entrepot.html"><code>llx_entrepot</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_warehouse_destination</code></td><td><a href="llx_entrepot.html"><code>llx_entrepot</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_stocktransfer</code></td><td><a href="llx_stocktransfer_stocktransfer.html"><code>llx_stocktransfer_stocktransfer</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_product</code></td><td><a href="llx_product.html"><code>llx_product</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/03-stok.md#llx_stocktransfer_stocktransferline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_stocktransfer_stocktransferline.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

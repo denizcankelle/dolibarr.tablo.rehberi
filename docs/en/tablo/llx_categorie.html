@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_categorie table: Tags and categories | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_categorie: Tags and categories. Descriptions and types of its 17 fields: rowid, entity, fk_parent, label, ref_ext, type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_categorie.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_categorie.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_categorie.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_categorie", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_categorie.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m17">Categories and Links</a></nav>
+<h1><code>llx_categorie</code> table</h1>
+<p>Tags and categories. Part of the Categories and Links module in the Dolibarr database.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>entity</code></td><td>Company number (multi-company use)</td><td>integer</td></tr>
+<tr><td><code>fk_parent</code></td><td>Number of the parent record</td><td>integer</td></tr>
+<tr><td><code>label</code></td><td>Name</td><td>varchar (180)</td></tr>
+<tr><td><code>ref_ext</code></td><td>Reference in an external system</td><td>varchar (255)</td></tr>
+<tr><td><code>type</code></td><td>Category type (0 product, 1 vendor, 2 customer, 3 member, 4 contact, 5 bank account, 6 project, 7 user)</td><td>integer</td></tr>
+<tr><td><code>description</code></td><td>Description</td><td>text</td></tr>
+<tr><td><code>color</code></td><td>Colour</td><td>varchar (8)</td></tr>
+<tr><td><code>fk_soc</code></td><td>Third party</td><td>integer</td></tr>
+<tr><td><code>extraparams</code></td><td>Extra parameters (JSON)</td><td>varchar (255)</td></tr>
+<tr><td><code>date_creation</code></td><td>Creation time</td><td>datetime</td></tr>
+<tr><td><code>fk_user_creat</code></td><td>User who created the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>User who last changed the record</td><td>integer</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>visible</code></td><td>Is visible?</td><td>tinyint</td></tr>
+<tr><td><code>position</code></td><td>Position</td><td>integer</td></tr>
+<tr><td><code>import_key</code></td><td>Import ID</td><td>varchar (14)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_soc</code></td><td><a href="llx_societe.html"><code>llx_societe</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_creat</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="llx_categorie_lang.html"><code>llx_categorie_lang</code></a>, <a href="llx_categorie_product.html"><code>llx_categorie_product</code></a>, <a href="llx_categorie_societe.html"><code>llx_categorie_societe</code></a>, <a href="llx_categorie_fournisseur.html"><code>llx_categorie_fournisseur</code></a>, <a href="llx_categorie_contact.html"><code>llx_categorie_contact</code></a>, <a href="llx_categorie_member.html"><code>llx_categorie_member</code></a>, <a href="llx_categorie_project.html"><code>llx_categorie_project</code></a>, <a href="llx_categorie_user.html"><code>llx_categorie_user</code></a>, <a href="llx_categorie_account.html"><code>llx_categorie_account</code></a>, <a href="llx_categorie_warehouse.html"><code>llx_categorie_warehouse</code></a>, <a href="llx_categorie_actioncomm.html"><code>llx_categorie_actioncomm</code></a>, <a href="llx_categorie_ticket.html"><code>llx_categorie_ticket</code></a>, <a href="llx_categorie_order.html"><code>llx_categorie_order</code></a>, <a href="llx_categorie_invoice.html"><code>llx_categorie_invoice</code></a>, <a href="llx_categorie_supplier_order.html"><code>llx_categorie_supplier_order</code></a>, <a href="llx_categorie_supplier_invoice.html"><code>llx_categorie_supplier_invoice</code></a>, <a href="llx_categorie_website_page.html"><code>llx_categorie_website_page</code></a>, <a href="llx_categorie_knowledgemanagement.html"><code>llx_categorie_knowledgemanagement</code></a>, <a href="llx_element_categorie.html"><code>llx_element_categorie</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/18-kategori.md#llx_categorie">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_categorie.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

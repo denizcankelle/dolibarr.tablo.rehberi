@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_product_price tablosu: Ürün satış fiyatı geçmişi | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_product_price tablosu: Ürün satış fiyatı geçmişi. 29 alanın Türkçe açıklaması ve tipi: rowid, entity, tms, fk_product, date_price, price_level.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_product_price.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_product_price.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_product_price.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_product_price", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_product_price.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m1">Ürün ve Hizmetler</a></nav>
+<h1><code>llx_product_price</code> tablosu</h1>
+<p>Ürün satış fiyatı geçmişi. Dolibarr veritabanında, Ürün ve Hizmetler modülünde yer alır.</p>
+<p class="not">Ek alanlar <code>llx_product_price_extrafields</code> tablosundadır; <code>fk_object = rowid</code> ile bağlanır.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>integer</td></tr>
+<tr><td><code>entity</code></td><td>Şirket numarası (çok şirketli kullanımda)</td><td>integer</td></tr>
+<tr><td><code>tms</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>fk_product</code></td><td>Ürün</td><td>integer</td></tr>
+<tr><td><code>date_price</code></td><td>Fiyatın geçerlilik tarihi</td><td>datetime</td></tr>
+<tr><td><code>price_level</code></td><td>Fiyat seviyesi</td><td>smallint</td></tr>
+<tr><td><code>price</code></td><td>Fiyat</td><td>double (24,8)</td></tr>
+<tr><td><code>price_ttc</code></td><td>KDV dahil fiyat</td><td>double (24,8)</td></tr>
+<tr><td><code>price_min</code></td><td>En düşük satış fiyatı (KDV hariç)</td><td>double (24,8)</td></tr>
+<tr><td><code>price_min_ttc</code></td><td>En düşük satış fiyatı (KDV dahil)</td><td>double (24,8)</td></tr>
+<tr><td><code>price_base_type</code></td><td>Fiyatın esası (<code>HT</code> KDV hariç, <code>TTC</code> KDV dahil)</td><td>varchar (3)</td></tr>
+<tr><td><code>default_vat_code</code></td><td>Varsayılan KDV kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>tva_tx</code></td><td>KDV oranı</td><td>double (7,4)</td></tr>
+<tr><td><code>recuperableonly</code></td><td>Fransa&#x27;ya özgü KDV işareti</td><td>integer</td></tr>
+<tr><td><code>localtax1_tx</code></td><td>Yerel vergi 1 oranı</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax1_type</code></td><td>Yerel vergi 1 türü</td><td>varchar (10)</td></tr>
+<tr><td><code>localtax2_tx</code></td><td>Yerel vergi 2 oranı</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax2_type</code></td><td>Yerel vergi 2 türü</td><td>varchar (10)</td></tr>
+<tr><td><code>fk_user_author</code></td><td>Kaydı açan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>price_label</code></td><td>Fiyat etiketi</td><td>varchar (255)</td></tr>
+<tr><td><code>tosell</code></td><td>Satışta mı?</td><td>tinyint</td></tr>
+<tr><td><code>price_by_qty</code></td><td>Miktara göre fiyat var mı?</td><td>integer</td></tr>
+<tr><td><code>fk_price_expression</code></td><td>Fiyat formülü</td><td>integer</td></tr>
+<tr><td><code>import_key</code></td><td>İçe aktarma kimliği</td><td>varchar (14)</td></tr>
+<tr><td><code>fk_multicurrency</code></td><td>Para birimi</td><td>integer</td></tr>
+<tr><td><code>multicurrency_code</code></td><td>Belgenin para birimi</td><td>varchar (3)</td></tr>
+<tr><td><code>multicurrency_tx</code></td><td>Belge anındaki kur</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_price</code></td><td>Fiyat (dövizli)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_price_ttc</code></td><td>KDV dahil fiyat (dövizli)</td><td>double (24,8)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fk_product</code></td><td><a href="llx_product.html"><code>llx_product</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_author</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_price_expression</code></td><td><a href="llx_c_price_expression.html"><code>llx_c_price_expression</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_multicurrency</code></td><td><a href="llx_multicurrency.html"><code>llx_multicurrency</code></a></td><td>rowid ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="llx_product_price_by_qty.html"><code>llx_product_price_by_qty</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/02-urun.md#llx_product_price">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_product_price.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

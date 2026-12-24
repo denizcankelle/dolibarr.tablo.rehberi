@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_asset_depreciation_options_economic tablosu: Ekonomik amortisman ayarları | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_asset_depreciation_options_economic tablosu: Ekonomik amortisman ayarları. 13 alanın Türkçe açıklaması ve tipi: rowid, fk_asset, fk_asset_model, depreciation_type, accelerated_depreciation_option, degressive_coefficient.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_asset_depreciation_options_economic.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_asset_depreciation_options_economic.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_asset_depreciation_options_economic.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_asset_depreciation_options_economic", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_asset_depreciation_options_economic.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m10">Duran Varlık</a></nav>
+<h1><code>llx_asset_depreciation_options_economic</code> tablosu</h1>
+<p>Ekonomik amortisman ayarları. Dolibarr veritabanında, Duran Varlık modülünde yer alır.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>integer</td></tr>
+<tr><td><code>fk_asset</code></td><td>Duran varlık</td><td>integer</td></tr>
+<tr><td><code>fk_asset_model</code></td><td>Varlık modeli</td><td>integer</td></tr>
+<tr><td><code>depreciation_type</code></td><td>Amortisman yöntemi (0 normal, 1 azalan, 2 istisnai)</td><td>smallint</td></tr>
+<tr><td><code>accelerated_depreciation_option</code></td><td>Hızlandırılmış amortisman var mı?</td><td>boolean</td></tr>
+<tr><td><code>degressive_coefficient</code></td><td>Azalan bakiyeler katsayısı</td><td>double (24,8)</td></tr>
+<tr><td><code>duration</code></td><td>Hizmet süresi</td><td>smallint</td></tr>
+<tr><td><code>duration_type</code></td><td>Süre birimi (0 yıl, 1 ay, 2 gün)</td><td>smallint</td></tr>
+<tr><td><code>amount_base_depreciation_ht</code></td><td>Amortismana esas tutar</td><td>double (24,8)</td></tr>
+<tr><td><code>amount_base_deductible_ht</code></td><td>İndirilebilir en yüksek tutar</td><td>double (24,8)</td></tr>
+<tr><td><code>total_amount_last_depreciation_ht</code></td><td>Önceki amortismanların toplamı</td><td>double (24,8)</td></tr>
+<tr><td><code>tms</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>Son değiştiren kullanıcı</td><td>integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fk_asset</code></td><td><a href="llx_asset.html"><code>llx_asset</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_asset_model</code></td><td><a href="llx_asset_model.html"><code>llx_asset_model</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/11-varlik.md#llx_asset_depreciation_options_economic">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_asset_depreciation_options_economic.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

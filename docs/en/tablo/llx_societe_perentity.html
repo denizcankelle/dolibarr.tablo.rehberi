@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_societe_perentity table: Ledger accounts of a third party by company | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_societe_perentity: Ledger accounts of a third party by company. Descriptions and types of its 15 fields: rowid, fk_soc, entity, accountancy_code_customer_general, accountancy_code_customer, accountancy_code_supplier_general.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_societe_perentity.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_societe_perentity.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_societe_perentity.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_societe_perentity", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_societe_perentity.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m0">Third Parties and Contacts</a></nav>
+<h1><code>llx_societe_perentity</code> table</h1>
+<p>Ledger accounts of a third party by company. Part of the Third Parties and Contacts module in the Dolibarr database.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>fk_soc</code></td><td>Third party</td><td>integer</td></tr>
+<tr><td><code>entity</code></td><td>Company number (multi-company use)</td><td>integer</td></tr>
+<tr><td><code>accountancy_code_customer_general</code></td><td>Customer general ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>accountancy_code_customer</code></td><td>Customer ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>accountancy_code_supplier_general</code></td><td>Vendor general ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>accountancy_code_supplier</code></td><td>Vendor ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>accountancy_code_sell</code></td><td>Sales ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>accountancy_code_buy</code></td><td>Purchase ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>vat_reverse_charge</code></td><td>Reverse charge VAT?</td><td>tinyint</td></tr>
+<tr><td><code>fk_account</code></td><td>Bank account</td><td>integer</td></tr>
+<tr><td><code>mode_reglement</code></td><td>Customer payment method</td><td>integer</td></tr>
+<tr><td><code>cond_reglement</code></td><td>Customer payment term</td><td>tinyint</td></tr>
+<tr><td><code>mode_reglement_supplier</code></td><td>Vendor payment method</td><td>tinyint</td></tr>
+<tr><td><code>cond_reglement_supplier</code></td><td>Vendor payment term</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_soc</code></td><td><a href="llx_societe.html"><code>llx_societe</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_account</code></td><td><a href="llx_bank_account.html"><code>llx_bank_account</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/01-cari.md#llx_societe_perentity">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_societe_perentity.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

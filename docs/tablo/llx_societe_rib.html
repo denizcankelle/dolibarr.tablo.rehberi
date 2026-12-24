@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_societe_rib tablosu: Carinin banka hesapları ve kartları | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_societe_rib tablosu: Carinin banka hesapları ve kartları. 42 alanın Türkçe açıklaması ve tipi: rowid, entity, type, label, fk_soc, datec.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_societe_rib.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_societe_rib.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_societe_rib.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_societe_rib", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_societe_rib.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m0">Cari Hesaplar ve Kişiler</a></nav>
+<h1><code>llx_societe_rib</code> tablosu</h1>
+<p>Carinin banka hesapları ve kartları. Dolibarr veritabanında, Cari Hesaplar ve Kişiler modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>integer</td></tr>
+<tr><td><code>entity</code></td><td>Şirket numarası (çok şirketli kullanımda)</td><td>integer</td></tr>
+<tr><td><code>type</code></td><td>Tür</td><td>varchar (32)</td></tr>
+<tr><td><code>label</code></td><td>Ad</td><td>varchar (180)</td></tr>
+<tr><td><code>fk_soc</code></td><td>Cari</td><td>integer</td></tr>
+<tr><td><code>datec</code></td><td>Kayıt zamanı</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>bank</code></td><td>Banka adı</td><td>varchar (255)</td></tr>
+<tr><td><code>code_banque</code></td><td>Banka kodu</td><td>varchar (128)</td></tr>
+<tr><td><code>code_guichet</code></td><td>Şube kodu</td><td>varchar (6)</td></tr>
+<tr><td><code>number</code></td><td>Numara</td><td>varchar (255)</td></tr>
+<tr><td><code>cle_rib</code></td><td>Hesap kontrol hanesi</td><td>varchar (5)</td></tr>
+<tr><td><code>bic</code></td><td>BIC (SWIFT) kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>iban_prefix</code></td><td>IBAN</td><td>varchar (100)</td></tr>
+<tr><td><code>domiciliation</code></td><td>Banka adresi</td><td>varchar (255)</td></tr>
+<tr><td><code>proprio</code></td><td>Hesap sahibi</td><td>varchar (60)</td></tr>
+<tr><td><code>owner_address</code></td><td>Hesap sahibinin adresi</td><td>varchar (255)</td></tr>
+<tr><td><code>default_rib</code></td><td>Varsayılan hesap mı?</td><td>smallint</td></tr>
+<tr><td><code>state_id</code></td><td>İl veya eyalet</td><td>integer</td></tr>
+<tr><td><code>fk_country</code></td><td>Ülke</td><td>integer</td></tr>
+<tr><td><code>currency_code</code></td><td>Para birimi kodu</td><td>varchar (3)</td></tr>
+<tr><td><code>model_pdf</code></td><td>PDF şablonu</td><td>varchar (255)</td></tr>
+<tr><td><code>last_main_doc</code></td><td>Son oluşturulan belge dosyası</td><td>varchar (255)</td></tr>
+<tr><td><code>rum</code></td><td>Otomatik tahsilat yetki numarası (RUM)</td><td>varchar (32)</td></tr>
+<tr><td><code>date_rum</code></td><td>Yetki tarihi</td><td>date</td></tr>
+<tr><td><code>last_four</code></td><td>Kartın son dört hanesi</td><td>varchar (4)</td></tr>
+<tr><td><code>card_type</code></td><td>Kart tipi</td><td>varchar (255)</td></tr>
+<tr><td><code>exp_date_month</code></td><td>Kartın son kullanma ayı</td><td>integer</td></tr>
+<tr><td><code>exp_date_year</code></td><td>Kartın son kullanma yılı</td><td>integer</td></tr>
+<tr><td><code>country_code</code></td><td>Ülke kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>approved</code></td><td>Onaylı mı?</td><td>integer</td></tr>
+<tr><td><code>email</code></td><td>E-posta</td><td>varchar (255)</td></tr>
+<tr><td><code>ending_date</code></td><td>Bitiş tarihi</td><td>date</td></tr>
+<tr><td><code>starting_date</code></td><td>Başlangıç tarihi</td><td>date</td></tr>
+<tr><td><code>ext_payment_site</code></td><td>Dış ödeme sistemi</td><td>varchar (128)</td></tr>
+<tr><td><code>extraparams</code></td><td>Ek parametreler (JSON)</td><td>varchar (255)</td></tr>
+<tr><td><code>date_signature</code></td><td>İmza tarihi</td><td>datetime</td></tr>
+<tr><td><code>online_sign_ip</code></td><td>Çevrim içi imzanın IP adresi</td><td>varchar (48)</td></tr>
+<tr><td><code>online_sign_name</code></td><td>Çevrim içi imzalayanın adı</td><td>varchar (64)</td></tr>
+<tr><td><code>comment</code></td><td>Yorum</td><td>varchar (255)</td></tr>
+<tr><td><code>status</code></td><td>Durum</td><td>integer</td></tr>
+<tr><td><code>import_key</code></td><td>İçe aktarma kimliği</td><td>varchar (14)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fk_soc</code></td><td><a href="llx_societe.html"><code>llx_societe</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>state_id</code></td><td><a href="llx_c_departements.html"><code>llx_c_departements</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_country</code></td><td><a href="llx_c_country.html"><code>llx_c_country</code></a></td><td>rowid ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="llx_facture.html"><code>llx_facture</code></a>, <a href="llx_facture_rec.html"><code>llx_facture_rec</code></a>, <a href="llx_prelevement_demande.html"><code>llx_prelevement_demande</code></a>, <a href="llx_facture_fourn.html"><code>llx_facture_fourn</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/01-cari.md#llx_societe_rib">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_societe_rib.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_actioncomm table: Agenda events and communication history | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_actioncomm: Agenda events and communication history. Descriptions and types of its 45 fields: id, ref, ref_ext, entity, datep, datep2.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_actioncomm.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_actioncomm.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_actioncomm.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_actioncomm", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_actioncomm.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m14">Agenda and Communication</a></nav>
+<h1><code>llx_actioncomm</code> table</h1>
+<p>Agenda events and communication history. Part of the Agenda and Communication module in the Dolibarr database.</p>
+<p class="not">Extra fields are in <code>llx_actioncomm_extrafields</code>; join with <code>fk_object = id</code>.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>id</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>id</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>ref</code></td><td>Reference number</td><td>varchar (30)</td></tr>
+<tr><td><code>ref_ext</code></td><td>Reference in an external system</td><td>varchar (255)</td></tr>
+<tr><td><code>entity</code></td><td>Company number (multi-company use)</td><td>integer</td></tr>
+<tr><td><code>datep</code></td><td>Start time</td><td>datetime</td></tr>
+<tr><td><code>datep2</code></td><td>End time</td><td>datetime</td></tr>
+<tr><td><code>fk_action</code></td><td>Event type number</td><td>integer</td></tr>
+<tr><td><code>code</code></td><td>Code</td><td>varchar (50)</td></tr>
+<tr><td><code>datec</code></td><td>Creation time</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>fk_user_author</code></td><td>User who created the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_mod</code></td><td>User who last changed the record</td><td>integer</td></tr>
+<tr><td><code>fk_project</code></td><td>Project</td><td>integer</td></tr>
+<tr><td><code>fk_task</code></td><td>Task</td><td>integer</td></tr>
+<tr><td><code>fk_soc</code></td><td>Third party</td><td>integer</td></tr>
+<tr><td><code>fk_contact</code></td><td>Contact</td><td>integer</td></tr>
+<tr><td><code>fk_parent</code></td><td>Number of the parent record</td><td>integer</td></tr>
+<tr><td><code>fk_user_action</code></td><td>User in charge of the event</td><td>integer</td></tr>
+<tr><td><code>transparency</code></td><td>Show as busy?</td><td>integer</td></tr>
+<tr><td><code>priority</code></td><td>Priority</td><td>smallint</td></tr>
+<tr><td><code>visibility</code></td><td>Visibility</td><td>varchar (12)</td></tr>
+<tr><td><code>fulldayevent</code></td><td>Is it an all-day event?</td><td>smallint</td></tr>
+<tr><td><code>percent</code></td><td>Completion percentage</td><td>smallint</td></tr>
+<tr><td><code>location</code></td><td>Location</td><td>varchar (128)</td></tr>
+<tr><td><code>durationp</code></td><td>Duration</td><td>real</td></tr>
+<tr><td><code>label</code></td><td>Name</td><td>varchar (255)</td></tr>
+<tr><td><code>note</code></td><td>Note</td><td>mediumtext</td></tr>
+<tr><td><code>calling_duration</code></td><td>Call duration</td><td>integer</td></tr>
+<tr><td><code>email_subject</code></td><td>E-mail subject</td><td>varchar (255)</td></tr>
+<tr><td><code>email_msgid</code></td><td>E-mail message ID</td><td>varchar (255)</td></tr>
+<tr><td><code>email_from</code></td><td>Sender e-mail</td><td>varchar (255)</td></tr>
+<tr><td><code>email_to</code></td><td>Recipient e-mail</td><td>varchar (255)</td></tr>
+<tr><td><code>email_tocc</code></td><td>CC recipients</td><td>varchar (255)</td></tr>
+<tr><td><code>email_tobcc</code></td><td>BCC recipients</td><td>varchar (255)</td></tr>
+<tr><td><code>recurid</code></td><td>Recurring event ID</td><td>varchar (128)</td></tr>
+<tr><td><code>recurrule</code></td><td>Recurrence rule</td><td>varchar (128)</td></tr>
+<tr><td><code>recurdateend</code></td><td>End of the recurrence</td><td>datetime</td></tr>
+<tr><td><code>status</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>max_participants</code></td><td>Maximum attendees</td><td>integer</td></tr>
+<tr><td><code>fk_element</code></td><td>Number of the linked record</td><td>integer</td></tr>
+<tr><td><code>elementtype</code></td><td>Type of the linked record</td><td>varchar (255)</td></tr>
+<tr><td><code>ip</code></td><td>IP address</td><td>varchar (250)</td></tr>
+<tr><td><code>fk_bookcal_calendar</code></td><td>Booking calendar</td><td>integer</td></tr>
+<tr><td><code>import_key</code></td><td>Import ID</td><td>varchar (14)</td></tr>
+<tr><td><code>extraparams</code></td><td>Extra parameters (JSON)</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_action</code></td><td><a href="llx_c_actioncomm.html"><code>llx_c_actioncomm</code></a></td><td>matches id</td></tr>
+<tr><td><code>fk_user_author</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_mod</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_project</code></td><td><a href="llx_projet.html"><code>llx_projet</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_task</code></td><td><a href="llx_projet_task.html"><code>llx_projet_task</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_soc</code></td><td><a href="llx_societe.html"><code>llx_societe</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_contact</code></td><td><a href="llx_socpeople.html"><code>llx_socpeople</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_action</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_bookcal_calendar</code></td><td><a href="llx_bookcal_calendar.html"><code>llx_bookcal_calendar</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="llx_actioncomm_reminder.html"><code>llx_actioncomm_reminder</code></a>, <a href="llx_actioncomm_resources.html"><code>llx_actioncomm_resources</code></a>, <a href="llx_eventorganization_conferenceorboothattendee.html"><code>llx_eventorganization_conferenceorboothattendee</code></a>, <a href="llx_categorie_actioncomm.html"><code>llx_categorie_actioncomm</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/15-ajanda.md#llx_actioncomm">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_actioncomm.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

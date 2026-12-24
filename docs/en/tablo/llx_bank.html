@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_bank table: Bank and cash movements | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_bank: Bank and cash movements. Descriptions and types of its 25 fields: rowid, datec, tms, datev, dateo, amount.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_bank.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_bank.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_bank.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_bank", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_bank.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m7">Bank and Cash</a></nav>
+<h1><code>llx_bank</code> table</h1>
+<p>Bank and cash movements. Part of the Bank and Cash module in the Dolibarr database.</p>
+<p class="not">Extra fields are in <code>llx_bank_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>datec</code></td><td>Creation time</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>datev</code></td><td>Value date</td><td>date</td></tr>
+<tr><td><code>dateo</code></td><td>Operation date</td><td>date</td></tr>
+<tr><td><code>amount</code></td><td>Amount</td><td>double (24,8)</td></tr>
+<tr><td><code>amount_main_currency</code></td><td>Amount in the main currency</td><td>double (24,8)</td></tr>
+<tr><td><code>label</code></td><td>Name</td><td>varchar (255)</td></tr>
+<tr><td><code>fk_account</code></td><td>Bank account</td><td>integer</td></tr>
+<tr><td><code>fk_user_author</code></td><td>User who created the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_rappro</code></td><td>User who reconciled it</td><td>integer</td></tr>
+<tr><td><code>fk_type</code></td><td>Type code</td><td>varchar (6)</td></tr>
+<tr><td><code>num_releve</code></td><td>Statement number</td><td>varchar (50)</td></tr>
+<tr><td><code>num_chq</code></td><td>Cheque or transfer number</td><td>varchar (50)</td></tr>
+<tr><td><code>numero_compte</code></td><td>Ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>rappro</code></td><td>Is it reconciled?</td><td>tinyint</td></tr>
+<tr><td><code>note</code></td><td>Note</td><td>text</td></tr>
+<tr><td><code>fk_bordereau</code></td><td>Cheque deposit slip</td><td>integer</td></tr>
+<tr><td><code>position</code></td><td>Position</td><td>integer</td></tr>
+<tr><td><code>banque</code></td><td>Bank name</td><td>varchar (255)</td></tr>
+<tr><td><code>emetteur</code></td><td>Issuer of the cheque</td><td>varchar (255)</td></tr>
+<tr><td><code>author</code></td><td>Author</td><td>varchar (40)</td></tr>
+<tr><td><code>origin_id</code></td><td>Number of the source record</td><td>integer</td></tr>
+<tr><td><code>origin_type</code></td><td>Type of the source record</td><td>varchar (64)</td></tr>
+<tr><td><code>import_key</code></td><td>Import ID</td><td>varchar (14)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_account</code></td><td><a href="llx_bank_account.html"><code>llx_bank_account</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_author</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_rappro</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_bordereau</code></td><td><a href="llx_bordereau_cheque.html"><code>llx_bordereau_cheque</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="llx_paiement.html"><code>llx_paiement</code></a>, <a href="llx_paiementfourn.html"><code>llx_paiementfourn</code></a>, <a href="llx_bank_url.html"><code>llx_bank_url</code></a>, <a href="llx_payment_various.html"><code>llx_payment_various</code></a>, <a href="llx_payment_vat.html"><code>llx_payment_vat</code></a>, <a href="llx_localtax.html"><code>llx_localtax</code></a>, <a href="llx_paiementcharge.html"><code>llx_paiementcharge</code></a>, <a href="llx_payment_expensereport.html"><code>llx_payment_expensereport</code></a>, <a href="llx_loan.html"><code>llx_loan</code></a>, <a href="llx_loan_schedule.html"><code>llx_loan_schedule</code></a>, <a href="llx_payment_loan.html"><code>llx_payment_loan</code></a>, <a href="llx_payment_donation.html"><code>llx_payment_donation</code></a>, <a href="llx_salary.html"><code>llx_salary</code></a>, <a href="llx_payment_salary.html"><code>llx_payment_salary</code></a>, <a href="llx_subscription.html"><code>llx_subscription</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/08-banka.md#llx_bank">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_bank.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

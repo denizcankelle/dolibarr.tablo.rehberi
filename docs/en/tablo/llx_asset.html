@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_asset table: Assets | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_asset: Assets. Descriptions and types of its 32 fields: rowid, ref, entity, label, fk_asset_model, reversal_amount_ht.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_asset.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_asset.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_asset.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_asset", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_asset.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m10">Fixed Assets</a></nav>
+<h1><code>llx_asset</code> table</h1>
+<p>Assets. Part of the Fixed Assets module in the Dolibarr database.</p>
+<p class="not">Extra fields are in <code>llx_asset_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>ref</code></td><td>Reference number</td><td>varchar (128)</td></tr>
+<tr><td><code>entity</code></td><td>Company number (multi-company use)</td><td>integer</td></tr>
+<tr><td><code>label</code></td><td>Name</td><td>varchar (255)</td></tr>
+<tr><td><code>fk_asset_model</code></td><td>Asset model</td><td>integer</td></tr>
+<tr><td><code>reversal_amount_ht</code></td><td>Previous depreciation amount</td><td>double (24,8)</td></tr>
+<tr><td><code>acquisition_value_ht</code></td><td>Acquisition value excluding VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>recovered_vat</code></td><td>Recovered VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>reversal_date</code></td><td>Date previous depreciation was carried from</td><td>date</td></tr>
+<tr><td><code>date_acquisition</code></td><td>Acquisition date</td><td>date</td></tr>
+<tr><td><code>date_start</code></td><td>Start date</td><td>date</td></tr>
+<tr><td><code>qty</code></td><td>Quantity</td><td>real</td></tr>
+<tr><td><code>acquisition_type</code></td><td>Acquisition type (0 new, 1 used)</td><td>smallint</td></tr>
+<tr><td><code>asset_type</code></td><td>Asset type</td><td>smallint</td></tr>
+<tr><td><code>not_depreciated</code></td><td>Is it not depreciated?</td><td>boolean</td></tr>
+<tr><td><code>disposal_date</code></td><td>Disposal date</td><td>date</td></tr>
+<tr><td><code>disposal_amount_ht</code></td><td>Disposal amount excluding VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>fk_disposal_type</code></td><td>Disposal type</td><td>integer</td></tr>
+<tr><td><code>disposal_depreciated</code></td><td>Depreciate up to disposal?</td><td>boolean</td></tr>
+<tr><td><code>disposal_subject_to_vat</code></td><td>Is the disposal subject to VAT?</td><td>boolean</td></tr>
+<tr><td><code>note_public</code></td><td>Public note</td><td>text</td></tr>
+<tr><td><code>note_private</code></td><td>Private note</td><td>text</td></tr>
+<tr><td><code>date_creation</code></td><td>Creation time</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>date_valid</code></td><td>Validation date</td><td>datetime</td></tr>
+<tr><td><code>fk_user_creat</code></td><td>User who created the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>User who last changed the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_valid</code></td><td>User who validated it</td><td>integer</td></tr>
+<tr><td><code>last_main_doc</code></td><td>Last generated document file</td><td>varchar (255)</td></tr>
+<tr><td><code>import_key</code></td><td>Import ID</td><td>varchar (14)</td></tr>
+<tr><td><code>model_pdf</code></td><td>PDF template</td><td>varchar (255)</td></tr>
+<tr><td><code>status</code></td><td>Status</td><td>integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_asset_model</code></td><td><a href="llx_asset_model.html"><code>llx_asset_model</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_disposal_type</code></td><td><a href="llx_c_asset_disposal_type.html"><code>llx_c_asset_disposal_type</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_creat</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_valid</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="llx_asset_depreciation.html"><code>llx_asset_depreciation</code></a>, <a href="llx_asset_depreciation_options_economic.html"><code>llx_asset_depreciation_options_economic</code></a>, <a href="llx_asset_depreciation_options_fiscal.html"><code>llx_asset_depreciation_options_fiscal</code></a>, <a href="llx_asset_accountancy_codes_economic.html"><code>llx_asset_accountancy_codes_economic</code></a>, <a href="llx_asset_accountancy_codes_fiscal.html"><code>llx_asset_accountancy_codes_fiscal</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/11-varlik.md#llx_asset">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_asset.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

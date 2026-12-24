@@ -1,0 +1,13 @@
+Dolibarr Tablo Rehberi
+Copyright 2026 Denizcan Kelle
+
+Bu çalışma Dolibarr'ın resmî dokümanı değildir. Dolibarr Foundation ile bir bağlantısı
+yoktur ve bu kuruluş tarafından onaylanmamıştır.
+
+Tablo adları, sütun adları, tipler, kod değerleri ve ilişkiler aşağıdaki açık kaynaklı
+projenin kurulum dosyalarından okundu. Açıklamalar ve sorgular bu rehber için yazıldı;
+kaynaktan kod, açıklama metni veya çeviri alınmadı:
+
+- Dolibarr/dolibarr, 24.0 dalı (62a6c8c19bae), GNU GPL v3 veya sonrası
+
+Dolibarr, Dolibarr Foundation'ın markasıdır.

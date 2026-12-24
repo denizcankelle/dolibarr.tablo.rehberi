@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_product tablosu: Ürün ve hizmet kartları | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_product tablosu: Ürün ve hizmet kartları. 81 alanın Türkçe açıklaması ve tipi: rowid, ref, entity, ref_ext, datec, tms.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_product.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_product.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_product.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_product", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_product.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m1">Ürün ve Hizmetler</a></nav>
+<h1><code>llx_product</code> tablosu</h1>
+<p>Ürün ve hizmet kartları. Dolibarr veritabanında, Ürün ve Hizmetler modülünde yer alır.</p>
+<p class="not">Ek alanlar <code>llx_product_extrafields</code> tablosundadır; <code>fk_object = rowid</code> ile bağlanır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>integer</td></tr>
+<tr><td><code>ref</code></td><td>Belge veya kayıt numarası</td><td>varchar (128)</td></tr>
+<tr><td><code>entity</code></td><td>Şirket numarası (çok şirketli kullanımda)</td><td>integer</td></tr>
+<tr><td><code>ref_ext</code></td><td>Dış sistemdeki numarası</td><td>varchar (128)</td></tr>
+<tr><td><code>datec</code></td><td>Kayıt zamanı</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>fk_parent</code></td><td>Üst kaydın numarası</td><td>integer</td></tr>
+<tr><td><code>label</code></td><td>Ad</td><td>varchar (255)</td></tr>
+<tr><td><code>description</code></td><td>Açıklama</td><td>text</td></tr>
+<tr><td><code>note_public</code></td><td>Belgede görünen not</td><td>mediumtext</td></tr>
+<tr><td><code>note</code></td><td>Not</td><td>mediumtext</td></tr>
+<tr><td><code>customcode</code></td><td>GTİP numarası</td><td>varchar (32)</td></tr>
+<tr><td><code>fk_country</code></td><td>Ülke</td><td>integer</td></tr>
+<tr><td><code>fk_state</code></td><td>İl veya eyalet</td><td>integer</td></tr>
+<tr><td><code>price</code></td><td>Fiyat</td><td>double (24,8)</td></tr>
+<tr><td><code>price_ttc</code></td><td>KDV dahil fiyat</td><td>double (24,8)</td></tr>
+<tr><td><code>price_min</code></td><td>En düşük satış fiyatı (KDV hariç)</td><td>double (24,8)</td></tr>
+<tr><td><code>price_min_ttc</code></td><td>En düşük satış fiyatı (KDV dahil)</td><td>double (24,8)</td></tr>
+<tr><td><code>price_base_type</code></td><td>Fiyatın esası (<code>HT</code> KDV hariç, <code>TTC</code> KDV dahil)</td><td>varchar (3)</td></tr>
+<tr><td><code>price_label</code></td><td>Fiyat etiketi</td><td>varchar (255)</td></tr>
+<tr><td><code>cost_price</code></td><td>Maliyet fiyatı</td><td>double (24,8)</td></tr>
+<tr><td><code>default_vat_code</code></td><td>Varsayılan KDV kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>tva_tx</code></td><td>KDV oranı</td><td>double (7,4)</td></tr>
+<tr><td><code>recuperableonly</code></td><td>Fransa&#x27;ya özgü KDV işareti</td><td>integer</td></tr>
+<tr><td><code>localtax1_tx</code></td><td>Yerel vergi 1 oranı</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax1_type</code></td><td>Yerel vergi 1 türü</td><td>varchar (10)</td></tr>
+<tr><td><code>localtax2_tx</code></td><td>Yerel vergi 2 oranı</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax2_type</code></td><td>Yerel vergi 2 türü</td><td>varchar (10)</td></tr>
+<tr><td><code>fk_user_author</code></td><td>Kaydı açan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>Son değiştiren kullanıcı</td><td>integer</td></tr>
+<tr><td><code>tosell</code></td><td>Satışta mı?</td><td>tinyint</td></tr>
+<tr><td><code>tobuy</code></td><td>Satın alınıyor mu?</td><td>tinyint</td></tr>
+<tr><td><code>tobatch</code></td><td>Lot veya seri takibi (0 yok, 1 lot, 2 seri)</td><td>tinyint</td></tr>
+<tr><td><code>batch_mask</code></td><td>Lot veya seri numarası kalıbı</td><td>varchar (32)</td></tr>
+<tr><td><code>fk_product_type</code></td><td>Tür (0 ürün, 1 hizmet)</td><td>integer</td></tr>
+<tr><td><code>duration</code></td><td>Hizmet süresi</td><td>varchar (6)</td></tr>
+<tr><td><code>seuil_stock_alerte</code></td><td>Uyarı verilecek stok</td><td>float</td></tr>
+<tr><td><code>url</code></td><td>Web adresi</td><td>varchar (255)</td></tr>
+<tr><td><code>barcode</code></td><td>Barkod</td><td>varchar (180)</td></tr>
+<tr><td><code>fk_barcode_type</code></td><td>Barkod tipi</td><td>integer</td></tr>
+<tr><td><code>accountancy_code_sell</code></td><td>Satış muhasebe hesabı</td><td>varchar (32)</td></tr>
+<tr><td><code>accountancy_code_sell_intra</code></td><td>AB içi satış muhasebe hesabı</td><td>varchar (32)</td></tr>
+<tr><td><code>accountancy_code_sell_export</code></td><td>İhracat muhasebe hesabı</td><td>varchar (32)</td></tr>
+<tr><td><code>accountancy_code_buy</code></td><td>Alış muhasebe hesabı</td><td>varchar (32)</td></tr>
+<tr><td><code>accountancy_code_buy_intra</code></td><td>AB içi alış muhasebe hesabı</td><td>varchar (32)</td></tr>
+<tr><td><code>accountancy_code_buy_export</code></td><td>İthalat muhasebe hesabı</td><td>varchar (32)</td></tr>
+<tr><td><code>partnumber</code></td><td>Parça numarası</td><td>varchar (32)</td></tr>
+<tr><td><code>net_measure</code></td><td>Net miktar</td><td>float</td></tr>
+<tr><td><code>net_measure_units</code></td><td>Net miktar birimi</td><td>tinyint</td></tr>
+<tr><td><code>weight</code></td><td>Ağırlık</td><td>float</td></tr>
+<tr><td><code>weight_units</code></td><td>Ağırlık birimi</td><td>tinyint</td></tr>
+<tr><td><code>length</code></td><td>Uzunluk</td><td>float</td></tr>
+<tr><td><code>length_units</code></td><td>Uzunluk birimi</td><td>tinyint</td></tr>
+<tr><td><code>width</code></td><td>Genişlik</td><td>float</td></tr>
+<tr><td><code>width_units</code></td><td>Genişlik birimi</td><td>tinyint</td></tr>
+<tr><td><code>height</code></td><td>Yükseklik</td><td>float</td></tr>
+<tr><td><code>height_units</code></td><td>Yükseklik birimi</td><td>tinyint</td></tr>
+<tr><td><code>surface</code></td><td>Alan</td><td>float</td></tr>
+<tr><td><code>surface_units</code></td><td>Alan birimi</td><td>tinyint</td></tr>
+<tr><td><code>volume</code></td><td>Hacim</td><td>float</td></tr>
+<tr><td><code>volume_units</code></td><td>Hacim birimi</td><td>tinyint</td></tr>
+<tr><td><code>stockable_product</code></td><td>Stok takibi yapılıyor mu?</td><td>integer</td></tr>
+<tr><td><code>stock</code></td><td>Eldeki toplam stok (hesaplanıp saklanır)</td><td>real</td></tr>
+<tr><td><code>pmp</code></td><td>Ağırlıklı ortalama maliyet</td><td>double (24,8)</td></tr>
+<tr><td><code>fk_default_warehouse</code></td><td>Varsayılan depo</td><td>integer</td></tr>
+<tr><td><code>fk_default_bom</code></td><td>Varsayılan ürün ağacı</td><td>integer</td></tr>
+<tr><td><code>fk_default_workstation</code></td><td>Varsayılan iş istasyonu</td><td>integer</td></tr>
+<tr><td><code>canvas</code></td><td>Özel form adı</td><td>varchar (32)</td></tr>
+<tr><td><code>finished</code></td><td>Ürün yapısı (0 ham madde, 1 mamul)</td><td>tinyint</td></tr>
+<tr><td><code>lifetime</code></td><td>Ömür</td><td>integer</td></tr>
+<tr><td><code>qc_frequency</code></td><td>Kalite kontrol sıklığı</td><td>integer</td></tr>
+<tr><td><code>hidden</code></td><td>Gizli mi?</td><td>tinyint</td></tr>
+<tr><td><code>import_key</code></td><td>İçe aktarma kimliği</td><td>varchar (14)</td></tr>
+<tr><td><code>model_pdf</code></td><td>PDF şablonu</td><td>varchar (255)</td></tr>
+<tr><td><code>fk_price_expression</code></td><td>Fiyat formülü</td><td>integer</td></tr>
+<tr><td><code>desiredstock</code></td><td>Hedef stok</td><td>float</td></tr>
+<tr><td><code>fk_unit</code></td><td>Ölçü birimi</td><td>integer</td></tr>
+<tr><td><code>fk_project</code></td><td>Proje</td><td>integer</td></tr>
+<tr><td><code>mandatory_period</code></td><td>Dönem zorunlu mu?</td><td>tinyint</td></tr>
+<tr><td><code>last_main_doc</code></td><td>Son oluşturulan belge dosyası</td><td>varchar (255)</td></tr>
+<tr><td><code>packaging</code></td><td>Paket miktarı</td><td>float (24,8)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fk_country</code></td><td><a href="llx_c_country.html"><code>llx_c_country</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_state</code></td><td><a href="llx_c_departements.html"><code>llx_c_departements</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_author</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_barcode_type</code></td><td><a href="llx_c_barcode_type.html"><code>llx_c_barcode_type</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_default_warehouse</code></td><td><a href="llx_entrepot.html"><code>llx_entrepot</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_default_bom</code></td><td><a href="llx_bom_bom.html"><code>llx_bom_bom</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_default_workstation</code></td><td><a href="llx_workstation_workstation.html"><code>llx_workstation_workstation</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>finished</code></td><td><a href="llx_c_product_nature.html"><code>llx_c_product_nature</code></a></td><td>code ile eşleşir</td></tr>
+<tr><td><code>fk_price_expression</code></td><td><a href="llx_c_price_expression.html"><code>llx_c_price_expression</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_unit</code></td><td><a href="llx_c_units.html"><code>llx_c_units</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_project</code></td><td><a href="llx_projet.html"><code>llx_projet</code></a></td><td>rowid ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="llx_product_lang.html"><code>llx_product_lang</code></a>, <a href="llx_product_association.html"><code>llx_product_association</code></a>, <a href="llx_product_perentity.html"><code>llx_product_perentity</code></a>, <a href="llx_product_price.html"><code>llx_product_price</code></a>, <a href="llx_product_customer_price.html"><code>llx_product_customer_price</code></a>, <a href="llx_product_customer_price_log.html"><code>llx_product_customer_price_log</code></a>, <a href="llx_product_fournisseur_price.html"><code>llx_product_fournisseur_price</code></a>, <a href="llx_product_thirdparty.html"><code>llx_product_thirdparty</code></a>, <a href="llx_product_attribute_combination.html"><code>llx_product_attribute_combination</code></a>, <a href="llx_product_stock.html"><code>llx_product_stock</code></a>, <a href="llx_product_lot.html"><code>llx_product_lot</code></a>, <a href="llx_product_warehouse_properties.html"><code>llx_product_warehouse_properties</code></a>, <a href="llx_stock_mouvement.html"><code>llx_stock_mouvement</code></a>, <a href="llx_stocktransfer_stocktransferline.html"><code>llx_stocktransfer_stocktransferline</code></a>, <a href="llx_inventory.html"><code>llx_inventory</code></a>, <a href="llx_inventorydet.html"><code>llx_inventorydet</code></a>, <a href="llx_propaldet.html"><code>llx_propaldet</code></a>, <a href="llx_propal_merge_pdf_product.html"><code>llx_propal_merge_pdf_product</code></a>, <a href="llx_commandedet.html"><code>llx_commandedet</code></a>, <a href="llx_contratdet.html"><code>llx_contratdet</code></a>, <a href="llx_expeditiondet.html"><code>llx_expeditiondet</code></a>, <a href="llx_deliverydet.html"><code>llx_deliverydet</code></a>, <a href="llx_facturedet.html"><code>llx_facturedet</code></a>, <a href="llx_facturedet_rec.html"><code>llx_facturedet_rec</code></a>, <a href="llx_supplier_proposaldet.html"><code>llx_supplier_proposaldet</code></a>, <a href="llx_commande_fournisseurdet.html"><code>llx_commande_fournisseurdet</code></a>, <a href="llx_receptiondet_batch.html"><code>llx_receptiondet_batch</code></a>, <a href="llx_facture_fourn_det.html"><code>llx_facture_fourn_det</code></a>, <a href="llx_facture_fourn_det_rec.html"><code>llx_facture_fourn_det_rec</code></a>, <a href="llx_bom_bom.html"><code>llx_bom_bom</code></a>, <a href="llx_bom_bomline.html"><code>llx_bom_bomline</code></a>, <a href="llx_mrp_mo.html"><code>llx_mrp_mo</code></a>, <a href="llx_mrp_production.html"><code>llx_mrp_production</code></a>, <a href="llx_element_time.html"><code>llx_element_time</code></a>, <a href="llx_fichinterdet_rec.html"><code>llx_fichinterdet_rec</code></a>, <a href="llx_categorie_product.html"><code>llx_categorie_product</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/02-urun.md#llx_product">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_product.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

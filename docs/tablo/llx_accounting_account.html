@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_accounting_account tablosu: Hesap planı | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_accounting_account tablosu: Hesap planı. 18 alanın Türkçe açıklaması ve tipi: rowid, entity, datec, tms, fk_pcg_version, pcg_type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_accounting_account.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_accounting_account.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_accounting_account.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_accounting_account", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_accounting_account.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m8">Muhasebe</a></nav>
+<h1><code>llx_accounting_account</code> tablosu</h1>
+<p>Hesap planı. Dolibarr veritabanında, Muhasebe modülünde yer alır.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>entity</code></td><td>Şirket numarası (çok şirketli kullanımda)</td><td>integer</td></tr>
+<tr><td><code>datec</code></td><td>Kayıt zamanı</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>fk_pcg_version</code></td><td>Hesap planı modeli</td><td>varchar (32)</td></tr>
+<tr><td><code>pcg_type</code></td><td>Hesap grubu</td><td>varchar (60)</td></tr>
+<tr><td><code>account_number</code></td><td>Muhasebe hesabı</td><td>varchar (32)</td></tr>
+<tr><td><code>account_parent</code></td><td>Üst hesap</td><td>integer</td></tr>
+<tr><td><code>label</code></td><td>Ad</td><td>varchar (255)</td></tr>
+<tr><td><code>labelshort</code></td><td>Kısa ad</td><td>varchar (255)</td></tr>
+<tr><td><code>fk_accounting_category</code></td><td>Mali rapor grubu</td><td>integer</td></tr>
+<tr><td><code>fk_user_author</code></td><td>Kaydı açan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>Son değiştiren kullanıcı</td><td>integer</td></tr>
+<tr><td><code>active</code></td><td>Aktif mi?</td><td>tinyint</td></tr>
+<tr><td><code>centralized</code></td><td>Günlükte toplu mu gösterilir?</td><td>tinyint</td></tr>
+<tr><td><code>reconcilable</code></td><td>Eşleştirme yapılıyor mu?</td><td>tinyint</td></tr>
+<tr><td><code>import_key</code></td><td>İçe aktarma kimliği</td><td>varchar (14)</td></tr>
+<tr><td><code>extraparams</code></td><td>Ek parametreler (JSON)</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fk_pcg_version</code></td><td><a href="llx_accounting_system.html"><code>llx_accounting_system</code></a></td><td>pcg_version ile eşleşir</td></tr>
+<tr><td><code>fk_accounting_category</code></td><td><a href="llx_c_accounting_category.html"><code>llx_c_accounting_category</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_author</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="llx_facturedet.html"><code>llx_facturedet</code></a>, <a href="llx_facture_fourn_det.html"><code>llx_facture_fourn_det</code></a>, <a href="llx_accounting_groups_account.html"><code>llx_accounting_groups_account</code></a>, <a href="llx_accounting_category_account.html"><code>llx_accounting_category_account</code></a>, <a href="llx_expensereport_det.html"><code>llx_expensereport_det</code></a>, <a href="llx_fichinterdet_rec.html"><code>llx_fichinterdet_rec</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/09-muhasebe.md#llx_accounting_account">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_accounting_account.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

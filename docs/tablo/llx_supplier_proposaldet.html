@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_supplier_proposaldet tablosu: Fiyat talebi satırları | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_supplier_proposaldet tablosu: Fiyat talebi satırları. 42 alanın Türkçe açıklaması ve tipi: rowid, fk_supplier_proposal, fk_parent_line, fk_product, label, description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_supplier_proposaldet.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_supplier_proposaldet.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_supplier_proposaldet.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_supplier_proposaldet", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_supplier_proposaldet.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m6">Satınalma</a></nav>
+<h1><code>llx_supplier_proposaldet</code> tablosu</h1>
+<p>Fiyat talebi satırları. Dolibarr veritabanında, Satınalma modülünde yer alır.</p>
+<p class="not">Ek alanlar <code>llx_supplier_proposaldet_extrafields</code> tablosundadır; <code>fk_object = rowid</code> ile bağlanır.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>integer</td></tr>
+<tr><td><code>fk_supplier_proposal</code></td><td>Fiyat talebi</td><td>integer</td></tr>
+<tr><td><code>fk_parent_line</code></td><td>Bağlı olduğu üst satır</td><td>integer</td></tr>
+<tr><td><code>fk_product</code></td><td>Ürün</td><td>integer</td></tr>
+<tr><td><code>label</code></td><td>Ad</td><td>varchar (255)</td></tr>
+<tr><td><code>description</code></td><td>Açıklama</td><td>text</td></tr>
+<tr><td><code>fk_remise_except</code></td><td>Uygulanan iskonto</td><td>integer</td></tr>
+<tr><td><code>vat_src_code</code></td><td>KDV oranı kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>tva_tx</code></td><td>KDV oranı</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax1_tx</code></td><td>Yerel vergi 1 oranı</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax1_type</code></td><td>Yerel vergi 1 türü</td><td>varchar (10)</td></tr>
+<tr><td><code>localtax2_tx</code></td><td>Yerel vergi 2 oranı</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax2_type</code></td><td>Yerel vergi 2 türü</td><td>varchar (10)</td></tr>
+<tr><td><code>qty</code></td><td>Miktar</td><td>double</td></tr>
+<tr><td><code>remise_percent</code></td><td>İskonto yüzdesi</td><td>double</td></tr>
+<tr><td><code>remise</code></td><td>Toplam iskonto</td><td>double</td></tr>
+<tr><td><code>price</code></td><td>Fiyat</td><td>double</td></tr>
+<tr><td><code>subprice</code></td><td>KDV hariç birim fiyat</td><td>double (24,8)</td></tr>
+<tr><td><code>subprice_ttc</code></td><td>KDV dahil birim fiyat</td><td>double (24,8)</td></tr>
+<tr><td><code>total_ht</code></td><td>KDV hariç toplam</td><td>double (24,8)</td></tr>
+<tr><td><code>total_tva</code></td><td>Toplam KDV</td><td>double (24,8)</td></tr>
+<tr><td><code>total_localtax1</code></td><td>Toplam yerel vergi 1</td><td>double (24,8)</td></tr>
+<tr><td><code>total_localtax2</code></td><td>Toplam yerel vergi 2</td><td>double (24,8)</td></tr>
+<tr><td><code>total_ttc</code></td><td>KDV dahil toplam</td><td>double (24,8)</td></tr>
+<tr><td><code>product_type</code></td><td>Satır türü (0 ürün, 1 hizmet)</td><td>integer</td></tr>
+<tr><td><code>date_start</code></td><td>Başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>date_end</code></td><td>Bitiş tarihi</td><td>datetime</td></tr>
+<tr><td><code>info_bits</code></td><td>Fransa&#x27;ya özgü KDV işareti</td><td>integer</td></tr>
+<tr><td><code>buy_price_ht</code></td><td>KDV hariç alış veya maliyet fiyatı</td><td>double (24,8)</td></tr>
+<tr><td><code>fk_product_fournisseur_price</code></td><td>Tedarikçi fiyatı</td><td>integer</td></tr>
+<tr><td><code>special_code</code></td><td>Özel satır kodu</td><td>integer</td></tr>
+<tr><td><code>rang</code></td><td>Satır sırası</td><td>integer</td></tr>
+<tr><td><code>ref_fourn</code></td><td>Tedarikçinin ürün kodu</td><td>varchar (128)</td></tr>
+<tr><td><code>fk_multicurrency</code></td><td>Para birimi</td><td>integer</td></tr>
+<tr><td><code>multicurrency_code</code></td><td>Belgenin para birimi</td><td>varchar (3)</td></tr>
+<tr><td><code>multicurrency_subprice</code></td><td>Birim fiyat (belge para birimi)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_subprice_ttc</code></td><td>KDV dahil birim fiyat (belge para birimi)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_total_ht</code></td><td>KDV hariç toplam (belge para birimi)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_total_tva</code></td><td>Toplam KDV (belge para birimi)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_total_ttc</code></td><td>KDV dahil toplam (belge para birimi)</td><td>double (24,8)</td></tr>
+<tr><td><code>fk_unit</code></td><td>Ölçü birimi</td><td>integer</td></tr>
+<tr><td><code>extraparams</code></td><td>Ek parametreler (JSON)</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fk_supplier_proposal</code></td><td><a href="llx_supplier_proposal.html"><code>llx_supplier_proposal</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_product</code></td><td><a href="llx_product.html"><code>llx_product</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_remise_except</code></td><td><a href="llx_societe_remise_except.html"><code>llx_societe_remise_except</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_product_fournisseur_price</code></td><td><a href="llx_product_fournisseur_price.html"><code>llx_product_fournisseur_price</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_multicurrency</code></td><td><a href="llx_multicurrency.html"><code>llx_multicurrency</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_unit</code></td><td><a href="llx_c_units.html"><code>llx_c_units</code></a></td><td>rowid ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/07-satinalma.md#llx_supplier_proposaldet">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_supplier_proposaldet.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

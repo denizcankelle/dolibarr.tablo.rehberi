@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_product_price table: Sales price history of a product | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_product_price: Sales price history of a product. Descriptions and types of its 29 fields: rowid, entity, tms, fk_product, date_price, price_level.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_product_price.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_product_price.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_product_price.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_product_price", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_product_price.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m1">Products and Services</a></nav>
+<h1><code>llx_product_price</code> table</h1>
+<p>Sales price history of a product. Part of the Products and Services module in the Dolibarr database.</p>
+<p class="not">Extra fields are in <code>llx_product_price_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>entity</code></td><td>Company number (multi-company use)</td><td>integer</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>fk_product</code></td><td>Product</td><td>integer</td></tr>
+<tr><td><code>date_price</code></td><td>Date the price takes effect</td><td>datetime</td></tr>
+<tr><td><code>price_level</code></td><td>Price level</td><td>smallint</td></tr>
+<tr><td><code>price</code></td><td>Price</td><td>double (24,8)</td></tr>
+<tr><td><code>price_ttc</code></td><td>Price including VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>price_min</code></td><td>Minimum sales price (excluding VAT)</td><td>double (24,8)</td></tr>
+<tr><td><code>price_min_ttc</code></td><td>Minimum sales price (including VAT)</td><td>double (24,8)</td></tr>
+<tr><td><code>price_base_type</code></td><td>Price basis (<code>HT</code> excluding VAT, <code>TTC</code> including VAT)</td><td>varchar (3)</td></tr>
+<tr><td><code>default_vat_code</code></td><td>Default VAT code</td><td>varchar (10)</td></tr>
+<tr><td><code>tva_tx</code></td><td>VAT rate</td><td>double (7,4)</td></tr>
+<tr><td><code>recuperableonly</code></td><td>VAT flag specific to France</td><td>integer</td></tr>
+<tr><td><code>localtax1_tx</code></td><td>Local tax 1 rate</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax1_type</code></td><td>Local tax 1 type</td><td>varchar (10)</td></tr>
+<tr><td><code>localtax2_tx</code></td><td>Local tax 2 rate</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax2_type</code></td><td>Local tax 2 type</td><td>varchar (10)</td></tr>
+<tr><td><code>fk_user_author</code></td><td>User who created the record</td><td>integer</td></tr>
+<tr><td><code>price_label</code></td><td>Price label</td><td>varchar (255)</td></tr>
+<tr><td><code>tosell</code></td><td>Is for sale?</td><td>tinyint</td></tr>
+<tr><td><code>price_by_qty</code></td><td>Has prices by quantity?</td><td>integer</td></tr>
+<tr><td><code>fk_price_expression</code></td><td>Price formula</td><td>integer</td></tr>
+<tr><td><code>import_key</code></td><td>Import ID</td><td>varchar (14)</td></tr>
+<tr><td><code>fk_multicurrency</code></td><td>Currency</td><td>integer</td></tr>
+<tr><td><code>multicurrency_code</code></td><td>Currency of the document</td><td>varchar (3)</td></tr>
+<tr><td><code>multicurrency_tx</code></td><td>Exchange rate at document time</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_price</code></td><td>Price (foreign currency)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_price_ttc</code></td><td>Price including VAT (foreign currency)</td><td>double (24,8)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_product</code></td><td><a href="llx_product.html"><code>llx_product</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_author</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_price_expression</code></td><td><a href="llx_c_price_expression.html"><code>llx_c_price_expression</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_multicurrency</code></td><td><a href="llx_multicurrency.html"><code>llx_multicurrency</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="llx_product_price_by_qty.html"><code>llx_product_price_by_qty</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/02-urun.md#llx_product_price">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_product_price.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

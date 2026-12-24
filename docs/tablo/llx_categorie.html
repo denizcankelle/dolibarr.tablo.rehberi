@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_categorie tablosu: Etiketler ve kategoriler | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_categorie tablosu: Etiketler ve kategoriler. 17 alanın Türkçe açıklaması ve tipi: rowid, entity, fk_parent, label, ref_ext, type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_categorie.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_categorie.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_categorie.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_categorie", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_categorie.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m17">Kategori ve Bağlantılar</a></nav>
+<h1><code>llx_categorie</code> tablosu</h1>
+<p>Etiketler ve kategoriler. Dolibarr veritabanında, Kategori ve Bağlantılar modülünde yer alır.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>integer</td></tr>
+<tr><td><code>entity</code></td><td>Şirket numarası (çok şirketli kullanımda)</td><td>integer</td></tr>
+<tr><td><code>fk_parent</code></td><td>Üst kaydın numarası</td><td>integer</td></tr>
+<tr><td><code>label</code></td><td>Ad</td><td>varchar (180)</td></tr>
+<tr><td><code>ref_ext</code></td><td>Dış sistemdeki numarası</td><td>varchar (255)</td></tr>
+<tr><td><code>type</code></td><td>Kategori türü (0 ürün, 1 tedarikçi, 2 müşteri, 3 üye, 4 kişi, 5 banka hesabı, 6 proje, 7 kullanıcı)</td><td>integer</td></tr>
+<tr><td><code>description</code></td><td>Açıklama</td><td>text</td></tr>
+<tr><td><code>color</code></td><td>Renk</td><td>varchar (8)</td></tr>
+<tr><td><code>fk_soc</code></td><td>Cari</td><td>integer</td></tr>
+<tr><td><code>extraparams</code></td><td>Ek parametreler (JSON)</td><td>varchar (255)</td></tr>
+<tr><td><code>date_creation</code></td><td>Kayıt zamanı</td><td>datetime</td></tr>
+<tr><td><code>fk_user_creat</code></td><td>Kaydı açan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>Son değiştiren kullanıcı</td><td>integer</td></tr>
+<tr><td><code>tms</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>visible</code></td><td>Görünür mü?</td><td>tinyint</td></tr>
+<tr><td><code>position</code></td><td>Sıra</td><td>integer</td></tr>
+<tr><td><code>import_key</code></td><td>İçe aktarma kimliği</td><td>varchar (14)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fk_soc</code></td><td><a href="llx_societe.html"><code>llx_societe</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_creat</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="llx_categorie_lang.html"><code>llx_categorie_lang</code></a>, <a href="llx_categorie_product.html"><code>llx_categorie_product</code></a>, <a href="llx_categorie_societe.html"><code>llx_categorie_societe</code></a>, <a href="llx_categorie_fournisseur.html"><code>llx_categorie_fournisseur</code></a>, <a href="llx_categorie_contact.html"><code>llx_categorie_contact</code></a>, <a href="llx_categorie_member.html"><code>llx_categorie_member</code></a>, <a href="llx_categorie_project.html"><code>llx_categorie_project</code></a>, <a href="llx_categorie_user.html"><code>llx_categorie_user</code></a>, <a href="llx_categorie_account.html"><code>llx_categorie_account</code></a>, <a href="llx_categorie_warehouse.html"><code>llx_categorie_warehouse</code></a>, <a href="llx_categorie_actioncomm.html"><code>llx_categorie_actioncomm</code></a>, <a href="llx_categorie_ticket.html"><code>llx_categorie_ticket</code></a>, <a href="llx_categorie_order.html"><code>llx_categorie_order</code></a>, <a href="llx_categorie_invoice.html"><code>llx_categorie_invoice</code></a>, <a href="llx_categorie_supplier_order.html"><code>llx_categorie_supplier_order</code></a>, <a href="llx_categorie_supplier_invoice.html"><code>llx_categorie_supplier_invoice</code></a>, <a href="llx_categorie_website_page.html"><code>llx_categorie_website_page</code></a>, <a href="llx_categorie_knowledgemanagement.html"><code>llx_categorie_knowledgemanagement</code></a>, <a href="llx_element_categorie.html"><code>llx_element_categorie</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/18-kategori.md#llx_categorie">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_categorie.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

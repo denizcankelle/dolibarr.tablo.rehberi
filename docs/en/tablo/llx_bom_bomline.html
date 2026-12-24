@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_bom_bomline table: Bill of materials lines | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_bom_bomline: Bill of materials lines. Descriptions and types of its 14 fields: rowid, fk_bom, fk_product, fk_bom_child, tms, description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_bom_bomline.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_bom_bomline.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_bom_bomline.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_bom_bomline", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_bom_bomline.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m11">Manufacturing</a></nav>
+<h1><code>llx_bom_bomline</code> table</h1>
+<p>Bill of materials lines. Part of the Manufacturing module in the Dolibarr database.</p>
+<p class="not">Extra fields are in <code>llx_bom_bomline_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>fk_bom</code></td><td>Bill of materials</td><td>integer</td></tr>
+<tr><td><code>fk_product</code></td><td>Product</td><td>integer</td></tr>
+<tr><td><code>fk_bom_child</code></td><td>Child bill of materials</td><td>integer</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>description</code></td><td>Description</td><td>text</td></tr>
+<tr><td><code>import_key</code></td><td>Import ID</td><td>varchar (14)</td></tr>
+<tr><td><code>qty</code></td><td>Quantity</td><td>double (24,8)</td></tr>
+<tr><td><code>qty_frozen</code></td><td>Is the quantity independent of the quantity produced?</td><td>smallint</td></tr>
+<tr><td><code>disable_stock_change</code></td><td>Make no stock movement?</td><td>smallint</td></tr>
+<tr><td><code>efficiency</code></td><td>Efficiency</td><td>double (24,8)</td></tr>
+<tr><td><code>fk_unit</code></td><td>Unit of measure</td><td>integer</td></tr>
+<tr><td><code>position</code></td><td>Position</td><td>integer</td></tr>
+<tr><td><code>fk_default_workstation</code></td><td>Default workstation</td><td>integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_bom</code></td><td><a href="llx_bom_bom.html"><code>llx_bom_bom</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_product</code></td><td><a href="llx_product.html"><code>llx_product</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_bom_child</code></td><td><a href="llx_bom_bom.html"><code>llx_bom_bom</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_unit</code></td><td><a href="llx_c_units.html"><code>llx_c_units</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_default_workstation</code></td><td><a href="llx_workstation_workstation.html"><code>llx_workstation_workstation</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/12-uretim.md#llx_bom_bomline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_bom_bomline.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

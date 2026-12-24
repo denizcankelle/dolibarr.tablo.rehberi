@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_supplier_proposaldet table: Price request lines | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_supplier_proposaldet: Price request lines. Descriptions and types of its 42 fields: rowid, fk_supplier_proposal, fk_parent_line, fk_product, label, description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_supplier_proposaldet.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_supplier_proposaldet.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_supplier_proposaldet.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_supplier_proposaldet", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_supplier_proposaldet.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m6">Purchasing</a></nav>
+<h1><code>llx_supplier_proposaldet</code> table</h1>
+<p>Price request lines. Part of the Purchasing module in the Dolibarr database.</p>
+<p class="not">Extra fields are in <code>llx_supplier_proposaldet_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>fk_supplier_proposal</code></td><td>Price request</td><td>integer</td></tr>
+<tr><td><code>fk_parent_line</code></td><td>Parent line</td><td>integer</td></tr>
+<tr><td><code>fk_product</code></td><td>Product</td><td>integer</td></tr>
+<tr><td><code>label</code></td><td>Name</td><td>varchar (255)</td></tr>
+<tr><td><code>description</code></td><td>Description</td><td>text</td></tr>
+<tr><td><code>fk_remise_except</code></td><td>Discount applied</td><td>integer</td></tr>
+<tr><td><code>vat_src_code</code></td><td>VAT rate code</td><td>varchar (10)</td></tr>
+<tr><td><code>tva_tx</code></td><td>VAT rate</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax1_tx</code></td><td>Local tax 1 rate</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax1_type</code></td><td>Local tax 1 type</td><td>varchar (10)</td></tr>
+<tr><td><code>localtax2_tx</code></td><td>Local tax 2 rate</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax2_type</code></td><td>Local tax 2 type</td><td>varchar (10)</td></tr>
+<tr><td><code>qty</code></td><td>Quantity</td><td>double</td></tr>
+<tr><td><code>remise_percent</code></td><td>Discount percentage</td><td>double</td></tr>
+<tr><td><code>remise</code></td><td>Total discount</td><td>double</td></tr>
+<tr><td><code>price</code></td><td>Price</td><td>double</td></tr>
+<tr><td><code>subprice</code></td><td>Unit price excluding VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>subprice_ttc</code></td><td>Unit price including VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>total_ht</code></td><td>Total excluding VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>total_tva</code></td><td>Total VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>total_localtax1</code></td><td>Total local tax 1</td><td>double (24,8)</td></tr>
+<tr><td><code>total_localtax2</code></td><td>Total local tax 2</td><td>double (24,8)</td></tr>
+<tr><td><code>total_ttc</code></td><td>Total including VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>product_type</code></td><td>Line type (0 product, 1 service)</td><td>integer</td></tr>
+<tr><td><code>date_start</code></td><td>Start date</td><td>datetime</td></tr>
+<tr><td><code>date_end</code></td><td>End date</td><td>datetime</td></tr>
+<tr><td><code>info_bits</code></td><td>VAT flag specific to France</td><td>integer</td></tr>
+<tr><td><code>buy_price_ht</code></td><td>Purchase or cost price excluding VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>fk_product_fournisseur_price</code></td><td>Vendor price</td><td>integer</td></tr>
+<tr><td><code>special_code</code></td><td>Special line code</td><td>integer</td></tr>
+<tr><td><code>rang</code></td><td>Line position</td><td>integer</td></tr>
+<tr><td><code>ref_fourn</code></td><td>Vendor&#x27;s product code</td><td>varchar (128)</td></tr>
+<tr><td><code>fk_multicurrency</code></td><td>Currency</td><td>integer</td></tr>
+<tr><td><code>multicurrency_code</code></td><td>Currency of the document</td><td>varchar (3)</td></tr>
+<tr><td><code>multicurrency_subprice</code></td><td>Unit price (document currency)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_subprice_ttc</code></td><td>Unit price including VAT (document currency)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_total_ht</code></td><td>Total excluding VAT (document currency)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_total_tva</code></td><td>Total VAT (document currency)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_total_ttc</code></td><td>Total including VAT (document currency)</td><td>double (24,8)</td></tr>
+<tr><td><code>fk_unit</code></td><td>Unit of measure</td><td>integer</td></tr>
+<tr><td><code>extraparams</code></td><td>Extra parameters (JSON)</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_supplier_proposal</code></td><td><a href="llx_supplier_proposal.html"><code>llx_supplier_proposal</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_product</code></td><td><a href="llx_product.html"><code>llx_product</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_remise_except</code></td><td><a href="llx_societe_remise_except.html"><code>llx_societe_remise_except</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_product_fournisseur_price</code></td><td><a href="llx_product_fournisseur_price.html"><code>llx_product_fournisseur_price</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_multicurrency</code></td><td><a href="llx_multicurrency.html"><code>llx_multicurrency</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_unit</code></td><td><a href="llx_c_units.html"><code>llx_c_units</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/07-satinalma.md#llx_supplier_proposaldet">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_supplier_proposaldet.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

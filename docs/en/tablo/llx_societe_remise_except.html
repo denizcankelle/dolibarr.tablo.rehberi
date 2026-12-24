@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_societe_remise_except table: Discounts from deposits and credit notes | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_societe_remise_except: Discounts from deposits and credit notes. Descriptions and types of its 29 fields: rowid, entity, fk_soc, discount_type, datec, amount_ht.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_societe_remise_except.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_societe_remise_except.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_societe_remise_except.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_societe_remise_except", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_societe_remise_except.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m0">Third Parties and Contacts</a></nav>
+<h1><code>llx_societe_remise_except</code> table</h1>
+<p>Discounts from deposits and credit notes. Part of the Third Parties and Contacts module in the Dolibarr database.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>entity</code></td><td>Company number (multi-company use)</td><td>integer</td></tr>
+<tr><td><code>fk_soc</code></td><td>Third party</td><td>integer</td></tr>
+<tr><td><code>discount_type</code></td><td>Discount side (0 customer, 1 vendor)</td><td>integer</td></tr>
+<tr><td><code>datec</code></td><td>Creation time</td><td>datetime</td></tr>
+<tr><td><code>amount_ht</code></td><td>Amount excluding VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>amount_tva</code></td><td>VAT amount</td><td>double (24,8)</td></tr>
+<tr><td><code>amount_localtax1</code></td><td>Local tax 1 amount</td><td>double (24,8)</td></tr>
+<tr><td><code>amount_localtax2</code></td><td>Local tax 2 amount</td><td>double (24,8)</td></tr>
+<tr><td><code>amount_ttc</code></td><td>Amount including VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>tva_tx</code></td><td>VAT rate</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax1_tx</code></td><td>Local tax 1 rate</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax1_type</code></td><td>Local tax 1 type</td><td>varchar (10)</td></tr>
+<tr><td><code>localtax2_tx</code></td><td>Local tax 2 rate</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax2_type</code></td><td>Local tax 2 type</td><td>varchar (10)</td></tr>
+<tr><td><code>vat_src_code</code></td><td>VAT rate code</td><td>varchar (10)</td></tr>
+<tr><td><code>fk_user</code></td><td>User</td><td>integer</td></tr>
+<tr><td><code>fk_facture_line</code></td><td>Customer invoice line</td><td>integer</td></tr>
+<tr><td><code>fk_facture</code></td><td>Customer invoice</td><td>integer</td></tr>
+<tr><td><code>fk_facture_source</code></td><td>Original invoice of a credit note or replacement</td><td>integer</td></tr>
+<tr><td><code>fk_invoice_supplier_line</code></td><td>Vendor invoice line</td><td>integer</td></tr>
+<tr><td><code>fk_invoice_supplier</code></td><td>Vendor invoice</td><td>integer</td></tr>
+<tr><td><code>fk_invoice_supplier_source</code></td><td>Vendor invoice the discount comes from</td><td>integer</td></tr>
+<tr><td><code>description</code></td><td>Description</td><td>text</td></tr>
+<tr><td><code>multicurrency_code</code></td><td>Currency of the document</td><td>varchar (3)</td></tr>
+<tr><td><code>multicurrency_tx</code></td><td>Exchange rate at document time</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_amount_ht</code></td><td>Amount excluding VAT (foreign currency)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_amount_tva</code></td><td>VAT amount (foreign currency)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_amount_ttc</code></td><td>Amount including VAT (foreign currency)</td><td>double (24,8)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_soc</code></td><td><a href="llx_societe.html"><code>llx_societe</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_facture_line</code></td><td><a href="llx_facturedet.html"><code>llx_facturedet</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_facture</code></td><td><a href="llx_facture.html"><code>llx_facture</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_facture_source</code></td><td><a href="llx_facture.html"><code>llx_facture</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_invoice_supplier_line</code></td><td><a href="llx_facture_fourn_det.html"><code>llx_facture_fourn_det</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_invoice_supplier</code></td><td><a href="llx_facture_fourn.html"><code>llx_facture_fourn</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_invoice_supplier_source</code></td><td><a href="llx_facture_fourn.html"><code>llx_facture_fourn</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="llx_propaldet.html"><code>llx_propaldet</code></a>, <a href="llx_commandedet.html"><code>llx_commandedet</code></a>, <a href="llx_contratdet.html"><code>llx_contratdet</code></a>, <a href="llx_facturedet.html"><code>llx_facturedet</code></a>, <a href="llx_supplier_proposaldet.html"><code>llx_supplier_proposaldet</code></a>, <a href="llx_facture_fourn_det.html"><code>llx_facture_fourn_det</code></a>, <a href="llx_facture_fourn_det_rec.html"><code>llx_facture_fourn_det_rec</code></a>, <a href="llx_fichinterdet_rec.html"><code>llx_fichinterdet_rec</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/01-cari.md#llx_societe_remise_except">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_societe_remise_except.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

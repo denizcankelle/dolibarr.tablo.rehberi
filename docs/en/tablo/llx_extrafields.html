@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_extrafields table: Extra field definitions | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_extrafields: Extra field definitions. Descriptions and types of its 26 fields: rowid, name, entity, elementtype, label, type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_extrafields.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_extrafields.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_extrafields.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_extrafields", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_extrafields.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m19">System and Permissions</a></nav>
+<h1><code>llx_extrafields</code> table</h1>
+<p>Extra field definitions. Part of the System and Permissions module in the Dolibarr database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>name</code></td><td>Name</td><td>varchar (64)</td></tr>
+<tr><td><code>entity</code></td><td>Company number (multi-company use)</td><td>integer</td></tr>
+<tr><td><code>elementtype</code></td><td>Type of the linked record</td><td>varchar (64)</td></tr>
+<tr><td><code>label</code></td><td>Name</td><td>varchar (255)</td></tr>
+<tr><td><code>type</code></td><td>Type</td><td>varchar (8)</td></tr>
+<tr><td><code>size</code></td><td>Size</td><td>varchar (8)</td></tr>
+<tr><td><code>fieldcomputed</code></td><td>Calculation formula</td><td>text</td></tr>
+<tr><td><code>fielddefault</code></td><td>Default value</td><td>text</td></tr>
+<tr><td><code>fieldunique</code></td><td>Is unique?</td><td>integer</td></tr>
+<tr><td><code>fieldrequired</code></td><td>Is mandatory?</td><td>integer</td></tr>
+<tr><td><code>perms</code></td><td>Permission name</td><td>varchar (255)</td></tr>
+<tr><td><code>enabled</code></td><td>Is enabled?</td><td>varchar (255)</td></tr>
+<tr><td><code>module</code></td><td>Module</td><td>varchar (64)</td></tr>
+<tr><td><code>pos</code></td><td>Position</td><td>integer</td></tr>
+<tr><td><code>alwayseditable</code></td><td>Always editable?</td><td>integer</td></tr>
+<tr><td><code>param</code></td><td>Parameters</td><td>text</td></tr>
+<tr><td><code>list</code></td><td>Visibility in lists</td><td>varchar (255)</td></tr>
+<tr><td><code>printable</code></td><td>Print on documents?</td><td>integer</td></tr>
+<tr><td><code>totalizable</code></td><td>Show a total?</td><td>boolean</td></tr>
+<tr><td><code>langs</code></td><td>Language file</td><td>varchar (64)</td></tr>
+<tr><td><code>help</code></td><td>Help text</td><td>text</td></tr>
+<tr><td><code>fk_user_author</code></td><td>User who created the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>User who last changed the record</td><td>integer</td></tr>
+<tr><td><code>datec</code></td><td>Creation time</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_user_author</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/20-sistem.md#llx_extrafields">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_extrafields.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

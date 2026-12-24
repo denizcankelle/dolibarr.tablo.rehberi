@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_societe_rib table: Bank accounts and cards of a third party | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_societe_rib: Bank accounts and cards of a third party. Descriptions and types of its 42 fields: rowid, entity, type, label, fk_soc, datec.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_societe_rib.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_societe_rib.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_societe_rib.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_societe_rib", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_societe_rib.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m0">Third Parties and Contacts</a></nav>
+<h1><code>llx_societe_rib</code> table</h1>
+<p>Bank accounts and cards of a third party. Part of the Third Parties and Contacts module in the Dolibarr database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>entity</code></td><td>Company number (multi-company use)</td><td>integer</td></tr>
+<tr><td><code>type</code></td><td>Type</td><td>varchar (32)</td></tr>
+<tr><td><code>label</code></td><td>Name</td><td>varchar (180)</td></tr>
+<tr><td><code>fk_soc</code></td><td>Third party</td><td>integer</td></tr>
+<tr><td><code>datec</code></td><td>Creation time</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>bank</code></td><td>Bank name</td><td>varchar (255)</td></tr>
+<tr><td><code>code_banque</code></td><td>Bank code</td><td>varchar (128)</td></tr>
+<tr><td><code>code_guichet</code></td><td>Branch code</td><td>varchar (6)</td></tr>
+<tr><td><code>number</code></td><td>Number</td><td>varchar (255)</td></tr>
+<tr><td><code>cle_rib</code></td><td>Account check digit</td><td>varchar (5)</td></tr>
+<tr><td><code>bic</code></td><td>BIC (SWIFT) code</td><td>varchar (20)</td></tr>
+<tr><td><code>iban_prefix</code></td><td>IBAN</td><td>varchar (100)</td></tr>
+<tr><td><code>domiciliation</code></td><td>Bank address</td><td>varchar (255)</td></tr>
+<tr><td><code>proprio</code></td><td>Account owner</td><td>varchar (60)</td></tr>
+<tr><td><code>owner_address</code></td><td>Address of the account owner</td><td>varchar (255)</td></tr>
+<tr><td><code>default_rib</code></td><td>Is the default account?</td><td>smallint</td></tr>
+<tr><td><code>state_id</code></td><td>Province or state</td><td>integer</td></tr>
+<tr><td><code>fk_country</code></td><td>Country</td><td>integer</td></tr>
+<tr><td><code>currency_code</code></td><td>Currency code</td><td>varchar (3)</td></tr>
+<tr><td><code>model_pdf</code></td><td>PDF template</td><td>varchar (255)</td></tr>
+<tr><td><code>last_main_doc</code></td><td>Last generated document file</td><td>varchar (255)</td></tr>
+<tr><td><code>rum</code></td><td>Direct debit mandate number (RUM)</td><td>varchar (32)</td></tr>
+<tr><td><code>date_rum</code></td><td>Mandate date</td><td>date</td></tr>
+<tr><td><code>last_four</code></td><td>Last four digits of the card</td><td>varchar (4)</td></tr>
+<tr><td><code>card_type</code></td><td>Card type</td><td>varchar (255)</td></tr>
+<tr><td><code>exp_date_month</code></td><td>Card expiry month</td><td>integer</td></tr>
+<tr><td><code>exp_date_year</code></td><td>Card expiry year</td><td>integer</td></tr>
+<tr><td><code>country_code</code></td><td>Country code</td><td>varchar (10)</td></tr>
+<tr><td><code>approved</code></td><td>Is approved?</td><td>integer</td></tr>
+<tr><td><code>email</code></td><td>E-mail</td><td>varchar (255)</td></tr>
+<tr><td><code>ending_date</code></td><td>End date</td><td>date</td></tr>
+<tr><td><code>starting_date</code></td><td>Start date</td><td>date</td></tr>
+<tr><td><code>ext_payment_site</code></td><td>External payment system</td><td>varchar (128)</td></tr>
+<tr><td><code>extraparams</code></td><td>Extra parameters (JSON)</td><td>varchar (255)</td></tr>
+<tr><td><code>date_signature</code></td><td>Signature date</td><td>datetime</td></tr>
+<tr><td><code>online_sign_ip</code></td><td>IP address of the online signature</td><td>varchar (48)</td></tr>
+<tr><td><code>online_sign_name</code></td><td>Name of the online signer</td><td>varchar (64)</td></tr>
+<tr><td><code>comment</code></td><td>Comment</td><td>varchar (255)</td></tr>
+<tr><td><code>status</code></td><td>Status</td><td>integer</td></tr>
+<tr><td><code>import_key</code></td><td>Import ID</td><td>varchar (14)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_soc</code></td><td><a href="llx_societe.html"><code>llx_societe</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>state_id</code></td><td><a href="llx_c_departements.html"><code>llx_c_departements</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_country</code></td><td><a href="llx_c_country.html"><code>llx_c_country</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="llx_facture.html"><code>llx_facture</code></a>, <a href="llx_facture_rec.html"><code>llx_facture_rec</code></a>, <a href="llx_prelevement_demande.html"><code>llx_prelevement_demande</code></a>, <a href="llx_facture_fourn.html"><code>llx_facture_fourn</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/01-cari.md#llx_societe_rib">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_societe_rib.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

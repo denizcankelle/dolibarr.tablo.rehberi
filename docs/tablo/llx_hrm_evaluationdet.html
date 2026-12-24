@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_hrm_evaluationdet tablosu: Değerlendirme satırları | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_hrm_evaluationdet tablosu: Değerlendirme satırları. 11 alanın Türkçe açıklaması ve tipi: rowid, date_creation, tms, fk_user_creat, fk_user_modif, fk_skill.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_hrm_evaluationdet.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_hrm_evaluationdet.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_hrm_evaluationdet.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_hrm_evaluationdet", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_hrm_evaluationdet.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m15">İnsan Kaynakları</a></nav>
+<h1><code>llx_hrm_evaluationdet</code> tablosu</h1>
+<p>Değerlendirme satırları. Dolibarr veritabanında, İnsan Kaynakları modülünde yer alır.</p>
+<p class="not">Ek alanlar <code>llx_hrm_evaluationdet_extrafields</code> tablosundadır; <code>fk_object = rowid</code> ile bağlanır.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>integer</td></tr>
+<tr><td><code>date_creation</code></td><td>Kayıt zamanı</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>fk_user_creat</code></td><td>Kaydı açan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>Son değiştiren kullanıcı</td><td>integer</td></tr>
+<tr><td><code>fk_skill</code></td><td>Yetkinlik</td><td>integer</td></tr>
+<tr><td><code>fk_evaluation</code></td><td>Değerlendirme</td><td>integer</td></tr>
+<tr><td><code>rankorder</code></td><td>Satır sırası</td><td>integer</td></tr>
+<tr><td><code>required_rank</code></td><td>Gereken düzey</td><td>integer</td></tr>
+<tr><td><code>comment</code></td><td>Yorum</td><td>text</td></tr>
+<tr><td><code>import_key</code></td><td>İçe aktarma kimliği</td><td>varchar (14)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fk_user_creat</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_skill</code></td><td><a href="llx_hrm_skill.html"><code>llx_hrm_skill</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_evaluation</code></td><td><a href="llx_hrm_evaluation.html"><code>llx_hrm_evaluation</code></a></td><td>rowid ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/16-ik.md#llx_hrm_evaluationdet">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_hrm_evaluationdet.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

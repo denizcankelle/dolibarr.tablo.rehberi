@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_entrepot tablosu: Depolar | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_entrepot tablosu: Depolar. 23 alanın Türkçe açıklaması ve tipi: rowid, ref, datec, tms, entity, fk_project.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_entrepot.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_entrepot.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_entrepot.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_entrepot", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_entrepot.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m2">Stok ve Depo</a></nav>
+<h1><code>llx_entrepot</code> tablosu</h1>
+<p>Depolar. Dolibarr veritabanında, Stok ve Depo modülünde yer alır.</p>
+<p class="not">Ek alanlar <code>llx_entrepot_extrafields</code> tablosundadır; <code>fk_object = rowid</code> ile bağlanır.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>integer</td></tr>
+<tr><td><code>ref</code></td><td>Belge veya kayıt numarası</td><td>varchar (255)</td></tr>
+<tr><td><code>datec</code></td><td>Kayıt zamanı</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>entity</code></td><td>Şirket numarası (çok şirketli kullanımda)</td><td>integer</td></tr>
+<tr><td><code>fk_project</code></td><td>Proje</td><td>integer</td></tr>
+<tr><td><code>description</code></td><td>Açıklama</td><td>text</td></tr>
+<tr><td><code>lieu</code></td><td>Kısa adres veya konum adı</td><td>varchar (64)</td></tr>
+<tr><td><code>address</code></td><td>Adres</td><td>varchar (255)</td></tr>
+<tr><td><code>zip</code></td><td>Posta kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>town</code></td><td>Şehir</td><td>varchar (50)</td></tr>
+<tr><td><code>fk_departement</code></td><td>İl veya eyalet</td><td>integer</td></tr>
+<tr><td><code>fk_pays</code></td><td>Ülke</td><td>integer</td></tr>
+<tr><td><code>phone</code></td><td>Telefon</td><td>varchar (30)</td></tr>
+<tr><td><code>fax</code></td><td>Faks</td><td>varchar (30)</td></tr>
+<tr><td><code>barcode</code></td><td>Barkod</td><td>varchar (180)</td></tr>
+<tr><td><code>fk_barcode_type</code></td><td>Barkod tipi</td><td>integer</td></tr>
+<tr><td><code>warehouse_usage</code></td><td>Deponun kullanımı</td><td>integer</td></tr>
+<tr><td><code>statut</code></td><td>Durum (0 kapalı, 1 açık, 2 yalnızca iç hareketlere açık)</td><td>tinyint</td></tr>
+<tr><td><code>fk_user_author</code></td><td>Kaydı açan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>model_pdf</code></td><td>PDF şablonu</td><td>varchar (255)</td></tr>
+<tr><td><code>import_key</code></td><td>İçe aktarma kimliği</td><td>varchar (14)</td></tr>
+<tr><td><code>fk_parent</code></td><td>Üst kaydın numarası</td><td>integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fk_project</code></td><td><a href="llx_projet.html"><code>llx_projet</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_departement</code></td><td><a href="llx_c_departements.html"><code>llx_c_departements</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_pays</code></td><td><a href="llx_c_country.html"><code>llx_c_country</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_barcode_type</code></td><td><a href="llx_c_barcode_type.html"><code>llx_c_barcode_type</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_author</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="llx_societe.html"><code>llx_societe</code></a>, <a href="llx_product.html"><code>llx_product</code></a>, <a href="llx_product_stock.html"><code>llx_product_stock</code></a>, <a href="llx_product_warehouse_properties.html"><code>llx_product_warehouse_properties</code></a>, <a href="llx_stock_mouvement.html"><code>llx_stock_mouvement</code></a>, <a href="llx_stocktransfer_stocktransfer.html"><code>llx_stocktransfer_stocktransfer</code></a>, <a href="llx_stocktransfer_stocktransferline.html"><code>llx_stocktransfer_stocktransferline</code></a>, <a href="llx_inventory.html"><code>llx_inventory</code></a>, <a href="llx_inventorydet.html"><code>llx_inventorydet</code></a>, <a href="llx_propal.html"><code>llx_propal</code></a>, <a href="llx_commande.html"><code>llx_commande</code></a>, <a href="llx_expeditiondet.html"><code>llx_expeditiondet</code></a>, <a href="llx_expeditiondet_batch.html"><code>llx_expeditiondet_batch</code></a>, <a href="llx_facturedet.html"><code>llx_facturedet</code></a>, <a href="llx_receptiondet_batch.html"><code>llx_receptiondet_batch</code></a>, <a href="llx_bom_bom.html"><code>llx_bom_bom</code></a>, <a href="llx_mrp_mo.html"><code>llx_mrp_mo</code></a>, <a href="llx_mrp_production.html"><code>llx_mrp_production</code></a>, <a href="llx_user.html"><code>llx_user</code></a>, <a href="llx_categorie_warehouse.html"><code>llx_categorie_warehouse</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/03-stok.md#llx_entrepot">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_entrepot.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

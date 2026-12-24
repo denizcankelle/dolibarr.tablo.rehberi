@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_mrp_production table: Material and output lines of a manufacturing order | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_mrp_production: Material and output lines of a manufacturing order. Descriptions and types of its 21 fields: rowid, fk_mo, origin_id, origin_type, position, fk_product.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_mrp_production.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_mrp_production.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_mrp_production.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_mrp_production", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_mrp_production.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m11">Manufacturing</a></nav>
+<h1><code>llx_mrp_production</code> table</h1>
+<p>Material and output lines of a manufacturing order. Part of the Manufacturing module in the Dolibarr database.</p>
+<p class="not">Extra fields are in <code>llx_mrp_production_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>fk_mo</code></td><td>Manufacturing order number</td><td>integer</td></tr>
+<tr><td><code>origin_id</code></td><td>Number of the source record</td><td>integer</td></tr>
+<tr><td><code>origin_type</code></td><td>Type of the source record</td><td>varchar (10)</td></tr>
+<tr><td><code>position</code></td><td>Position</td><td>integer</td></tr>
+<tr><td><code>fk_product</code></td><td>Product</td><td>integer</td></tr>
+<tr><td><code>fk_warehouse</code></td><td>Warehouse</td><td>integer</td></tr>
+<tr><td><code>qty</code></td><td>Quantity</td><td>real</td></tr>
+<tr><td><code>qty_frozen</code></td><td>Is the quantity independent of the quantity produced?</td><td>smallint</td></tr>
+<tr><td><code>disable_stock_change</code></td><td>Make no stock movement?</td><td>smallint</td></tr>
+<tr><td><code>batch</code></td><td>Lot or serial number</td><td>varchar (128)</td></tr>
+<tr><td><code>role</code></td><td>Role of the line (<code>toconsume</code>, <code>toproduce</code>, <code>consumed</code>, <code>produced</code>)</td><td>varchar (10)</td></tr>
+<tr><td><code>fk_mrp_production</code></td><td>Production line the consumption belongs to</td><td>integer</td></tr>
+<tr><td><code>fk_stock_movement</code></td><td>Stock movement</td><td>integer</td></tr>
+<tr><td><code>date_creation</code></td><td>Creation time</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>fk_user_creat</code></td><td>User who created the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>User who last changed the record</td><td>integer</td></tr>
+<tr><td><code>import_key</code></td><td>Import ID</td><td>varchar (14)</td></tr>
+<tr><td><code>fk_default_workstation</code></td><td>Default workstation</td><td>integer</td></tr>
+<tr><td><code>fk_unit</code></td><td>Unit of measure</td><td>integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_mo</code></td><td><a href="llx_mrp_mo.html"><code>llx_mrp_mo</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_product</code></td><td><a href="llx_product.html"><code>llx_product</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_warehouse</code></td><td><a href="llx_entrepot.html"><code>llx_entrepot</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_stock_movement</code></td><td><a href="llx_stock_mouvement.html"><code>llx_stock_mouvement</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_creat</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_default_workstation</code></td><td><a href="llx_workstation_workstation.html"><code>llx_workstation_workstation</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_unit</code></td><td><a href="llx_c_units.html"><code>llx_c_units</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/12-uretim.md#llx_mrp_production">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_mrp_production.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

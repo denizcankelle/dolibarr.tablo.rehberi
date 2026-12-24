@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_socpeople table: Contacts and delivery addresses | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_socpeople: Contacts and delivery addresses. Descriptions and types of its 42 fields: rowid, datec, tms, fk_soc, entity, ref_ext.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_socpeople.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_socpeople.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_socpeople.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_socpeople", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_socpeople.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m0">Third Parties and Contacts</a></nav>
+<h1><code>llx_socpeople</code> table</h1>
+<p>Contacts and delivery addresses. Part of the Third Parties and Contacts module in the Dolibarr database.</p>
+<p class="not">Extra fields are in <code>llx_socpeople_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>datec</code></td><td>Creation time</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>fk_soc</code></td><td>Third party</td><td>integer</td></tr>
+<tr><td><code>entity</code></td><td>Company number (multi-company use)</td><td>integer</td></tr>
+<tr><td><code>ref_ext</code></td><td>Reference in an external system</td><td>varchar (255)</td></tr>
+<tr><td><code>name_alias</code></td><td>Alias</td><td>varchar (255)</td></tr>
+<tr><td><code>fk_parent</code></td><td>Number of the parent record</td><td>integer</td></tr>
+<tr><td><code>civility</code></td><td>Title</td><td>varchar (6)</td></tr>
+<tr><td><code>lastname</code></td><td>Last name</td><td>varchar (50)</td></tr>
+<tr><td><code>firstname</code></td><td>First name</td><td>varchar (50)</td></tr>
+<tr><td><code>address</code></td><td>Address</td><td>varchar (255)</td></tr>
+<tr><td><code>zip</code></td><td>Postcode</td><td>varchar (25)</td></tr>
+<tr><td><code>town</code></td><td>Town</td><td>varchar (255)</td></tr>
+<tr><td><code>fk_departement</code></td><td>Province or state</td><td>integer</td></tr>
+<tr><td><code>fk_pays</code></td><td>Country</td><td>integer</td></tr>
+<tr><td><code>geolat</code></td><td>Latitude</td><td>double (24,8)</td></tr>
+<tr><td><code>geolong</code></td><td>Longitude</td><td>double (24,8)</td></tr>
+<tr><td><code>geopoint</code></td><td>Geographic point</td><td>point</td></tr>
+<tr><td><code>birthday</code></td><td>Date of birth</td><td>date</td></tr>
+<tr><td><code>poste</code></td><td>Job title</td><td>varchar (255)</td></tr>
+<tr><td><code>phone</code></td><td>Phone</td><td>varchar (30)</td></tr>
+<tr><td><code>phone_perso</code></td><td>Personal phone</td><td>varchar (30)</td></tr>
+<tr><td><code>phone_mobile</code></td><td>Mobile phone</td><td>varchar (30)</td></tr>
+<tr><td><code>fax</code></td><td>Fax</td><td>varchar (30)</td></tr>
+<tr><td><code>url</code></td><td>Web address</td><td>varchar (255)</td></tr>
+<tr><td><code>email</code></td><td>E-mail</td><td>varchar (255)</td></tr>
+<tr><td><code>socialnetworks</code></td><td>Social network accounts (JSON)</td><td>text</td></tr>
+<tr><td><code>photo</code></td><td>Photo file</td><td>varchar (255)</td></tr>
+<tr><td><code>no_email</code></td><td>Do not send e-mail?</td><td>smallint</td></tr>
+<tr><td><code>priv</code></td><td>Is a private contact?</td><td>smallint</td></tr>
+<tr><td><code>fk_prospectlevel</code></td><td>Prospect potential</td><td>varchar (12)</td></tr>
+<tr><td><code>fk_stcommcontact</code></td><td>Prospect contact status</td><td>integer</td></tr>
+<tr><td><code>fk_user_creat</code></td><td>User who created the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>User who last changed the record</td><td>integer</td></tr>
+<tr><td><code>note_private</code></td><td>Private note</td><td>text</td></tr>
+<tr><td><code>note_public</code></td><td>Public note</td><td>text</td></tr>
+<tr><td><code>default_lang</code></td><td>Default language</td><td>varchar (6)</td></tr>
+<tr><td><code>canvas</code></td><td>Custom form name</td><td>varchar (32)</td></tr>
+<tr><td><code>import_key</code></td><td>Import ID</td><td>varchar (14)</td></tr>
+<tr><td><code>statut</code></td><td>Status</td><td>tinyint</td></tr>
+<tr><td><code>ip</code></td><td>IP address</td><td>varchar (250)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_soc</code></td><td><a href="llx_societe.html"><code>llx_societe</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_departement</code></td><td><a href="llx_c_departements.html"><code>llx_c_departements</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_pays</code></td><td><a href="llx_c_country.html"><code>llx_c_country</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_creat</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="llx_societe_contacts.html"><code>llx_societe_contacts</code></a>, <a href="llx_actioncomm.html"><code>llx_actioncomm</code></a>, <a href="llx_actioncomm_reminder.html"><code>llx_actioncomm_reminder</code></a>, <a href="llx_mailing_cibles.html"><code>llx_mailing_cibles</code></a>, <a href="llx_notify.html"><code>llx_notify</code></a>, <a href="llx_notify_def.html"><code>llx_notify_def</code></a>, <a href="llx_user.html"><code>llx_user</code></a>, <a href="llx_categorie_contact.html"><code>llx_categorie_contact</code></a>, <a href="llx_element_contact.html"><code>llx_element_contact</code></a>, <a href="llx_user_alert.html"><code>llx_user_alert</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/01-cari.md#llx_socpeople">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_socpeople.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_ticket table: Support tickets | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_ticket: Support tickets. Descriptions and types of its 37 fields: rowid, entity, ref, track_id, fk_soc, fk_project.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_ticket.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_ticket.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_ticket.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_ticket", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_ticket.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m13">Service and Support</a></nav>
+<h1><code>llx_ticket</code> table</h1>
+<p>Support tickets. Part of the Service and Support module in the Dolibarr database.</p>
+<p class="not">Extra fields are in <code>llx_ticket_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>entity</code></td><td>Company number (multi-company use)</td><td>integer</td></tr>
+<tr><td><code>ref</code></td><td>Reference number</td><td>varchar (128)</td></tr>
+<tr><td><code>track_id</code></td><td>Tracking ID</td><td>varchar (128)</td></tr>
+<tr><td><code>fk_soc</code></td><td>Third party</td><td>integer</td></tr>
+<tr><td><code>fk_project</code></td><td>Project</td><td>integer</td></tr>
+<tr><td><code>fk_contract</code></td><td>Contract</td><td>integer</td></tr>
+<tr><td><code>origin_email</code></td><td>E-mail that opened the ticket</td><td>varchar (128)</td></tr>
+<tr><td><code>fk_user_create</code></td><td>User who created the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_assign</code></td><td>Assigned user</td><td>integer</td></tr>
+<tr><td><code>subject</code></td><td>Subject</td><td>varchar (255)</td></tr>
+<tr><td><code>message</code></td><td>Message</td><td>mediumtext</td></tr>
+<tr><td><code>fk_statut</code></td><td>Status (0 unread, 1 read, 2 assigned, 3 in progress, 5 needs information, 7 waiting, 8 closed, 9 cancelled)</td><td>integer</td></tr>
+<tr><td><code>note_public</code></td><td>Public note</td><td>text</td></tr>
+<tr><td><code>note_private</code></td><td>Private note</td><td>text</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>User who last changed the record</td><td>integer</td></tr>
+<tr><td><code>resolution</code></td><td>Resolution</td><td>integer</td></tr>
+<tr><td><code>progress</code></td><td>Progress percentage</td><td>integer</td></tr>
+<tr><td><code>timing</code></td><td>Time spent</td><td>varchar (20)</td></tr>
+<tr><td><code>type_code</code></td><td>Type code</td><td>varchar (32)</td></tr>
+<tr><td><code>category_code</code></td><td>Category code</td><td>varchar (32)</td></tr>
+<tr><td><code>severity_code</code></td><td>Severity code</td><td>varchar (32)</td></tr>
+<tr><td><code>datec</code></td><td>Creation time</td><td>datetime</td></tr>
+<tr><td><code>date_read</code></td><td>First read date</td><td>datetime</td></tr>
+<tr><td><code>date_last_msg_sent</code></td><td>Last message date</td><td>datetime</td></tr>
+<tr><td><code>date_close</code></td><td>Closing date</td><td>datetime</td></tr>
+<tr><td><code>notify_tiers_at_create</code></td><td>Notify the third party on creation?</td><td>tinyint</td></tr>
+<tr><td><code>email_msgid</code></td><td>E-mail message ID</td><td>varchar (255)</td></tr>
+<tr><td><code>email_date</code></td><td>E-mail date</td><td>datetime</td></tr>
+<tr><td><code>ip</code></td><td>IP address</td><td>varchar (250)</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>model_pdf</code></td><td>PDF template</td><td>varchar (255)</td></tr>
+<tr><td><code>last_main_doc</code></td><td>Last generated document file</td><td>varchar (255)</td></tr>
+<tr><td><code>extraparams</code></td><td>Extra parameters (JSON)</td><td>varchar (255)</td></tr>
+<tr><td><code>barcode</code></td><td>Barcode</td><td>varchar (255)</td></tr>
+<tr><td><code>fk_barcode_type</code></td><td>Barcode type</td><td>integer</td></tr>
+<tr><td><code>import_key</code></td><td>Import ID</td><td>varchar (14)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_soc</code></td><td><a href="llx_societe.html"><code>llx_societe</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_project</code></td><td><a href="llx_projet.html"><code>llx_projet</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_contract</code></td><td><a href="llx_contrat.html"><code>llx_contrat</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_create</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_assign</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_barcode_type</code></td><td><a href="llx_c_barcode_type.html"><code>llx_c_barcode_type</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="llx_knowledgemanagement_knowledgerecord.html"><code>llx_knowledgemanagement_knowledgerecord</code></a>, <a href="llx_categorie_ticket.html"><code>llx_categorie_ticket</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/14-servis.md#llx_ticket">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_ticket.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>
