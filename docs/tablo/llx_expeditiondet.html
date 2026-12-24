@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_expeditiondet tablosu: Sevkiyat satırları | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_expeditiondet tablosu: Sevkiyat satırları. 13 alanın Türkçe açıklaması ve tipi: rowid, fk_expedition, fk_element, fk_elementdet, element_type, fk_product.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_expeditiondet.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_expeditiondet.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_expeditiondet.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_expeditiondet", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_expeditiondet.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m4">Sevkiyat ve Teslimat</a></nav>
+<h1><code>llx_expeditiondet</code> tablosu</h1>
+<p>Sevkiyat satırları. Dolibarr veritabanında, Sevkiyat ve Teslimat modülünde yer alır.</p>
+<p class="not">Ek alanlar <code>llx_expeditiondet_extrafields</code> tablosundadır; <code>fk_object = rowid</code> ile bağlanır.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>integer</td></tr>
+<tr><td><code>fk_expedition</code></td><td>Sevkiyat numarası</td><td>integer</td></tr>
+<tr><td><code>fk_element</code></td><td>Bağlı kaydın numarası</td><td>integer</td></tr>
+<tr><td><code>fk_elementdet</code></td><td>Kaynak belgenin satırı</td><td>integer</td></tr>
+<tr><td><code>element_type</code></td><td>Bağlı kaydın türü</td><td>varchar (50)</td></tr>
+<tr><td><code>fk_product</code></td><td>Ürün</td><td>integer</td></tr>
+<tr><td><code>fk_parent</code></td><td>Üst kaydın numarası</td><td>integer</td></tr>
+<tr><td><code>qty</code></td><td>Miktar</td><td>real</td></tr>
+<tr><td><code>fk_unit</code></td><td>Ölçü birimi</td><td>integer</td></tr>
+<tr><td><code>fk_entrepot</code></td><td>Depo</td><td>integer</td></tr>
+<tr><td><code>description</code></td><td>Açıklama</td><td>text</td></tr>
+<tr><td><code>rang</code></td><td>Satır sırası</td><td>integer</td></tr>
+<tr><td><code>extraparams</code></td><td>Ek parametreler (JSON)</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fk_expedition</code></td><td><a href="llx_expedition.html"><code>llx_expedition</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_product</code></td><td><a href="llx_product.html"><code>llx_product</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_unit</code></td><td><a href="llx_c_units.html"><code>llx_c_units</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_entrepot</code></td><td><a href="llx_entrepot.html"><code>llx_entrepot</code></a></td><td>rowid ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="llx_expeditiondet_batch.html"><code>llx_expeditiondet_batch</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/05-sevkiyat.md#llx_expeditiondet">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_expeditiondet.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

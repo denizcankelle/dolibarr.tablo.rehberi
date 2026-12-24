@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_adherent tablosu: Dernek üyeleri | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_adherent tablosu: Dernek üyeleri. 45 alanın Türkçe açıklaması ve tipi: rowid, ref, entity, ref_ext, gender, civility.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_adherent.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_adherent.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_adherent.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_adherent", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_adherent.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m16">Üyelik, Etkinlik ve Ortaklık</a></nav>
+<h1><code>llx_adherent</code> tablosu</h1>
+<p>Dernek üyeleri. Dolibarr veritabanında, Üyelik, Etkinlik ve Ortaklık modülünde yer alır.</p>
+<p class="not">Ek alanlar <code>llx_adherent_extrafields</code> tablosundadır; <code>fk_object = rowid</code> ile bağlanır.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>integer</td></tr>
+<tr><td><code>ref</code></td><td>Belge veya kayıt numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>entity</code></td><td>Şirket numarası (çok şirketli kullanımda)</td><td>integer</td></tr>
+<tr><td><code>ref_ext</code></td><td>Dış sistemdeki numarası</td><td>varchar (128)</td></tr>
+<tr><td><code>gender</code></td><td>Cinsiyet</td><td>varchar (10)</td></tr>
+<tr><td><code>civility</code></td><td>Hitap</td><td>varchar (6)</td></tr>
+<tr><td><code>lastname</code></td><td>Soyad</td><td>varchar (50)</td></tr>
+<tr><td><code>firstname</code></td><td>Kişinin adı</td><td>varchar (50)</td></tr>
+<tr><td><code>login</code></td><td>Kullanıcı adı</td><td>varchar (50)</td></tr>
+<tr><td><code>pass</code></td><td>Şifre (eski alan)</td><td>varchar (50)</td></tr>
+<tr><td><code>pass_crypted</code></td><td>Şifrenin özeti</td><td>varchar (128)</td></tr>
+<tr><td><code>fk_adherent_type</code></td><td>Üye tipi</td><td>integer</td></tr>
+<tr><td><code>morphy</code></td><td>Kişi mi kuruluş mu? (<code>phy</code> kişi, <code>mor</code> kuruluş)</td><td>varchar (3)</td></tr>
+<tr><td><code>societe</code></td><td>Kuruluş adı</td><td>varchar (128)</td></tr>
+<tr><td><code>fk_soc</code></td><td>Cari</td><td>integer</td></tr>
+<tr><td><code>address</code></td><td>Adres</td><td>text</td></tr>
+<tr><td><code>zip</code></td><td>Posta kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>town</code></td><td>Şehir</td><td>varchar (50)</td></tr>
+<tr><td><code>state_id</code></td><td>İl veya eyalet</td><td>integer</td></tr>
+<tr><td><code>country</code></td><td>Ülke</td><td>integer</td></tr>
+<tr><td><code>email</code></td><td>E-posta</td><td>varchar (255)</td></tr>
+<tr><td><code>url</code></td><td>Web adresi</td><td>varchar (255)</td></tr>
+<tr><td><code>socialnetworks</code></td><td>Sosyal medya hesapları (JSON)</td><td>text</td></tr>
+<tr><td><code>phone</code></td><td>Telefon</td><td>varchar (30)</td></tr>
+<tr><td><code>phone_perso</code></td><td>Kişisel telefon</td><td>varchar (30)</td></tr>
+<tr><td><code>phone_mobile</code></td><td>Cep telefonu</td><td>varchar (30)</td></tr>
+<tr><td><code>birth</code></td><td>Doğum tarihi</td><td>date</td></tr>
+<tr><td><code>birth_place</code></td><td>Doğum yeri</td><td>varchar (64)</td></tr>
+<tr><td><code>photo</code></td><td>Fotoğraf dosyası</td><td>varchar (255)</td></tr>
+<tr><td><code>statut</code></td><td>Durum</td><td>smallint</td></tr>
+<tr><td><code>public</code></td><td>Herkese açık mı?</td><td>smallint</td></tr>
+<tr><td><code>datefin</code></td><td>Üyelik bitiş tarihi</td><td>datetime</td></tr>
+<tr><td><code>default_lang</code></td><td>Varsayılan dil</td><td>varchar (6)</td></tr>
+<tr><td><code>note_private</code></td><td>İç not</td><td>text</td></tr>
+<tr><td><code>note_public</code></td><td>Belgede görünen not</td><td>text</td></tr>
+<tr><td><code>model_pdf</code></td><td>PDF şablonu</td><td>varchar (255)</td></tr>
+<tr><td><code>datevalid</code></td><td>Onay tarihi</td><td>datetime</td></tr>
+<tr><td><code>datec</code></td><td>Kayıt zamanı</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>fk_user_author</code></td><td>Kaydı açan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>fk_user_mod</code></td><td>Son değiştiren kullanıcı</td><td>integer</td></tr>
+<tr><td><code>fk_user_valid</code></td><td>Onaylayan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>canvas</code></td><td>Özel form adı</td><td>varchar (32)</td></tr>
+<tr><td><code>ip</code></td><td>IP adresi</td><td>varchar (250)</td></tr>
+<tr><td><code>import_key</code></td><td>İçe aktarma kimliği</td><td>varchar (14)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fk_adherent_type</code></td><td><a href="llx_adherent_type.html"><code>llx_adherent_type</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_soc</code></td><td><a href="llx_societe.html"><code>llx_societe</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>state_id</code></td><td><a href="llx_c_departements.html"><code>llx_c_departements</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>country</code></td><td><a href="llx_c_country.html"><code>llx_c_country</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_author</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_mod</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_valid</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="llx_user.html"><code>llx_user</code></a>, <a href="llx_subscription.html"><code>llx_subscription</code></a>, <a href="llx_partnership.html"><code>llx_partnership</code></a>, <a href="llx_categorie_member.html"><code>llx_categorie_member</code></a>, <a href="llx_oauth_token.html"><code>llx_oauth_token</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/17-uyelik.md#llx_adherent">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_adherent.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

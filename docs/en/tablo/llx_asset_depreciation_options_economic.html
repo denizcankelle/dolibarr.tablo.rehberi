@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_asset_depreciation_options_economic table: Economic depreciation options | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_asset_depreciation_options_economic: Economic depreciation options. Descriptions and types of its 13 fields: rowid, fk_asset, fk_asset_model, depreciation_type, accelerated_depreciation_option, degressive_coefficient.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_asset_depreciation_options_economic.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_asset_depreciation_options_economic.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_asset_depreciation_options_economic.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_asset_depreciation_options_economic", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_asset_depreciation_options_economic.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m10">Fixed Assets</a></nav>
+<h1><code>llx_asset_depreciation_options_economic</code> table</h1>
+<p>Economic depreciation options. Part of the Fixed Assets module in the Dolibarr database.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>fk_asset</code></td><td>Asset</td><td>integer</td></tr>
+<tr><td><code>fk_asset_model</code></td><td>Asset model</td><td>integer</td></tr>
+<tr><td><code>depreciation_type</code></td><td>Depreciation method (0 linear, 1 declining, 2 exceptional)</td><td>smallint</td></tr>
+<tr><td><code>accelerated_depreciation_option</code></td><td>Uses accelerated depreciation?</td><td>boolean</td></tr>
+<tr><td><code>degressive_coefficient</code></td><td>Declining balance coefficient</td><td>double (24,8)</td></tr>
+<tr><td><code>duration</code></td><td>Duration of the service</td><td>smallint</td></tr>
+<tr><td><code>duration_type</code></td><td>Duration unit (0 year, 1 month, 2 day)</td><td>smallint</td></tr>
+<tr><td><code>amount_base_depreciation_ht</code></td><td>Depreciation base</td><td>double (24,8)</td></tr>
+<tr><td><code>amount_base_deductible_ht</code></td><td>Maximum deductible amount</td><td>double (24,8)</td></tr>
+<tr><td><code>total_amount_last_depreciation_ht</code></td><td>Total of previous depreciation</td><td>double (24,8)</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>User who last changed the record</td><td>integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_asset</code></td><td><a href="llx_asset.html"><code>llx_asset</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_asset_model</code></td><td><a href="llx_asset_model.html"><code>llx_asset_model</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/11-varlik.md#llx_asset_depreciation_options_economic">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_asset_depreciation_options_economic.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

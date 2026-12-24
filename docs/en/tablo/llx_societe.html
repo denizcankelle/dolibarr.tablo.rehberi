@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_societe table: Third parties (customers, vendors, prospects) | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_societe: Third parties (customers, vendors, prospects). Descriptions and types of its 95 fields: rowid, nom, name_alias, entity, ref_ext, statut.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_societe.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_societe.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_societe.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_societe", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_societe.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m0">Third Parties and Contacts</a></nav>
+<h1><code>llx_societe</code> table</h1>
+<p>Third parties (customers, vendors, prospects). Part of the Third Parties and Contacts module in the Dolibarr database.</p>
+<p class="not">Extra fields are in <code>llx_societe_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>nom</code></td><td>Name of the third party</td><td>varchar (128)</td></tr>
+<tr><td><code>name_alias</code></td><td>Alias</td><td>varchar (128)</td></tr>
+<tr><td><code>entity</code></td><td>Company number (multi-company use)</td><td>integer</td></tr>
+<tr><td><code>ref_ext</code></td><td>Reference in an external system</td><td>varchar (255)</td></tr>
+<tr><td><code>statut</code></td><td>Status (deprecated, use <code>status</code>)</td><td>tinyint</td></tr>
+<tr><td><code>parent</code></td><td>Parent company</td><td>integer</td></tr>
+<tr><td><code>status</code></td><td>Status (1 active, 0 closed)</td><td>tinyint</td></tr>
+<tr><td><code>code_client</code></td><td>Customer code</td><td>varchar (24)</td></tr>
+<tr><td><code>code_fournisseur</code></td><td>Vendor code</td><td>varchar (24)</td></tr>
+<tr><td><code>accountancy_code_customer_general</code></td><td>Customer general ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>code_compta</code></td><td>Customer ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>accountancy_code_supplier_general</code></td><td>Vendor general ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>code_compta_fournisseur</code></td><td>Vendor ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>address</code></td><td>Address</td><td>varchar (255)</td></tr>
+<tr><td><code>zip</code></td><td>Postcode</td><td>varchar (25)</td></tr>
+<tr><td><code>town</code></td><td>Town</td><td>varchar (50)</td></tr>
+<tr><td><code>fk_departement</code></td><td>Province or state</td><td>integer</td></tr>
+<tr><td><code>fk_pays</code></td><td>Country</td><td>integer</td></tr>
+<tr><td><code>geolat</code></td><td>Latitude</td><td>double (24,8)</td></tr>
+<tr><td><code>geolong</code></td><td>Longitude</td><td>double (24,8)</td></tr>
+<tr><td><code>geopoint</code></td><td>Geographic point</td><td>point</td></tr>
+<tr><td><code>phone</code></td><td>Phone</td><td>varchar (30)</td></tr>
+<tr><td><code>phone_mobile</code></td><td>Mobile phone</td><td>varchar (30)</td></tr>
+<tr><td><code>fax</code></td><td>Fax</td><td>varchar (30)</td></tr>
+<tr><td><code>url</code></td><td>Web address</td><td>varchar (255)</td></tr>
+<tr><td><code>email</code></td><td>E-mail</td><td>varchar (128)</td></tr>
+<tr><td><code>fk_account</code></td><td>Bank account</td><td>integer</td></tr>
+<tr><td><code>socialnetworks</code></td><td>Social network accounts (JSON)</td><td>text</td></tr>
+<tr><td><code>fk_effectif</code></td><td>Staff size range</td><td>integer</td></tr>
+<tr><td><code>fk_typent</code></td><td>Third party type</td><td>integer</td></tr>
+<tr><td><code>fk_forme_juridique</code></td><td>Legal form</td><td>integer</td></tr>
+<tr><td><code>birth</code></td><td>Date of birth</td><td>date</td></tr>
+<tr><td><code>fk_currency</code></td><td>Currency code</td><td>varchar (3)</td></tr>
+<tr><td><code>siren</code></td><td>Professional ID 1 (varies by country)</td><td>varchar (128)</td></tr>
+<tr><td><code>siret</code></td><td>Professional ID 2 (varies by country)</td><td>varchar (128)</td></tr>
+<tr><td><code>ape</code></td><td>Professional ID 3 (varies by country)</td><td>varchar (128)</td></tr>
+<tr><td><code>idprof4</code></td><td>Professional ID 4 (varies by country)</td><td>varchar (128)</td></tr>
+<tr><td><code>idprof5</code></td><td>Professional ID 5 (varies by country)</td><td>varchar (128)</td></tr>
+<tr><td><code>idprof6</code></td><td>Professional ID 6 (varies by country)</td><td>varchar (128)</td></tr>
+<tr><td><code>tva_intra</code></td><td>VAT number</td><td>varchar (20)</td></tr>
+<tr><td><code>capital</code></td><td>Capital or principal</td><td>double (24,8)</td></tr>
+<tr><td><code>fk_stcomm</code></td><td>Prospect status</td><td>integer</td></tr>
+<tr><td><code>note_private</code></td><td>Private note</td><td>text</td></tr>
+<tr><td><code>note_public</code></td><td>Public note</td><td>text</td></tr>
+<tr><td><code>model_pdf</code></td><td>PDF template</td><td>varchar (255)</td></tr>
+<tr><td><code>last_main_doc</code></td><td>Last generated document file</td><td>varchar (255)</td></tr>
+<tr><td><code>client</code></td><td>Is a customer? (0 no, 1 customer, 2 prospect, 3 both)</td><td>tinyint</td></tr>
+<tr><td><code>fournisseur</code></td><td>Is a vendor?</td><td>tinyint</td></tr>
+<tr><td><code>supplier_account</code></td><td>Our account number at the vendor</td><td>varchar (32)</td></tr>
+<tr><td><code>fk_prospectlevel</code></td><td>Prospect potential</td><td>varchar (12)</td></tr>
+<tr><td><code>fk_incoterms</code></td><td>Incoterms</td><td>integer</td></tr>
+<tr><td><code>location_incoterms</code></td><td>Delivery place</td><td>varchar (255)</td></tr>
+<tr><td><code>customer_bad</code></td><td>Bad debt amount</td><td>tinyint</td></tr>
+<tr><td><code>customer_rate</code></td><td>Customer rating</td><td>real</td></tr>
+<tr><td><code>supplier_rate</code></td><td>Vendor rating</td><td>real</td></tr>
+<tr><td><code>remise_client</code></td><td>Customer discount percentage</td><td>real</td></tr>
+<tr><td><code>remise_supplier</code></td><td>Vendor discount percentage</td><td>real</td></tr>
+<tr><td><code>mode_reglement</code></td><td>Customer payment method</td><td>integer</td></tr>
+<tr><td><code>cond_reglement</code></td><td>Customer payment term</td><td>tinyint</td></tr>
+<tr><td><code>deposit_percent</code></td><td>Deposit percentage</td><td>varchar (63)</td></tr>
+<tr><td><code>transport_mode</code></td><td>Customer transport mode</td><td>tinyint</td></tr>
+<tr><td><code>mode_reglement_supplier</code></td><td>Vendor payment method</td><td>tinyint</td></tr>
+<tr><td><code>cond_reglement_supplier</code></td><td>Vendor payment term</td><td>tinyint</td></tr>
+<tr><td><code>transport_mode_supplier</code></td><td>Vendor transport mode</td><td>tinyint</td></tr>
+<tr><td><code>fk_shipping_method</code></td><td>Shipping method</td><td>integer</td></tr>
+<tr><td><code>tva_assuj</code></td><td>Is subject to VAT?</td><td>tinyint</td></tr>
+<tr><td><code>vatexemptcode</code></td><td>VAT exemption code</td><td>varchar (24)</td></tr>
+<tr><td><code>vat_reverse_charge</code></td><td>Reverse charge VAT?</td><td>tinyint</td></tr>
+<tr><td><code>localtax1_assuj</code></td><td>Is local tax 1 used?</td><td>tinyint</td></tr>
+<tr><td><code>localtax1_value</code></td><td>Local tax 1 value</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax2_assuj</code></td><td>Is local tax 2 used?</td><td>tinyint</td></tr>
+<tr><td><code>localtax2_value</code></td><td>Local tax 2 value</td><td>double (7,4)</td></tr>
+<tr><td><code>barcode</code></td><td>Barcode</td><td>varchar (180)</td></tr>
+<tr><td><code>fk_barcode_type</code></td><td>Barcode type</td><td>integer</td></tr>
+<tr><td><code>price_level</code></td><td>Price level</td><td>integer</td></tr>
+<tr><td><code>outstanding_limit</code></td><td>Outstanding limit</td><td>double (24,8)</td></tr>
+<tr><td><code>order_min_amount</code></td><td>Minimum order amount</td><td>double (24,8)</td></tr>
+<tr><td><code>supplier_order_min_amount</code></td><td>Vendor&#x27;s minimum order amount</td><td>double (24,8)</td></tr>
+<tr><td><code>default_lang</code></td><td>Default language</td><td>varchar (6)</td></tr>
+<tr><td><code>logo</code></td><td>Logo file</td><td>varchar (255)</td></tr>
+<tr><td><code>canvas</code></td><td>Custom form name</td><td>varchar (32)</td></tr>
+<tr><td><code>fk_warehouse</code></td><td>Warehouse</td><td>integer</td></tr>
+<tr><td><code>webservices_url</code></td><td>Web service address</td><td>varchar (255)</td></tr>
+<tr><td><code>webservices_key</code></td><td>Web service key</td><td>varchar (128)</td></tr>
+<tr><td><code>accountancy_code_sell</code></td><td>Sales ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>accountancy_code_buy</code></td><td>Purchase ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>datec</code></td><td>Creation time</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>fk_user_creat</code></td><td>User who created the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>User who last changed the record</td><td>integer</td></tr>
+<tr><td><code>fk_multicurrency</code></td><td>Currency</td><td>integer</td></tr>
+<tr><td><code>multicurrency_code</code></td><td>Currency of the document</td><td>varchar (3)</td></tr>
+<tr><td><code>ip</code></td><td>IP address</td><td>varchar (250)</td></tr>
+<tr><td><code>import_key</code></td><td>Import ID</td><td>varchar (14)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_departement</code></td><td><a href="llx_c_departements.html"><code>llx_c_departements</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_pays</code></td><td><a href="llx_c_country.html"><code>llx_c_country</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_account</code></td><td><a href="llx_bank_account.html"><code>llx_bank_account</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_effectif</code></td><td><a href="llx_c_effectif.html"><code>llx_c_effectif</code></a></td><td>matches id</td></tr>
+<tr><td><code>fk_typent</code></td><td><a href="llx_c_typent.html"><code>llx_c_typent</code></a></td><td>matches id</td></tr>
+<tr><td><code>fk_forme_juridique</code></td><td><a href="llx_c_forme_juridique.html"><code>llx_c_forme_juridique</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_stcomm</code></td><td><a href="llx_c_stcomm.html"><code>llx_c_stcomm</code></a></td><td>matches id</td></tr>
+<tr><td><code>fk_incoterms</code></td><td><a href="llx_c_incoterms.html"><code>llx_c_incoterms</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_shipping_method</code></td><td><a href="llx_c_shipment_mode.html"><code>llx_c_shipment_mode</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_barcode_type</code></td><td><a href="llx_c_barcode_type.html"><code>llx_c_barcode_type</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_warehouse</code></td><td><a href="llx_entrepot.html"><code>llx_entrepot</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_creat</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_multicurrency</code></td><td><a href="llx_multicurrency.html"><code>llx_multicurrency</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="llx_socpeople.html"><code>llx_socpeople</code></a>, <a href="llx_societe_contacts.html"><code>llx_societe_contacts</code></a>, <a href="llx_societe_commerciaux.html"><code>llx_societe_commerciaux</code></a>, <a href="llx_societe_account.html"><code>llx_societe_account</code></a>, <a href="llx_societe_rib.html"><code>llx_societe_rib</code></a>, <a href="llx_societe_remise.html"><code>llx_societe_remise</code></a>, <a href="llx_societe_remise_supplier.html"><code>llx_societe_remise_supplier</code></a>, <a href="llx_societe_remise_except.html"><code>llx_societe_remise_except</code></a>, <a href="llx_societe_prices.html"><code>llx_societe_prices</code></a>, <a href="llx_societe_perentity.html"><code>llx_societe_perentity</code></a>, <a href="llx_product_customer_price.html"><code>llx_product_customer_price</code></a>, <a href="llx_product_customer_price_log.html"><code>llx_product_customer_price_log</code></a>, <a href="llx_product_fournisseur_price.html"><code>llx_product_fournisseur_price</code></a>, <a href="llx_product_thirdparty.html"><code>llx_product_thirdparty</code></a>, <a href="llx_stocktransfer_stocktransfer.html"><code>llx_stocktransfer_stocktransfer</code></a>, <a href="llx_propal.html"><code>llx_propal</code></a>, <a href="llx_commande.html"><code>llx_commande</code></a>, <a href="llx_contrat.html"><code>llx_contrat</code></a>, <a href="llx_expedition.html"><code>llx_expedition</code></a>, <a href="llx_delivery.html"><code>llx_delivery</code></a>, <a href="llx_facture.html"><code>llx_facture</code></a>, <a href="llx_facture_rec.html"><code>llx_facture_rec</code></a>, <a href="llx_prelevement_lignes.html"><code>llx_prelevement_lignes</code></a>, <a href="llx_supplier_proposal.html"><code>llx_supplier_proposal</code></a>, <a href="llx_commande_fournisseur.html"><code>llx_commande_fournisseur</code></a>, <a href="llx_reception.html"><code>llx_reception</code></a>, <a href="llx_facture_fourn.html"><code>llx_facture_fourn</code></a>, <a href="llx_facture_fourn_rec.html"><code>llx_facture_fourn_rec</code></a>, <a href="llx_deplacement.html"><code>llx_deplacement</code></a>, <a href="llx_don.html"><code>llx_don</code></a>, <a href="llx_mrp_mo.html"><code>llx_mrp_mo</code></a>, <a href="llx_projet.html"><code>llx_projet</code></a>, <a href="llx_fichinter.html"><code>llx_fichinter</code></a>, <a href="llx_fichinter_rec.html"><code>llx_fichinter_rec</code></a>, <a href="llx_ticket.html"><code>llx_ticket</code></a>, <a href="llx_actioncomm.html"><code>llx_actioncomm</code></a>, <a href="llx_actioncomm_reminder.html"><code>llx_actioncomm_reminder</code></a>, <a href="llx_bookcal_calendar.html"><code>llx_bookcal_calendar</code></a>, <a href="llx_notify.html"><code>llx_notify</code></a>, <a href="llx_notify_def.html"><code>llx_notify_def</code></a>, <a href="llx_user.html"><code>llx_user</code></a>, <a href="llx_recruitment_recruitmentjobposition.html"><code>llx_recruitment_recruitmentjobposition</code></a>, <a href="llx_adherent.html"><code>llx_adherent</code></a>, <a href="llx_eventorganization_conferenceorboothattendee.html"><code>llx_eventorganization_conferenceorboothattendee</code></a>, <a href="llx_partnership.html"><code>llx_partnership</code></a>, <a href="llx_categorie.html"><code>llx_categorie</code></a>, <a href="llx_categorie_societe.html"><code>llx_categorie_societe</code></a>, <a href="llx_categorie_fournisseur.html"><code>llx_categorie_fournisseur</code></a>, <a href="llx_oauth_token.html"><code>llx_oauth_token</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/01-cari.md#llx_societe">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_societe.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

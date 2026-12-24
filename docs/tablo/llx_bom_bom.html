@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_bom_bom tablosu: Ürün ağaçları (reçeteler) | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_bom_bom tablosu: Ürün ağaçları (reçeteler). 23 alanın Türkçe açıklaması ve tipi: rowid, entity, ref, bomtype, label, fk_product.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_bom_bom.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_bom_bom.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_bom_bom.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_bom_bom", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_bom_bom.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m11">Üretim</a></nav>
+<h1><code>llx_bom_bom</code> tablosu</h1>
+<p>Ürün ağaçları (reçeteler). Dolibarr veritabanında, Üretim modülünde yer alır.</p>
+<p class="not">Ek alanlar <code>llx_bom_bom_extrafields</code> tablosundadır; <code>fk_object = rowid</code> ile bağlanır.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>integer</td></tr>
+<tr><td><code>entity</code></td><td>Şirket numarası (çok şirketli kullanımda)</td><td>integer</td></tr>
+<tr><td><code>ref</code></td><td>Belge veya kayıt numarası</td><td>varchar (128)</td></tr>
+<tr><td><code>bomtype</code></td><td>Reçete türü (0 üretim, 1 sökme)</td><td>integer</td></tr>
+<tr><td><code>label</code></td><td>Ad</td><td>varchar (255)</td></tr>
+<tr><td><code>fk_product</code></td><td>Ürün</td><td>integer</td></tr>
+<tr><td><code>description</code></td><td>Açıklama</td><td>text</td></tr>
+<tr><td><code>note_public</code></td><td>Belgede görünen not</td><td>text</td></tr>
+<tr><td><code>note_private</code></td><td>İç not</td><td>text</td></tr>
+<tr><td><code>fk_warehouse</code></td><td>Depo</td><td>integer</td></tr>
+<tr><td><code>qty</code></td><td>Miktar</td><td>double (24,8)</td></tr>
+<tr><td><code>efficiency</code></td><td>Verim</td><td>double (24,8)</td></tr>
+<tr><td><code>duration</code></td><td>Hizmet süresi</td><td>double (24,8)</td></tr>
+<tr><td><code>date_creation</code></td><td>Kayıt zamanı</td><td>datetime</td></tr>
+<tr><td><code>date_valid</code></td><td>Onay tarihi</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>fk_user_creat</code></td><td>Kaydı açan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>Son değiştiren kullanıcı</td><td>integer</td></tr>
+<tr><td><code>fk_user_valid</code></td><td>Onaylayan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>import_key</code></td><td>İçe aktarma kimliği</td><td>varchar (14)</td></tr>
+<tr><td><code>model_pdf</code></td><td>PDF şablonu</td><td>varchar (255)</td></tr>
+<tr><td><code>last_main_doc</code></td><td>Son oluşturulan belge dosyası</td><td>varchar (255)</td></tr>
+<tr><td><code>status</code></td><td>Durum (0 taslak, 1 etkin, 9 pasif)</td><td>integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fk_product</code></td><td><a href="llx_product.html"><code>llx_product</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_warehouse</code></td><td><a href="llx_entrepot.html"><code>llx_entrepot</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_creat</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_valid</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="llx_product.html"><code>llx_product</code></a>, <a href="llx_bom_bomline.html"><code>llx_bom_bomline</code></a>, <a href="llx_mrp_mo.html"><code>llx_mrp_mo</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/12-uretim.md#llx_bom_bom">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_bom_bom.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "tur": "sap",
+  "program": "Dolibarr",
+  "ad": "Dolibarr Tablo Rehberi",
+  "ad_en": "Dolibarr Table Guide",
+  "site": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/",
+  "depo": "https://github.com/denizcankelle/dolibarr.tablo.rehberi",
+  "renk": [
+    "#7a4b12",
+    "#e0b36a"
+  ],
+  "uyari": "Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.",
+  "uyari_en": "Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation."
+}

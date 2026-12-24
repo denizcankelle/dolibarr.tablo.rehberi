@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_product table: Product and service cards | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_product: Product and service cards. Descriptions and types of its 81 fields: rowid, ref, entity, ref_ext, datec, tms.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_product.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_product.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_product.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_product", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_product.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m1">Products and Services</a></nav>
+<h1><code>llx_product</code> table</h1>
+<p>Product and service cards. Part of the Products and Services module in the Dolibarr database.</p>
+<p class="not">Extra fields are in <code>llx_product_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>ref</code></td><td>Reference number</td><td>varchar (128)</td></tr>
+<tr><td><code>entity</code></td><td>Company number (multi-company use)</td><td>integer</td></tr>
+<tr><td><code>ref_ext</code></td><td>Reference in an external system</td><td>varchar (128)</td></tr>
+<tr><td><code>datec</code></td><td>Creation time</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>fk_parent</code></td><td>Number of the parent record</td><td>integer</td></tr>
+<tr><td><code>label</code></td><td>Name</td><td>varchar (255)</td></tr>
+<tr><td><code>description</code></td><td>Description</td><td>text</td></tr>
+<tr><td><code>note_public</code></td><td>Public note</td><td>mediumtext</td></tr>
+<tr><td><code>note</code></td><td>Note</td><td>mediumtext</td></tr>
+<tr><td><code>customcode</code></td><td>Customs code</td><td>varchar (32)</td></tr>
+<tr><td><code>fk_country</code></td><td>Country</td><td>integer</td></tr>
+<tr><td><code>fk_state</code></td><td>Province or state</td><td>integer</td></tr>
+<tr><td><code>price</code></td><td>Price</td><td>double (24,8)</td></tr>
+<tr><td><code>price_ttc</code></td><td>Price including VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>price_min</code></td><td>Minimum sales price (excluding VAT)</td><td>double (24,8)</td></tr>
+<tr><td><code>price_min_ttc</code></td><td>Minimum sales price (including VAT)</td><td>double (24,8)</td></tr>
+<tr><td><code>price_base_type</code></td><td>Price basis (<code>HT</code> excluding VAT, <code>TTC</code> including VAT)</td><td>varchar (3)</td></tr>
+<tr><td><code>price_label</code></td><td>Price label</td><td>varchar (255)</td></tr>
+<tr><td><code>cost_price</code></td><td>Cost price</td><td>double (24,8)</td></tr>
+<tr><td><code>default_vat_code</code></td><td>Default VAT code</td><td>varchar (10)</td></tr>
+<tr><td><code>tva_tx</code></td><td>VAT rate</td><td>double (7,4)</td></tr>
+<tr><td><code>recuperableonly</code></td><td>VAT flag specific to France</td><td>integer</td></tr>
+<tr><td><code>localtax1_tx</code></td><td>Local tax 1 rate</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax1_type</code></td><td>Local tax 1 type</td><td>varchar (10)</td></tr>
+<tr><td><code>localtax2_tx</code></td><td>Local tax 2 rate</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax2_type</code></td><td>Local tax 2 type</td><td>varchar (10)</td></tr>
+<tr><td><code>fk_user_author</code></td><td>User who created the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>User who last changed the record</td><td>integer</td></tr>
+<tr><td><code>tosell</code></td><td>Is for sale?</td><td>tinyint</td></tr>
+<tr><td><code>tobuy</code></td><td>Is for purchase?</td><td>tinyint</td></tr>
+<tr><td><code>tobatch</code></td><td>Lot or serial tracking (0 none, 1 lot, 2 serial)</td><td>tinyint</td></tr>
+<tr><td><code>batch_mask</code></td><td>Lot or serial number pattern</td><td>varchar (32)</td></tr>
+<tr><td><code>fk_product_type</code></td><td>Type (0 product, 1 service)</td><td>integer</td></tr>
+<tr><td><code>duration</code></td><td>Duration of the service</td><td>varchar (6)</td></tr>
+<tr><td><code>seuil_stock_alerte</code></td><td>Stock alert level</td><td>float</td></tr>
+<tr><td><code>url</code></td><td>Web address</td><td>varchar (255)</td></tr>
+<tr><td><code>barcode</code></td><td>Barcode</td><td>varchar (180)</td></tr>
+<tr><td><code>fk_barcode_type</code></td><td>Barcode type</td><td>integer</td></tr>
+<tr><td><code>accountancy_code_sell</code></td><td>Sales ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>accountancy_code_sell_intra</code></td><td>Intra-EU sales ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>accountancy_code_sell_export</code></td><td>Export sales ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>accountancy_code_buy</code></td><td>Purchase ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>accountancy_code_buy_intra</code></td><td>Intra-EU purchase ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>accountancy_code_buy_export</code></td><td>Import ledger account</td><td>varchar (32)</td></tr>
+<tr><td><code>partnumber</code></td><td>Part number</td><td>varchar (32)</td></tr>
+<tr><td><code>net_measure</code></td><td>Net measure</td><td>float</td></tr>
+<tr><td><code>net_measure_units</code></td><td>Net measure unit</td><td>tinyint</td></tr>
+<tr><td><code>weight</code></td><td>Weight</td><td>float</td></tr>
+<tr><td><code>weight_units</code></td><td>Weight unit</td><td>tinyint</td></tr>
+<tr><td><code>length</code></td><td>Length</td><td>float</td></tr>
+<tr><td><code>length_units</code></td><td>Length unit</td><td>tinyint</td></tr>
+<tr><td><code>width</code></td><td>Width</td><td>float</td></tr>
+<tr><td><code>width_units</code></td><td>Width unit</td><td>tinyint</td></tr>
+<tr><td><code>height</code></td><td>Height</td><td>float</td></tr>
+<tr><td><code>height_units</code></td><td>Height unit</td><td>tinyint</td></tr>
+<tr><td><code>surface</code></td><td>Surface area</td><td>float</td></tr>
+<tr><td><code>surface_units</code></td><td>Surface unit</td><td>tinyint</td></tr>
+<tr><td><code>volume</code></td><td>Volume</td><td>float</td></tr>
+<tr><td><code>volume_units</code></td><td>Volume unit</td><td>tinyint</td></tr>
+<tr><td><code>stockable_product</code></td><td>Is stock tracked?</td><td>integer</td></tr>
+<tr><td><code>stock</code></td><td>Total stock on hand (calculated and stored)</td><td>real</td></tr>
+<tr><td><code>pmp</code></td><td>Weighted average cost</td><td>double (24,8)</td></tr>
+<tr><td><code>fk_default_warehouse</code></td><td>Default warehouse</td><td>integer</td></tr>
+<tr><td><code>fk_default_bom</code></td><td>Default bill of materials</td><td>integer</td></tr>
+<tr><td><code>fk_default_workstation</code></td><td>Default workstation</td><td>integer</td></tr>
+<tr><td><code>canvas</code></td><td>Custom form name</td><td>varchar (32)</td></tr>
+<tr><td><code>finished</code></td><td>Nature of the product (0 raw material, 1 finished)</td><td>tinyint</td></tr>
+<tr><td><code>lifetime</code></td><td>Lifetime</td><td>integer</td></tr>
+<tr><td><code>qc_frequency</code></td><td>Quality control frequency</td><td>integer</td></tr>
+<tr><td><code>hidden</code></td><td>Is hidden?</td><td>tinyint</td></tr>
+<tr><td><code>import_key</code></td><td>Import ID</td><td>varchar (14)</td></tr>
+<tr><td><code>model_pdf</code></td><td>PDF template</td><td>varchar (255)</td></tr>
+<tr><td><code>fk_price_expression</code></td><td>Price formula</td><td>integer</td></tr>
+<tr><td><code>desiredstock</code></td><td>Desired stock</td><td>float</td></tr>
+<tr><td><code>fk_unit</code></td><td>Unit of measure</td><td>integer</td></tr>
+<tr><td><code>fk_project</code></td><td>Project</td><td>integer</td></tr>
+<tr><td><code>mandatory_period</code></td><td>Is a period required?</td><td>tinyint</td></tr>
+<tr><td><code>last_main_doc</code></td><td>Last generated document file</td><td>varchar (255)</td></tr>
+<tr><td><code>packaging</code></td><td>Packaging quantity</td><td>float (24,8)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_country</code></td><td><a href="llx_c_country.html"><code>llx_c_country</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_state</code></td><td><a href="llx_c_departements.html"><code>llx_c_departements</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_author</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_barcode_type</code></td><td><a href="llx_c_barcode_type.html"><code>llx_c_barcode_type</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_default_warehouse</code></td><td><a href="llx_entrepot.html"><code>llx_entrepot</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_default_bom</code></td><td><a href="llx_bom_bom.html"><code>llx_bom_bom</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_default_workstation</code></td><td><a href="llx_workstation_workstation.html"><code>llx_workstation_workstation</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>finished</code></td><td><a href="llx_c_product_nature.html"><code>llx_c_product_nature</code></a></td><td>matches code</td></tr>
+<tr><td><code>fk_price_expression</code></td><td><a href="llx_c_price_expression.html"><code>llx_c_price_expression</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_unit</code></td><td><a href="llx_c_units.html"><code>llx_c_units</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_project</code></td><td><a href="llx_projet.html"><code>llx_projet</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="llx_product_lang.html"><code>llx_product_lang</code></a>, <a href="llx_product_association.html"><code>llx_product_association</code></a>, <a href="llx_product_perentity.html"><code>llx_product_perentity</code></a>, <a href="llx_product_price.html"><code>llx_product_price</code></a>, <a href="llx_product_customer_price.html"><code>llx_product_customer_price</code></a>, <a href="llx_product_customer_price_log.html"><code>llx_product_customer_price_log</code></a>, <a href="llx_product_fournisseur_price.html"><code>llx_product_fournisseur_price</code></a>, <a href="llx_product_thirdparty.html"><code>llx_product_thirdparty</code></a>, <a href="llx_product_attribute_combination.html"><code>llx_product_attribute_combination</code></a>, <a href="llx_product_stock.html"><code>llx_product_stock</code></a>, <a href="llx_product_lot.html"><code>llx_product_lot</code></a>, <a href="llx_product_warehouse_properties.html"><code>llx_product_warehouse_properties</code></a>, <a href="llx_stock_mouvement.html"><code>llx_stock_mouvement</code></a>, <a href="llx_stocktransfer_stocktransferline.html"><code>llx_stocktransfer_stocktransferline</code></a>, <a href="llx_inventory.html"><code>llx_inventory</code></a>, <a href="llx_inventorydet.html"><code>llx_inventorydet</code></a>, <a href="llx_propaldet.html"><code>llx_propaldet</code></a>, <a href="llx_propal_merge_pdf_product.html"><code>llx_propal_merge_pdf_product</code></a>, <a href="llx_commandedet.html"><code>llx_commandedet</code></a>, <a href="llx_contratdet.html"><code>llx_contratdet</code></a>, <a href="llx_expeditiondet.html"><code>llx_expeditiondet</code></a>, <a href="llx_deliverydet.html"><code>llx_deliverydet</code></a>, <a href="llx_facturedet.html"><code>llx_facturedet</code></a>, <a href="llx_facturedet_rec.html"><code>llx_facturedet_rec</code></a>, <a href="llx_supplier_proposaldet.html"><code>llx_supplier_proposaldet</code></a>, <a href="llx_commande_fournisseurdet.html"><code>llx_commande_fournisseurdet</code></a>, <a href="llx_receptiondet_batch.html"><code>llx_receptiondet_batch</code></a>, <a href="llx_facture_fourn_det.html"><code>llx_facture_fourn_det</code></a>, <a href="llx_facture_fourn_det_rec.html"><code>llx_facture_fourn_det_rec</code></a>, <a href="llx_bom_bom.html"><code>llx_bom_bom</code></a>, <a href="llx_bom_bomline.html"><code>llx_bom_bomline</code></a>, <a href="llx_mrp_mo.html"><code>llx_mrp_mo</code></a>, <a href="llx_mrp_production.html"><code>llx_mrp_production</code></a>, <a href="llx_element_time.html"><code>llx_element_time</code></a>, <a href="llx_fichinterdet_rec.html"><code>llx_fichinterdet_rec</code></a>, <a href="llx_categorie_product.html"><code>llx_categorie_product</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/02-urun.md#llx_product">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_product.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

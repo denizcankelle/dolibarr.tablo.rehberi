@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_adherent table: Members of a foundation | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_adherent: Members of a foundation. Descriptions and types of its 45 fields: rowid, ref, entity, ref_ext, gender, civility.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_adherent.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_adherent.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_adherent.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_adherent", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_adherent.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m16">Membership, Events and Partnership</a></nav>
+<h1><code>llx_adherent</code> table</h1>
+<p>Members of a foundation. Part of the Membership, Events and Partnership module in the Dolibarr database.</p>
+<p class="not">Extra fields are in <code>llx_adherent_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>ref</code></td><td>Reference number</td><td>varchar (30)</td></tr>
+<tr><td><code>entity</code></td><td>Company number (multi-company use)</td><td>integer</td></tr>
+<tr><td><code>ref_ext</code></td><td>Reference in an external system</td><td>varchar (128)</td></tr>
+<tr><td><code>gender</code></td><td>Gender</td><td>varchar (10)</td></tr>
+<tr><td><code>civility</code></td><td>Title</td><td>varchar (6)</td></tr>
+<tr><td><code>lastname</code></td><td>Last name</td><td>varchar (50)</td></tr>
+<tr><td><code>firstname</code></td><td>First name</td><td>varchar (50)</td></tr>
+<tr><td><code>login</code></td><td>Login name</td><td>varchar (50)</td></tr>
+<tr><td><code>pass</code></td><td>Password (old field)</td><td>varchar (50)</td></tr>
+<tr><td><code>pass_crypted</code></td><td>Password hash</td><td>varchar (128)</td></tr>
+<tr><td><code>fk_adherent_type</code></td><td>Member type</td><td>integer</td></tr>
+<tr><td><code>morphy</code></td><td>Person or organisation? (<code>phy</code> person, <code>mor</code> organisation)</td><td>varchar (3)</td></tr>
+<tr><td><code>societe</code></td><td>Organisation name</td><td>varchar (128)</td></tr>
+<tr><td><code>fk_soc</code></td><td>Third party</td><td>integer</td></tr>
+<tr><td><code>address</code></td><td>Address</td><td>text</td></tr>
+<tr><td><code>zip</code></td><td>Postcode</td><td>varchar (30)</td></tr>
+<tr><td><code>town</code></td><td>Town</td><td>varchar (50)</td></tr>
+<tr><td><code>state_id</code></td><td>Province or state</td><td>integer</td></tr>
+<tr><td><code>country</code></td><td>Country</td><td>integer</td></tr>
+<tr><td><code>email</code></td><td>E-mail</td><td>varchar (255)</td></tr>
+<tr><td><code>url</code></td><td>Web address</td><td>varchar (255)</td></tr>
+<tr><td><code>socialnetworks</code></td><td>Social network accounts (JSON)</td><td>text</td></tr>
+<tr><td><code>phone</code></td><td>Phone</td><td>varchar (30)</td></tr>
+<tr><td><code>phone_perso</code></td><td>Personal phone</td><td>varchar (30)</td></tr>
+<tr><td><code>phone_mobile</code></td><td>Mobile phone</td><td>varchar (30)</td></tr>
+<tr><td><code>birth</code></td><td>Date of birth</td><td>date</td></tr>
+<tr><td><code>birth_place</code></td><td>Place of birth</td><td>varchar (64)</td></tr>
+<tr><td><code>photo</code></td><td>Photo file</td><td>varchar (255)</td></tr>
+<tr><td><code>statut</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>public</code></td><td>Is public?</td><td>smallint</td></tr>
+<tr><td><code>datefin</code></td><td>Membership end date</td><td>datetime</td></tr>
+<tr><td><code>default_lang</code></td><td>Default language</td><td>varchar (6)</td></tr>
+<tr><td><code>note_private</code></td><td>Private note</td><td>text</td></tr>
+<tr><td><code>note_public</code></td><td>Public note</td><td>text</td></tr>
+<tr><td><code>model_pdf</code></td><td>PDF template</td><td>varchar (255)</td></tr>
+<tr><td><code>datevalid</code></td><td>Validation date</td><td>datetime</td></tr>
+<tr><td><code>datec</code></td><td>Creation time</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>fk_user_author</code></td><td>User who created the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_mod</code></td><td>User who last changed the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_valid</code></td><td>User who validated it</td><td>integer</td></tr>
+<tr><td><code>canvas</code></td><td>Custom form name</td><td>varchar (32)</td></tr>
+<tr><td><code>ip</code></td><td>IP address</td><td>varchar (250)</td></tr>
+<tr><td><code>import_key</code></td><td>Import ID</td><td>varchar (14)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_adherent_type</code></td><td><a href="llx_adherent_type.html"><code>llx_adherent_type</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_soc</code></td><td><a href="llx_societe.html"><code>llx_societe</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>state_id</code></td><td><a href="llx_c_departements.html"><code>llx_c_departements</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>country</code></td><td><a href="llx_c_country.html"><code>llx_c_country</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_author</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_mod</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_valid</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="llx_user.html"><code>llx_user</code></a>, <a href="llx_subscription.html"><code>llx_subscription</code></a>, <a href="llx_partnership.html"><code>llx_partnership</code></a>, <a href="llx_categorie_member.html"><code>llx_categorie_member</code></a>, <a href="llx_oauth_token.html"><code>llx_oauth_token</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/17-uyelik.md#llx_adherent">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_adherent.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_payment_salary table: Salary payments | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_payment_salary: Salary payments. Descriptions and types of its 21 fields: rowid, ref, tms, datec, fk_user, datep.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_payment_salary.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_payment_salary.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_payment_salary.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_payment_salary", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_payment_salary.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m15">Human Resources</a></nav>
+<h1><code>llx_payment_salary</code> table</h1>
+<p>Salary payments. Part of the Human Resources module in the Dolibarr database.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>ref</code></td><td>Reference number</td><td>varchar (30)</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>datec</code></td><td>Creation time</td><td>datetime</td></tr>
+<tr><td><code>fk_user</code></td><td>User</td><td>integer</td></tr>
+<tr><td><code>datep</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>datev</code></td><td>Value date</td><td>date</td></tr>
+<tr><td><code>salary</code></td><td>Monthly salary</td><td>double (24,8)</td></tr>
+<tr><td><code>amount</code></td><td>Amount</td><td>double (24,8)</td></tr>
+<tr><td><code>fk_projet</code></td><td>Project</td><td>integer</td></tr>
+<tr><td><code>fk_typepayment</code></td><td>Payment method</td><td>integer</td></tr>
+<tr><td><code>num_payment</code></td><td>Payment or cheque number</td><td>varchar (50)</td></tr>
+<tr><td><code>label</code></td><td>Name</td><td>varchar (255)</td></tr>
+<tr><td><code>datesp</code></td><td>Period start</td><td>date</td></tr>
+<tr><td><code>dateep</code></td><td>Period end</td><td>date</td></tr>
+<tr><td><code>entity</code></td><td>Company number (multi-company use)</td><td>integer</td></tr>
+<tr><td><code>note</code></td><td>Note</td><td>text</td></tr>
+<tr><td><code>fk_bank</code></td><td>Bank movement</td><td>integer</td></tr>
+<tr><td><code>fk_user_author</code></td><td>User who created the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>User who last changed the record</td><td>integer</td></tr>
+<tr><td><code>fk_salary</code></td><td>Salary record</td><td>integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_user</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_projet</code></td><td><a href="llx_projet.html"><code>llx_projet</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_typepayment</code></td><td><a href="llx_c_paiement.html"><code>llx_c_paiement</code></a></td><td>matches id</td></tr>
+<tr><td><code>fk_bank</code></td><td><a href="llx_bank.html"><code>llx_bank</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_author</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_salary</code></td><td><a href="llx_salary.html"><code>llx_salary</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/16-ik.md#llx_payment_salary">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_payment_salary.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

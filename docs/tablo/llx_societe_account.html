@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_societe_account tablosu: Carinin portal ve ödeme sistemi hesapları | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_societe_account tablosu: Carinin portal ve ödeme sistemi hesapları. 19 alanın Türkçe açıklaması ve tipi: rowid, entity, login, pass_crypted, fk_soc, fk_website.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_societe_account.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_societe_account.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_societe_account.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_societe_account", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_societe_account.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m0">Cari Hesaplar ve Kişiler</a></nav>
+<h1><code>llx_societe_account</code> tablosu</h1>
+<p>Carinin portal ve ödeme sistemi hesapları. Dolibarr veritabanında, Cari Hesaplar ve Kişiler modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>integer</td></tr>
+<tr><td><code>entity</code></td><td>Şirket numarası (çok şirketli kullanımda)</td><td>integer</td></tr>
+<tr><td><code>login</code></td><td>Kullanıcı adı</td><td>varchar (128)</td></tr>
+<tr><td><code>pass_crypted</code></td><td>Şifrenin özeti</td><td>varchar (128)</td></tr>
+<tr><td><code>fk_soc</code></td><td>Cari</td><td>integer</td></tr>
+<tr><td><code>fk_website</code></td><td>Web sitesi</td><td>integer</td></tr>
+<tr><td><code>site</code></td><td>Site adı</td><td>varchar (128)</td></tr>
+<tr><td><code>site_account</code></td><td>Dış sistemdeki hesabımız</td><td>varchar (128)</td></tr>
+<tr><td><code>key_account</code></td><td>Dış sistemdeki hesap kimliği</td><td>varchar (128)</td></tr>
+<tr><td><code>note_private</code></td><td>İç not</td><td>text</td></tr>
+<tr><td><code>date_last_login</code></td><td>Son giriş zamanı</td><td>datetime</td></tr>
+<tr><td><code>date_previous_login</code></td><td>Önceki giriş zamanı</td><td>datetime</td></tr>
+<tr><td><code>date_creation</code></td><td>Kayıt zamanı</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>fk_user_creat</code></td><td>Kaydı açan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>Son değiştiren kullanıcı</td><td>integer</td></tr>
+<tr><td><code>ip</code></td><td>IP adresi</td><td>varchar (250)</td></tr>
+<tr><td><code>import_key</code></td><td>İçe aktarma kimliği</td><td>varchar (14)</td></tr>
+<tr><td><code>status</code></td><td>Durum</td><td>integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fk_soc</code></td><td><a href="llx_societe.html"><code>llx_societe</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_website</code></td><td><a href="llx_website.html"><code>llx_website</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_creat</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/01-cari.md#llx_societe_account">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_societe_account.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

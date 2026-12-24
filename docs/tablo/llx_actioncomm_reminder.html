@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_actioncomm_reminder tablosu: Olay hatırlatmaları | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_actioncomm_reminder tablosu: Olay hatırlatmaları. 14 alanın Türkçe açıklaması ve tipi: rowid, dateremind, typeremind, fk_user, fk_soc, fk_contact.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_actioncomm_reminder.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_actioncomm_reminder.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_actioncomm_reminder.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_actioncomm_reminder", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_actioncomm_reminder.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m14">Ajanda ve İletişim</a></nav>
+<h1><code>llx_actioncomm_reminder</code> tablosu</h1>
+<p>Olay hatırlatmaları. Dolibarr veritabanında, Ajanda ve İletişim modülünde yer alır.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>integer</td></tr>
+<tr><td><code>dateremind</code></td><td>Hatırlatma zamanı</td><td>datetime</td></tr>
+<tr><td><code>typeremind</code></td><td>Hatırlatma yolu</td><td>varchar (32)</td></tr>
+<tr><td><code>fk_user</code></td><td>Kullanıcı</td><td>integer</td></tr>
+<tr><td><code>fk_soc</code></td><td>Cari</td><td>integer</td></tr>
+<tr><td><code>fk_contact</code></td><td>Kişi</td><td>integer</td></tr>
+<tr><td><code>offsetvalue</code></td><td>Kaç birim önce</td><td>integer</td></tr>
+<tr><td><code>offsetunit</code></td><td>Süre birimi</td><td>varchar (1)</td></tr>
+<tr><td><code>status</code></td><td>Durum</td><td>integer</td></tr>
+<tr><td><code>datedone</code></td><td>Hatırlatmanın gönderildiği zaman</td><td>datetime</td></tr>
+<tr><td><code>lasterror</code></td><td>Son hata</td><td>varchar (128)</td></tr>
+<tr><td><code>entity</code></td><td>Şirket numarası (çok şirketli kullanımda)</td><td>integer</td></tr>
+<tr><td><code>fk_actioncomm</code></td><td>Ajanda olayı</td><td>integer</td></tr>
+<tr><td><code>fk_email_template</code></td><td>E-posta şablonu</td><td>integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fk_user</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_soc</code></td><td><a href="llx_societe.html"><code>llx_societe</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_contact</code></td><td><a href="llx_socpeople.html"><code>llx_socpeople</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_actioncomm</code></td><td><a href="llx_actioncomm.html"><code>llx_actioncomm</code></a></td><td>id ile eşleşir</td></tr>
+<tr><td><code>fk_email_template</code></td><td><a href="llx_c_email_templates.html"><code>llx_c_email_templates</code></a></td><td>rowid ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/15-ajanda.md#llx_actioncomm_reminder">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_actioncomm_reminder.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

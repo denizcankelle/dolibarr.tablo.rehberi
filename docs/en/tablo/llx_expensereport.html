@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_expensereport table: Expense reports | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_expensereport: Expense reports. Descriptions and types of its 44 fields: rowid, ref, entity, ref_ext, total_ht, total_tva.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_expensereport.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_expensereport.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_expensereport.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_expensereport", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_expensereport.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m9">Taxes, Expenses and Loans</a></nav>
+<h1><code>llx_expensereport</code> table</h1>
+<p>Expense reports. Part of the Taxes, Expenses and Loans module in the Dolibarr database.</p>
+<p class="not">Extra fields are in <code>llx_expensereport_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>ref</code></td><td>Reference number</td><td>varchar (50)</td></tr>
+<tr><td><code>entity</code></td><td>Company number (multi-company use)</td><td>integer</td></tr>
+<tr><td><code>ref_ext</code></td><td>Reference in an external system</td><td>integer</td></tr>
+<tr><td><code>total_ht</code></td><td>Total excluding VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>total_tva</code></td><td>Total VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>localtax1</code></td><td>Local tax 1</td><td>double (24,8)</td></tr>
+<tr><td><code>localtax2</code></td><td>Local tax 2</td><td>double (24,8)</td></tr>
+<tr><td><code>total_ttc</code></td><td>Total including VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>date_debut</code></td><td>Start date</td><td>date</td></tr>
+<tr><td><code>date_fin</code></td><td>End date</td><td>date</td></tr>
+<tr><td><code>date_create</code></td><td>Creation time</td><td>datetime</td></tr>
+<tr><td><code>date_valid</code></td><td>Validation date</td><td>datetime</td></tr>
+<tr><td><code>date_approve</code></td><td>Approval date</td><td>datetime</td></tr>
+<tr><td><code>date_refuse</code></td><td>Rejection date</td><td>datetime</td></tr>
+<tr><td><code>date_cancel</code></td><td>Cancellation date</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>fk_user_author</code></td><td>User who created the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_creat</code></td><td>User who created the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>User who last changed the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_valid</code></td><td>User who validated it</td><td>integer</td></tr>
+<tr><td><code>fk_user_validator</code></td><td>User who will approve it</td><td>integer</td></tr>
+<tr><td><code>fk_user_approve</code></td><td>User who approved it</td><td>integer</td></tr>
+<tr><td><code>fk_user_refuse</code></td><td>User who refused it</td><td>integer</td></tr>
+<tr><td><code>fk_user_cancel</code></td><td>User who cancelled it</td><td>integer</td></tr>
+<tr><td><code>fk_statut</code></td><td>Status (0 draft, 2 waiting for approval, 4 cancelled, 5 approved, 6 paid, 99 refused)</td><td>integer</td></tr>
+<tr><td><code>fk_c_paiement</code></td><td>Payment method</td><td>integer</td></tr>
+<tr><td><code>paid</code></td><td>Is paid?</td><td>smallint</td></tr>
+<tr><td><code>note_public</code></td><td>Public note</td><td>text</td></tr>
+<tr><td><code>note_private</code></td><td>Private note</td><td>text</td></tr>
+<tr><td><code>detail_refuse</code></td><td>Rejection reason</td><td>varchar (255)</td></tr>
+<tr><td><code>detail_cancel</code></td><td>Reason for cancellation</td><td>varchar (255)</td></tr>
+<tr><td><code>integration_compta</code></td><td>Has it been posted?</td><td>integer</td></tr>
+<tr><td><code>fk_bank_account</code></td><td>Bank account</td><td>integer</td></tr>
+<tr><td><code>model_pdf</code></td><td>PDF template</td><td>varchar (255)</td></tr>
+<tr><td><code>last_main_doc</code></td><td>Last generated document file</td><td>varchar (255)</td></tr>
+<tr><td><code>fk_multicurrency</code></td><td>Currency</td><td>integer</td></tr>
+<tr><td><code>multicurrency_code</code></td><td>Currency of the document</td><td>varchar (3)</td></tr>
+<tr><td><code>multicurrency_tx</code></td><td>Exchange rate at document time</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_total_ht</code></td><td>Total excluding VAT (document currency)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_total_tva</code></td><td>Total VAT (document currency)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_total_ttc</code></td><td>Total including VAT (document currency)</td><td>double (24,8)</td></tr>
+<tr><td><code>import_key</code></td><td>Import ID</td><td>varchar (14)</td></tr>
+<tr><td><code>extraparams</code></td><td>Extra parameters (JSON)</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_user_author</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_creat</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_valid</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_validator</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_approve</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_refuse</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_cancel</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_bank_account</code></td><td><a href="llx_bank_account.html"><code>llx_bank_account</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_multicurrency</code></td><td><a href="llx_multicurrency.html"><code>llx_multicurrency</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="llx_expensereport_det.html"><code>llx_expensereport_det</code></a>, <a href="llx_payment_expensereport.html"><code>llx_payment_expensereport</code></a>, <a href="llx_paymentexpensereport_expensereport.html"><code>llx_paymentexpensereport_expensereport</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/10-vergi-gider.md#llx_expensereport">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_expensereport.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_commande tablosu: Müşteri siparişleri | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_commande tablosu: Müşteri siparişleri. 59 alanın Türkçe açıklaması ve tipi: rowid, ref, entity, ref_ext, ref_client, fk_soc.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_commande.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_commande.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_commande.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_commande", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_commande.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m3">Teklif ve Satış Siparişi</a></nav>
+<h1><code>llx_commande</code> tablosu</h1>
+<p>Müşteri siparişleri. Dolibarr veritabanında, Teklif ve Satış Siparişi modülünde yer alır.</p>
+<p class="not">Ek alanlar <code>llx_commande_extrafields</code> tablosundadır; <code>fk_object = rowid</code> ile bağlanır.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>integer</td></tr>
+<tr><td><code>ref</code></td><td>Belge veya kayıt numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>entity</code></td><td>Şirket numarası (çok şirketli kullanımda)</td><td>integer</td></tr>
+<tr><td><code>ref_ext</code></td><td>Dış sistemdeki numarası</td><td>varchar (255)</td></tr>
+<tr><td><code>ref_client</code></td><td>Müşterinin numarası</td><td>varchar (255)</td></tr>
+<tr><td><code>fk_soc</code></td><td>Cari</td><td>integer</td></tr>
+<tr><td><code>fk_projet</code></td><td>Proje</td><td>integer</td></tr>
+<tr><td><code>tms</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>date_creation</code></td><td>Kayıt zamanı</td><td>datetime</td></tr>
+<tr><td><code>date_valid</code></td><td>Onay tarihi</td><td>datetime</td></tr>
+<tr><td><code>date_cloture</code></td><td>Kapanış tarihi</td><td>datetime</td></tr>
+<tr><td><code>date_commande</code></td><td>Sipariş tarihi</td><td>date</td></tr>
+<tr><td><code>fk_user_author</code></td><td>Kaydı açan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>Son değiştiren kullanıcı</td><td>integer</td></tr>
+<tr><td><code>fk_user_valid</code></td><td>Onaylayan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>fk_user_cloture</code></td><td>Kapatan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>source</code></td><td>Rolün kaynağı (<code>internal</code> kullanıcı, <code>external</code> cari kişisi)</td><td>smallint</td></tr>
+<tr><td><code>fk_statut</code></td><td>Durum (-1 iptal, 0 taslak, 1 onaylı, 2 sevk sürecinde, 3 teslim edildi)</td><td>smallint</td></tr>
+<tr><td><code>amount_ht</code></td><td>KDV hariç tutar</td><td>double (24,8)</td></tr>
+<tr><td><code>remise_percent</code></td><td>İskonto yüzdesi</td><td>real</td></tr>
+<tr><td><code>remise_absolue</code></td><td>Tutar olarak iskonto (kullanım dışı)</td><td>real</td></tr>
+<tr><td><code>remise</code></td><td>Toplam iskonto</td><td>real</td></tr>
+<tr><td><code>total_tva</code></td><td>Toplam KDV</td><td>double (24,8)</td></tr>
+<tr><td><code>localtax1</code></td><td>Yerel vergi 1</td><td>double (24,8)</td></tr>
+<tr><td><code>localtax2</code></td><td>Yerel vergi 2</td><td>double (24,8)</td></tr>
+<tr><td><code>revenuestamp</code></td><td>Damga vergisi tutarı</td><td>double (24,8)</td></tr>
+<tr><td><code>total_ht</code></td><td>KDV hariç toplam</td><td>double (24,8)</td></tr>
+<tr><td><code>total_ttc</code></td><td>KDV dahil toplam</td><td>double (24,8)</td></tr>
+<tr><td><code>signed_status</code></td><td>İmza durumu</td><td>smallint</td></tr>
+<tr><td><code>note_private</code></td><td>İç not</td><td>text</td></tr>
+<tr><td><code>note_public</code></td><td>Belgede görünen not</td><td>text</td></tr>
+<tr><td><code>model_pdf</code></td><td>PDF şablonu</td><td>varchar (255)</td></tr>
+<tr><td><code>last_main_doc</code></td><td>Son oluşturulan belge dosyası</td><td>varchar (255)</td></tr>
+<tr><td><code>module_source</code></td><td>Belgeyi oluşturan modül (POS gibi)</td><td>varchar (32)</td></tr>
+<tr><td><code>pos_source</code></td><td>POS terminali</td><td>varchar (32)</td></tr>
+<tr><td><code>facture</code></td><td>Faturalandı mı?</td><td>tinyint</td></tr>
+<tr><td><code>fk_account</code></td><td>Banka hesabı</td><td>integer</td></tr>
+<tr><td><code>fk_currency</code></td><td>Para birimi kodu</td><td>varchar (3)</td></tr>
+<tr><td><code>fk_cond_reglement</code></td><td>Ödeme koşulu</td><td>integer</td></tr>
+<tr><td><code>deposit_percent</code></td><td>Avans yüzdesi</td><td>varchar (63)</td></tr>
+<tr><td><code>fk_mode_reglement</code></td><td>Ödeme şekli</td><td>integer</td></tr>
+<tr><td><code>date_livraison</code></td><td>İstenen teslim tarihi</td><td>datetime</td></tr>
+<tr><td><code>fk_shipping_method</code></td><td>Sevkiyat yöntemi</td><td>integer</td></tr>
+<tr><td><code>fk_warehouse</code></td><td>Depo</td><td>integer</td></tr>
+<tr><td><code>fk_availability</code></td><td>Teslim süresi</td><td>integer</td></tr>
+<tr><td><code>fk_input_reason</code></td><td>Kaynağı (web, telefon, kampanya gibi)</td><td>integer</td></tr>
+<tr><td><code>fk_delivery_address</code></td><td>Teslim adresi</td><td>integer</td></tr>
+<tr><td><code>fk_incoterms</code></td><td>Teslim şekli (Incoterms)</td><td>integer</td></tr>
+<tr><td><code>location_incoterms</code></td><td>Teslim yeri</td><td>varchar (255)</td></tr>
+<tr><td><code>import_key</code></td><td>İçe aktarma kimliği</td><td>varchar (14)</td></tr>
+<tr><td><code>extraparams</code></td><td>Ek parametreler (JSON)</td><td>varchar (255)</td></tr>
+<tr><td><code>fk_multicurrency</code></td><td>Para birimi</td><td>integer</td></tr>
+<tr><td><code>multicurrency_code</code></td><td>Belgenin para birimi</td><td>varchar (3)</td></tr>
+<tr><td><code>multicurrency_tx</code></td><td>Belge anındaki kur</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_total_ht</code></td><td>KDV hariç toplam (belge para birimi)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_total_tva</code></td><td>Toplam KDV (belge para birimi)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_total_ttc</code></td><td>KDV dahil toplam (belge para birimi)</td><td>double (24,8)</td></tr>
+<tr><td><code>ip</code></td><td>IP adresi</td><td>varchar (250)</td></tr>
+<tr><td><code>user_agent</code></td><td>Tarayıcı bilgisi</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fk_soc</code></td><td><a href="llx_societe.html"><code>llx_societe</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_projet</code></td><td><a href="llx_projet.html"><code>llx_projet</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_author</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_valid</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_cloture</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_account</code></td><td><a href="llx_bank_account.html"><code>llx_bank_account</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_cond_reglement</code></td><td><a href="llx_c_payment_term.html"><code>llx_c_payment_term</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_mode_reglement</code></td><td><a href="llx_c_paiement.html"><code>llx_c_paiement</code></a></td><td>id ile eşleşir</td></tr>
+<tr><td><code>fk_shipping_method</code></td><td><a href="llx_c_shipment_mode.html"><code>llx_c_shipment_mode</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_warehouse</code></td><td><a href="llx_entrepot.html"><code>llx_entrepot</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_availability</code></td><td><a href="llx_c_availability.html"><code>llx_c_availability</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_input_reason</code></td><td><a href="llx_c_input_reason.html"><code>llx_c_input_reason</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_incoterms</code></td><td><a href="llx_c_incoterms.html"><code>llx_c_incoterms</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_multicurrency</code></td><td><a href="llx_multicurrency.html"><code>llx_multicurrency</code></a></td><td>rowid ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="llx_commandedet.html"><code>llx_commandedet</code></a>, <a href="llx_categorie_order.html"><code>llx_categorie_order</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/04-satis.md#llx_commande">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_commande.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

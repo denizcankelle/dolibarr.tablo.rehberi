@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_facturedet_rec table: Lines of a recurring invoice template | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_facturedet_rec: Lines of a recurring invoice template. Descriptions and types of its 44 fields: rowid, fk_facture, fk_parent_line, fk_product, product_type, label.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_facturedet_rec.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_facturedet_rec.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_facturedet_rec.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_facturedet_rec", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_facturedet_rec.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m5">Customer Invoices</a></nav>
+<h1><code>llx_facturedet_rec</code> table</h1>
+<p>Lines of a recurring invoice template. Part of the Customer Invoices module in the Dolibarr database.</p>
+<p class="not">Extra fields are in <code>llx_facturedet_rec_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>fk_facture</code></td><td>Recurring invoice template number</td><td>integer</td></tr>
+<tr><td><code>fk_parent_line</code></td><td>Parent line</td><td>integer</td></tr>
+<tr><td><code>fk_product</code></td><td>Product</td><td>integer</td></tr>
+<tr><td><code>product_type</code></td><td>Line type (0 product, 1 service)</td><td>integer</td></tr>
+<tr><td><code>label</code></td><td>Name</td><td>varchar (255)</td></tr>
+<tr><td><code>description</code></td><td>Description</td><td>text</td></tr>
+<tr><td><code>vat_src_code</code></td><td>VAT rate code</td><td>varchar (10)</td></tr>
+<tr><td><code>tva_tx</code></td><td>VAT rate</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax1_tx</code></td><td>Local tax 1 rate</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax1_type</code></td><td>Local tax 1 type</td><td>varchar (10)</td></tr>
+<tr><td><code>localtax2_tx</code></td><td>Local tax 2 rate</td><td>double (7,4)</td></tr>
+<tr><td><code>localtax2_type</code></td><td>Local tax 2 type</td><td>varchar (10)</td></tr>
+<tr><td><code>qty</code></td><td>Quantity</td><td>real</td></tr>
+<tr><td><code>remise_percent</code></td><td>Discount percentage</td><td>real</td></tr>
+<tr><td><code>remise</code></td><td>Total discount</td><td>real</td></tr>
+<tr><td><code>subprice</code></td><td>Unit price excluding VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>subprice_ttc</code></td><td>Unit price including VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>price</code></td><td>Price</td><td>double (24,8)</td></tr>
+<tr><td><code>total_ht</code></td><td>Total excluding VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>total_tva</code></td><td>Total VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>total_localtax1</code></td><td>Total local tax 1</td><td>double (24,8)</td></tr>
+<tr><td><code>total_localtax2</code></td><td>Total local tax 2</td><td>double (24,8)</td></tr>
+<tr><td><code>total_ttc</code></td><td>Total including VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>date_start_fill</code></td><td>Fill the start date automatically?</td><td>integer</td></tr>
+<tr><td><code>date_end_fill</code></td><td>Fill the end date automatically?</td><td>integer</td></tr>
+<tr><td><code>info_bits</code></td><td>VAT flag specific to France</td><td>integer</td></tr>
+<tr><td><code>buy_price_ht</code></td><td>Purchase or cost price excluding VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>fk_product_fournisseur_price</code></td><td>Vendor price</td><td>integer</td></tr>
+<tr><td><code>special_code</code></td><td>Special line code</td><td>integer</td></tr>
+<tr><td><code>rang</code></td><td>Line position</td><td>integer</td></tr>
+<tr><td><code>fk_contract_line</code></td><td>Contract line</td><td>integer</td></tr>
+<tr><td><code>fk_unit</code></td><td>Unit of measure</td><td>integer</td></tr>
+<tr><td><code>import_key</code></td><td>Import ID</td><td>varchar (14)</td></tr>
+<tr><td><code>fk_user_author</code></td><td>User who created the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>User who last changed the record</td><td>integer</td></tr>
+<tr><td><code>fk_multicurrency</code></td><td>Currency</td><td>integer</td></tr>
+<tr><td><code>multicurrency_code</code></td><td>Currency of the document</td><td>varchar (3)</td></tr>
+<tr><td><code>multicurrency_subprice</code></td><td>Unit price (document currency)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_subprice_ttc</code></td><td>Unit price including VAT (document currency)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_total_ht</code></td><td>Total excluding VAT (document currency)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_total_tva</code></td><td>Total VAT (document currency)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_total_ttc</code></td><td>Total including VAT (document currency)</td><td>double (24,8)</td></tr>
+<tr><td><code>extraparams</code></td><td>Extra parameters (JSON)</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_facture</code></td><td><a href="llx_facture_rec.html"><code>llx_facture_rec</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_product</code></td><td><a href="llx_product.html"><code>llx_product</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_product_fournisseur_price</code></td><td><a href="llx_product_fournisseur_price.html"><code>llx_product_fournisseur_price</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_contract_line</code></td><td><a href="llx_contratdet.html"><code>llx_contratdet</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_unit</code></td><td><a href="llx_c_units.html"><code>llx_c_units</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_author</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_multicurrency</code></td><td><a href="llx_multicurrency.html"><code>llx_multicurrency</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/06-satis-fatura.md#llx_facturedet_rec">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_facturedet_rec.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

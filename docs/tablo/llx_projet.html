@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_projet tablosu: Projeler ve fırsatlar | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_projet tablosu: Projeler ve fırsatlar. 42 alanın Türkçe açıklaması ve tipi: rowid, fk_project, fk_soc, datec, tms, dateo.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_projet.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_projet.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_projet.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_projet", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_projet.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m12">Proje ve Kaynak</a></nav>
+<h1><code>llx_projet</code> tablosu</h1>
+<p>Projeler ve fırsatlar. Dolibarr veritabanında, Proje ve Kaynak modülünde yer alır.</p>
+<p class="not">Ek alanlar <code>llx_projet_extrafields</code> tablosundadır; <code>fk_object = rowid</code> ile bağlanır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>integer</td></tr>
+<tr><td><code>fk_project</code></td><td>Proje</td><td>integer</td></tr>
+<tr><td><code>fk_soc</code></td><td>Cari</td><td>integer</td></tr>
+<tr><td><code>datec</code></td><td>Kayıt zamanı</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>dateo</code></td><td>İşlem tarihi</td><td>date</td></tr>
+<tr><td><code>datee</code></td><td>Bitiş tarihi</td><td>date</td></tr>
+<tr><td><code>ref</code></td><td>Belge veya kayıt numarası</td><td>varchar (50)</td></tr>
+<tr><td><code>ref_ext</code></td><td>Dış sistemdeki numarası</td><td>varchar (50)</td></tr>
+<tr><td><code>entity</code></td><td>Şirket numarası (çok şirketli kullanımda)</td><td>integer</td></tr>
+<tr><td><code>title</code></td><td>Başlık</td><td>varchar (255)</td></tr>
+<tr><td><code>description</code></td><td>Açıklama</td><td>text</td></tr>
+<tr><td><code>fk_user_creat</code></td><td>Kaydı açan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>Son değiştiren kullanıcı</td><td>integer</td></tr>
+<tr><td><code>public</code></td><td>Herkese açık mı?</td><td>integer</td></tr>
+<tr><td><code>fk_statut</code></td><td>Durum (0 taslak, 1 açık, 2 kapalı)</td><td>integer</td></tr>
+<tr><td><code>fk_opp_status</code></td><td>Fırsat aşaması</td><td>integer</td></tr>
+<tr><td><code>opp_percent</code></td><td>Fırsat olasılığı (yüzde)</td><td>double (5,2)</td></tr>
+<tr><td><code>fk_opp_status_end</code></td><td>Kapanıştaki fırsat aşaması</td><td>integer</td></tr>
+<tr><td><code>date_close</code></td><td>Kapanış tarihi</td><td>datetime</td></tr>
+<tr><td><code>fk_user_close</code></td><td>Kapatan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>note_private</code></td><td>İç not</td><td>text</td></tr>
+<tr><td><code>note_public</code></td><td>Belgede görünen not</td><td>text</td></tr>
+<tr><td><code>email_msgid</code></td><td>E-posta mesaj kimliği</td><td>varchar (175)</td></tr>
+<tr><td><code>email_date</code></td><td>E-posta tarihi</td><td>datetime</td></tr>
+<tr><td><code>opp_amount</code></td><td>Fırsat tutarı</td><td>double (24,8)</td></tr>
+<tr><td><code>budget_amount</code></td><td>Bütçe</td><td>double (24,8)</td></tr>
+<tr><td><code>usage_opportunity</code></td><td>Fırsat takibinde kullanılıyor mu?</td><td>integer</td></tr>
+<tr><td><code>usage_task</code></td><td>Görev takibinde kullanılıyor mu?</td><td>integer</td></tr>
+<tr><td><code>usage_bill_time</code></td><td>Harcanan süre faturalanıyor mu?</td><td>integer</td></tr>
+<tr><td><code>usage_organize_event</code></td><td>Etkinlik düzenlemede kullanılıyor mu?</td><td>integer</td></tr>
+<tr><td><code>date_start_event</code></td><td>Etkinliğin başlangıcı</td><td>datetime</td></tr>
+<tr><td><code>date_end_event</code></td><td>Etkinliğin bitişi</td><td>datetime</td></tr>
+<tr><td><code>location</code></td><td>Yer</td><td>varchar (255)</td></tr>
+<tr><td><code>max_attendees</code></td><td>En çok katılımcı</td><td>integer</td></tr>
+<tr><td><code>price_registration</code></td><td>Kayıt ücreti</td><td>double (24,8)</td></tr>
+<tr><td><code>price_booth</code></td><td>Stant ücreti</td><td>double (24,8)</td></tr>
+<tr><td><code>model_pdf</code></td><td>PDF şablonu</td><td>varchar (255)</td></tr>
+<tr><td><code>ip</code></td><td>IP adresi</td><td>varchar (250)</td></tr>
+<tr><td><code>last_main_doc</code></td><td>Son oluşturulan belge dosyası</td><td>varchar (255)</td></tr>
+<tr><td><code>import_key</code></td><td>İçe aktarma kimliği</td><td>varchar (14)</td></tr>
+<tr><td><code>extraparams</code></td><td>Ek parametreler (JSON)</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fk_soc</code></td><td><a href="llx_societe.html"><code>llx_societe</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_creat</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_opp_status</code></td><td><a href="llx_c_lead_status.html"><code>llx_c_lead_status</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_opp_status_end</code></td><td><a href="llx_c_lead_status.html"><code>llx_c_lead_status</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_close</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="llx_product.html"><code>llx_product</code></a>, <a href="llx_product_thirdparty.html"><code>llx_product_thirdparty</code></a>, <a href="llx_entrepot.html"><code>llx_entrepot</code></a>, <a href="llx_stock_mouvement.html"><code>llx_stock_mouvement</code></a>, <a href="llx_stocktransfer_stocktransfer.html"><code>llx_stocktransfer_stocktransfer</code></a>, <a href="llx_propal.html"><code>llx_propal</code></a>, <a href="llx_commande.html"><code>llx_commande</code></a>, <a href="llx_contrat.html"><code>llx_contrat</code></a>, <a href="llx_expedition.html"><code>llx_expedition</code></a>, <a href="llx_facture.html"><code>llx_facture</code></a>, <a href="llx_facture_rec.html"><code>llx_facture_rec</code></a>, <a href="llx_supplier_proposal.html"><code>llx_supplier_proposal</code></a>, <a href="llx_commande_fournisseur.html"><code>llx_commande_fournisseur</code></a>, <a href="llx_reception.html"><code>llx_reception</code></a>, <a href="llx_receptiondet_batch.html"><code>llx_receptiondet_batch</code></a>, <a href="llx_facture_fourn.html"><code>llx_facture_fourn</code></a>, <a href="llx_facture_fourn_rec.html"><code>llx_facture_fourn_rec</code></a>, <a href="llx_payment_various.html"><code>llx_payment_various</code></a>, <a href="llx_chargesociales.html"><code>llx_chargesociales</code></a>, <a href="llx_expensereport_det.html"><code>llx_expensereport_det</code></a>, <a href="llx_deplacement.html"><code>llx_deplacement</code></a>, <a href="llx_loan.html"><code>llx_loan</code></a>, <a href="llx_don.html"><code>llx_don</code></a>, <a href="llx_mrp_mo.html"><code>llx_mrp_mo</code></a>, <a href="llx_projet_task.html"><code>llx_projet_task</code></a>, <a href="llx_fichinter.html"><code>llx_fichinter</code></a>, <a href="llx_fichinter_rec.html"><code>llx_fichinter_rec</code></a>, <a href="llx_ticket.html"><code>llx_ticket</code></a>, <a href="llx_actioncomm.html"><code>llx_actioncomm</code></a>, <a href="llx_bookcal_calendar.html"><code>llx_bookcal_calendar</code></a>, <a href="llx_mailing.html"><code>llx_mailing</code></a>, <a href="llx_salary.html"><code>llx_salary</code></a>, <a href="llx_payment_salary.html"><code>llx_payment_salary</code></a>, <a href="llx_recruitment_recruitmentjobposition.html"><code>llx_recruitment_recruitmentjobposition</code></a>, <a href="llx_eventorganization_conferenceorboothattendee.html"><code>llx_eventorganization_conferenceorboothattendee</code></a>, <a href="llx_categorie_project.html"><code>llx_categorie_project</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/13-proje.md#llx_projet">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_projet.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

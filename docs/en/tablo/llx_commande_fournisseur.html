@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_commande_fournisseur table: Purchase orders | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_commande_fournisseur: Purchase orders. Descriptions and types of its 50 fields: rowid, ref, entity, ref_ext, ref_supplier, fk_soc.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_commande_fournisseur.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_commande_fournisseur.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_commande_fournisseur.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_commande_fournisseur", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_commande_fournisseur.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m6">Purchasing</a></nav>
+<h1><code>llx_commande_fournisseur</code> table</h1>
+<p>Purchase orders. Part of the Purchasing module in the Dolibarr database.</p>
+<p class="not">Extra fields are in <code>llx_commande_fournisseur_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>ref</code></td><td>Reference number</td><td>varchar (180)</td></tr>
+<tr><td><code>entity</code></td><td>Company number (multi-company use)</td><td>integer</td></tr>
+<tr><td><code>ref_ext</code></td><td>Reference in an external system</td><td>varchar (255)</td></tr>
+<tr><td><code>ref_supplier</code></td><td>Vendor&#x27;s reference</td><td>varchar (255)</td></tr>
+<tr><td><code>fk_soc</code></td><td>Third party</td><td>integer</td></tr>
+<tr><td><code>fk_projet</code></td><td>Project</td><td>integer</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>date_creation</code></td><td>Creation time</td><td>datetime</td></tr>
+<tr><td><code>date_valid</code></td><td>Validation date</td><td>datetime</td></tr>
+<tr><td><code>date_approve</code></td><td>Approval date</td><td>datetime</td></tr>
+<tr><td><code>date_approve2</code></td><td>Second approval date</td><td>datetime</td></tr>
+<tr><td><code>date_commande</code></td><td>Order date</td><td>date</td></tr>
+<tr><td><code>fk_user_author</code></td><td>User who created the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>User who last changed the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_valid</code></td><td>User who validated it</td><td>integer</td></tr>
+<tr><td><code>fk_user_approve</code></td><td>User who approved it</td><td>integer</td></tr>
+<tr><td><code>fk_user_approve2</code></td><td>User who gave the second approval</td><td>integer</td></tr>
+<tr><td><code>source</code></td><td>Source of the role (<code>internal</code> user, <code>external</code> contact)</td><td>smallint</td></tr>
+<tr><td><code>fk_statut</code></td><td>Status (0 draft, 1 validated, 2 approved, 3 ordered, 4 partly received, 5 fully received, 6 and 7 cancelled, 9 refused)</td><td>smallint</td></tr>
+<tr><td><code>billed</code></td><td>Is billed?</td><td>smallint</td></tr>
+<tr><td><code>amount_ht</code></td><td>Amount excluding VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>remise_percent</code></td><td>Discount percentage</td><td>real</td></tr>
+<tr><td><code>remise</code></td><td>Total discount</td><td>real</td></tr>
+<tr><td><code>total_tva</code></td><td>Total VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>localtax1</code></td><td>Local tax 1</td><td>double (24,8)</td></tr>
+<tr><td><code>localtax2</code></td><td>Local tax 2</td><td>double (24,8)</td></tr>
+<tr><td><code>total_ht</code></td><td>Total excluding VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>total_ttc</code></td><td>Total including VAT</td><td>double (24,8)</td></tr>
+<tr><td><code>note_private</code></td><td>Private note</td><td>text</td></tr>
+<tr><td><code>note_public</code></td><td>Public note</td><td>text</td></tr>
+<tr><td><code>model_pdf</code></td><td>PDF template</td><td>varchar (255)</td></tr>
+<tr><td><code>last_main_doc</code></td><td>Last generated document file</td><td>varchar (255)</td></tr>
+<tr><td><code>date_livraison</code></td><td>Requested delivery date</td><td>datetime</td></tr>
+<tr><td><code>date_reception</code></td><td>Receipt date</td><td>datetime</td></tr>
+<tr><td><code>fk_account</code></td><td>Bank account</td><td>integer</td></tr>
+<tr><td><code>fk_cond_reglement</code></td><td>Payment term</td><td>integer</td></tr>
+<tr><td><code>deposit_percent</code></td><td>Deposit percentage</td><td>varchar (63)</td></tr>
+<tr><td><code>fk_mode_reglement</code></td><td>Payment method</td><td>integer</td></tr>
+<tr><td><code>fk_input_method</code></td><td>Ordering method</td><td>integer</td></tr>
+<tr><td><code>fk_incoterms</code></td><td>Incoterms</td><td>integer</td></tr>
+<tr><td><code>location_incoterms</code></td><td>Delivery place</td><td>varchar (255)</td></tr>
+<tr><td><code>import_key</code></td><td>Import ID</td><td>varchar (14)</td></tr>
+<tr><td><code>extraparams</code></td><td>Extra parameters (JSON)</td><td>varchar (255)</td></tr>
+<tr><td><code>fk_multicurrency</code></td><td>Currency</td><td>integer</td></tr>
+<tr><td><code>multicurrency_code</code></td><td>Currency of the document</td><td>varchar (3)</td></tr>
+<tr><td><code>multicurrency_tx</code></td><td>Exchange rate at document time</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_total_ht</code></td><td>Total excluding VAT (document currency)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_total_tva</code></td><td>Total VAT (document currency)</td><td>double (24,8)</td></tr>
+<tr><td><code>multicurrency_total_ttc</code></td><td>Total including VAT (document currency)</td><td>double (24,8)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_soc</code></td><td><a href="llx_societe.html"><code>llx_societe</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_projet</code></td><td><a href="llx_projet.html"><code>llx_projet</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_author</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_valid</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_approve</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_approve2</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_account</code></td><td><a href="llx_bank_account.html"><code>llx_bank_account</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_cond_reglement</code></td><td><a href="llx_c_payment_term.html"><code>llx_c_payment_term</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_mode_reglement</code></td><td><a href="llx_c_paiement.html"><code>llx_c_paiement</code></a></td><td>matches id</td></tr>
+<tr><td><code>fk_input_method</code></td><td><a href="llx_c_input_method.html"><code>llx_c_input_method</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_incoterms</code></td><td><a href="llx_c_incoterms.html"><code>llx_c_incoterms</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_multicurrency</code></td><td><a href="llx_multicurrency.html"><code>llx_multicurrency</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="llx_commande_fournisseurdet.html"><code>llx_commande_fournisseurdet</code></a>, <a href="llx_commande_fournisseur_log.html"><code>llx_commande_fournisseur_log</code></a>, <a href="llx_categorie_supplier_order.html"><code>llx_categorie_supplier_order</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/07-satinalma.md#llx_commande_fournisseur">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_commande_fournisseur.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

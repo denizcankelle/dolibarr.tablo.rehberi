@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_prelevement_demande table: Direct debit and credit transfer requests | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_prelevement_demande: Direct debit and credit transfer requests. Descriptions and types of its 20 fields: rowid, entity, fk_facture, fk_facture_fourn, fk_salary, sourcetype.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_prelevement_demande.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_prelevement_demande.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_prelevement_demande.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_prelevement_demande", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_prelevement_demande.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m5">Customer Invoices</a></nav>
+<h1><code>llx_prelevement_demande</code> table</h1>
+<p>Direct debit and credit transfer requests. Part of the Customer Invoices module in the Dolibarr database.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>entity</code></td><td>Company number (multi-company use)</td><td>integer</td></tr>
+<tr><td><code>fk_facture</code></td><td>Customer invoice</td><td>integer</td></tr>
+<tr><td><code>fk_facture_fourn</code></td><td>Vendor invoice</td><td>integer</td></tr>
+<tr><td><code>fk_salary</code></td><td>Salary record</td><td>integer</td></tr>
+<tr><td><code>sourcetype</code></td><td>Type of the source record</td><td>varchar (32)</td></tr>
+<tr><td><code>amount</code></td><td>Amount</td><td>double (24,8)</td></tr>
+<tr><td><code>date_demande</code></td><td>Request date</td><td>datetime</td></tr>
+<tr><td><code>traite</code></td><td>Has it been processed?</td><td>smallint</td></tr>
+<tr><td><code>date_traite</code></td><td>Processing date</td><td>datetime</td></tr>
+<tr><td><code>fk_prelevement_bons</code></td><td>Direct debit order</td><td>integer</td></tr>
+<tr><td><code>fk_user_demande</code></td><td>User who made the request</td><td>integer</td></tr>
+<tr><td><code>fk_societe_rib</code></td><td>Bank account of the third party</td><td>integer</td></tr>
+<tr><td><code>code_banque</code></td><td>Bank code</td><td>varchar (128)</td></tr>
+<tr><td><code>code_guichet</code></td><td>Branch code</td><td>varchar (6)</td></tr>
+<tr><td><code>number</code></td><td>Number</td><td>varchar (255)</td></tr>
+<tr><td><code>cle_rib</code></td><td>Account check digit</td><td>varchar (5)</td></tr>
+<tr><td><code>type</code></td><td>Type</td><td>varchar (12)</td></tr>
+<tr><td><code>ext_payment_id</code></td><td>External payment ID</td><td>varchar (255)</td></tr>
+<tr><td><code>ext_payment_site</code></td><td>External payment system</td><td>varchar (128)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_facture</code></td><td><a href="llx_facture.html"><code>llx_facture</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_facture_fourn</code></td><td><a href="llx_facture_fourn.html"><code>llx_facture_fourn</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_salary</code></td><td><a href="llx_salary.html"><code>llx_salary</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_prelevement_bons</code></td><td><a href="llx_prelevement_bons.html"><code>llx_prelevement_bons</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_demande</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_societe_rib</code></td><td><a href="llx_societe_rib.html"><code>llx_societe_rib</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="llx_prelevement_lignes.html"><code>llx_prelevement_lignes</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/06-satis-fatura.md#llx_prelevement_demande">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_prelevement_demande.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

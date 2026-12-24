@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_mrp_production tablosu: Üretim emrinin malzeme ve çıktı satırları | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_mrp_production tablosu: Üretim emrinin malzeme ve çıktı satırları. 21 alanın Türkçe açıklaması ve tipi: rowid, fk_mo, origin_id, origin_type, position, fk_product.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_mrp_production.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_mrp_production.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_mrp_production.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_mrp_production", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_mrp_production.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m11">Üretim</a></nav>
+<h1><code>llx_mrp_production</code> tablosu</h1>
+<p>Üretim emrinin malzeme ve çıktı satırları. Dolibarr veritabanında, Üretim modülünde yer alır.</p>
+<p class="not">Ek alanlar <code>llx_mrp_production_extrafields</code> tablosundadır; <code>fk_object = rowid</code> ile bağlanır.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>integer</td></tr>
+<tr><td><code>fk_mo</code></td><td>Üretim emri numarası</td><td>integer</td></tr>
+<tr><td><code>origin_id</code></td><td>Kaynak kaydın numarası</td><td>integer</td></tr>
+<tr><td><code>origin_type</code></td><td>Kaynak kaydın türü</td><td>varchar (10)</td></tr>
+<tr><td><code>position</code></td><td>Sıra</td><td>integer</td></tr>
+<tr><td><code>fk_product</code></td><td>Ürün</td><td>integer</td></tr>
+<tr><td><code>fk_warehouse</code></td><td>Depo</td><td>integer</td></tr>
+<tr><td><code>qty</code></td><td>Miktar</td><td>real</td></tr>
+<tr><td><code>qty_frozen</code></td><td>Miktar üretim miktarından bağımsız mı?</td><td>smallint</td></tr>
+<tr><td><code>disable_stock_change</code></td><td>Stok hareketi yapılmasın mı?</td><td>smallint</td></tr>
+<tr><td><code>batch</code></td><td>Lot veya seri numarası</td><td>varchar (128)</td></tr>
+<tr><td><code>role</code></td><td>Satırın rolü (<code>toconsume</code> tüketilecek, <code>toproduce</code> üretilecek, <code>consumed</code> tüketildi, <code>produced</code> üretildi)</td><td>varchar (10)</td></tr>
+<tr><td><code>fk_mrp_production</code></td><td>Tüketilen satırın bağlı olduğu üretim satırı</td><td>integer</td></tr>
+<tr><td><code>fk_stock_movement</code></td><td>Stok hareketi</td><td>integer</td></tr>
+<tr><td><code>date_creation</code></td><td>Kayıt zamanı</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>fk_user_creat</code></td><td>Kaydı açan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>fk_user_modif</code></td><td>Son değiştiren kullanıcı</td><td>integer</td></tr>
+<tr><td><code>import_key</code></td><td>İçe aktarma kimliği</td><td>varchar (14)</td></tr>
+<tr><td><code>fk_default_workstation</code></td><td>Varsayılan iş istasyonu</td><td>integer</td></tr>
+<tr><td><code>fk_unit</code></td><td>Ölçü birimi</td><td>integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fk_mo</code></td><td><a href="llx_mrp_mo.html"><code>llx_mrp_mo</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_product</code></td><td><a href="llx_product.html"><code>llx_product</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_warehouse</code></td><td><a href="llx_entrepot.html"><code>llx_entrepot</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_stock_movement</code></td><td><a href="llx_stock_mouvement.html"><code>llx_stock_mouvement</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_creat</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_modif</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_default_workstation</code></td><td><a href="llx_workstation_workstation.html"><code>llx_workstation_workstation</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_unit</code></td><td><a href="llx_c_units.html"><code>llx_c_units</code></a></td><td>rowid ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/12-uretim.md#llx_mrp_production">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_mrp_production.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

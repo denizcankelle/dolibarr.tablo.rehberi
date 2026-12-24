@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_adherent_type tablosu: Üye tipleri | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_adherent_type tablosu: Üye tipleri. 12 alanın Türkçe açıklaması ve tipi: rowid, entity, tms, statut, libelle, morphy.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_adherent_type.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_adherent_type.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_adherent_type.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_adherent_type", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_adherent_type.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m16">Üyelik, Etkinlik ve Ortaklık</a></nav>
+<h1><code>llx_adherent_type</code> tablosu</h1>
+<p>Üye tipleri. Dolibarr veritabanında, Üyelik, Etkinlik ve Ortaklık modülünde yer alır.</p>
+<p class="not">Ek alanlar <code>llx_adherent_type_extrafields</code> tablosundadır; <code>fk_object = rowid</code> ile bağlanır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>integer</td></tr>
+<tr><td><code>entity</code></td><td>Şirket numarası (çok şirketli kullanımda)</td><td>integer</td></tr>
+<tr><td><code>tms</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>statut</code></td><td>Durum</td><td>smallint</td></tr>
+<tr><td><code>libelle</code></td><td>Ad</td><td>varchar (50)</td></tr>
+<tr><td><code>morphy</code></td><td>Kişi mi kuruluş mu? (<code>phy</code> kişi, <code>mor</code> kuruluş)</td><td>varchar (3)</td></tr>
+<tr><td><code>duration</code></td><td>Hizmet süresi</td><td>varchar (6)</td></tr>
+<tr><td><code>subscription</code></td><td>Aidat ödenecek mi?</td><td>varchar (3)</td></tr>
+<tr><td><code>amount</code></td><td>Tutar</td><td>double (24,8)</td></tr>
+<tr><td><code>minimumamount</code></td><td>En az aidat</td><td>double (24,8)</td></tr>
+<tr><td><code>vote</code></td><td>Oy hakkı var mı?</td><td>varchar (3)</td></tr>
+<tr><td><code>note</code></td><td>Not</td><td>text</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="llx_adherent.html"><code>llx_adherent</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/17-uyelik.md#llx_adherent_type">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_adherent_type.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

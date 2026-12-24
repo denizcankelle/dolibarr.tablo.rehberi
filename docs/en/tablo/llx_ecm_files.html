@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_ecm_files table: Document files | Dolibarr</title>
+<meta name="description" content="Dolibarr table llx_ecm_files: Document files. Descriptions and types of its 24 fields: rowid, ref, label, share, entity, filepath.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_ecm_files.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_ecm_files.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_ecm_files.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Table Guide", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_ecm_files", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_ecm_files.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m17">Categories and Links</a></nav>
+<h1><code>llx_ecm_files</code> table</h1>
+<p>Document files. Part of the Categories and Links module in the Dolibarr database.</p>
+<p class="not">Extra fields are in <code>llx_ecm_files_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>rowid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Record number (primary key)</td><td>integer</td></tr>
+<tr><td><code>ref</code></td><td>Reference number</td><td>varchar (128)</td></tr>
+<tr><td><code>label</code></td><td>Name</td><td>varchar (128)</td></tr>
+<tr><td><code>share</code></td><td>Sharing code</td><td>varchar (128)</td></tr>
+<tr><td><code>entity</code></td><td>Company number (multi-company use)</td><td>integer</td></tr>
+<tr><td><code>filepath</code></td><td>File path</td><td>varchar (255)</td></tr>
+<tr><td><code>filename</code></td><td>File name</td><td>varchar (255)</td></tr>
+<tr><td><code>src_object_type</code></td><td>Type of the linked record</td><td>varchar (64)</td></tr>
+<tr><td><code>src_object_id</code></td><td>Number of the linked record</td><td>integer</td></tr>
+<tr><td><code>description</code></td><td>Description</td><td>varchar (255)</td></tr>
+<tr><td><code>keywords</code></td><td>Keywords</td><td>varchar (750)</td></tr>
+<tr><td><code>content</code></td><td>Content</td><td>text</td></tr>
+<tr><td><code>cover</code></td><td>Is it the main file?</td><td>varchar (32)</td></tr>
+<tr><td><code>position</code></td><td>Position</td><td>integer</td></tr>
+<tr><td><code>extraparams</code></td><td>Extra parameters (JSON)</td><td>varchar (255)</td></tr>
+<tr><td><code>date_c</code></td><td>Creation time</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>fk_user_c</code></td><td>User who created the record</td><td>integer</td></tr>
+<tr><td><code>fk_user_m</code></td><td>User who last changed the record</td><td>integer</td></tr>
+<tr><td><code>note_private</code></td><td>Private note</td><td>text</td></tr>
+<tr><td><code>note_public</code></td><td>Public note</td><td>text</td></tr>
+<tr><td><code>geolat</code></td><td>Latitude</td><td>double (24,8)</td></tr>
+<tr><td><code>geolong</code></td><td>Longitude</td><td>double (24,8)</td></tr>
+<tr><td><code>geopoint</code></td><td>Geographic point</td><td>point</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fk_user_c</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+<tr><td><code>fk_user_m</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="llx_expensereport_det.html"><code>llx_expensereport_det</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/18-kategori.md#llx_ecm_files">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/llx_ecm_files.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

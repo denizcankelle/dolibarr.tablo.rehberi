@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llx_bank tablosu: Banka ve kasa hareketleri | Dolibarr</title>
+<meta name="description" content="Dolibarr llx_bank tablosu: Banka ve kasa hareketleri. 25 alanın Türkçe açıklaması ve tipi: rowid, datec, tms, datev, dateo, amount.">
+<link rel="canonical" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_bank.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_bank.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablo/llx_bank.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dolibarr Tablo Rehberi", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "llx_bank", "item": "https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablo/llx_bank.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dolibarr Tablo Rehberi</a> / <a href="../tablolar.html#m7">Banka ve Kasa</a></nav>
+<h1><code>llx_bank</code> tablosu</h1>
+<p>Banka ve kasa hareketleri. Dolibarr veritabanında, Banka ve Kasa modülünde yer alır.</p>
+<p class="not">Ek alanlar <code>llx_bank_extrafields</code> tablosundadır; <code>fk_object = rowid</code> ile bağlanır.</p>
+<p>Birincil anahtar: <code>rowid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rowid</code></td><td>Kaydın numarası (birincil anahtar)</td><td>integer</td></tr>
+<tr><td><code>datec</code></td><td>Kayıt zamanı</td><td>datetime</td></tr>
+<tr><td><code>tms</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>datev</code></td><td>Değer tarihi</td><td>date</td></tr>
+<tr><td><code>dateo</code></td><td>İşlem tarihi</td><td>date</td></tr>
+<tr><td><code>amount</code></td><td>Tutar</td><td>double (24,8)</td></tr>
+<tr><td><code>amount_main_currency</code></td><td>Ana para biriminde tutar</td><td>double (24,8)</td></tr>
+<tr><td><code>label</code></td><td>Ad</td><td>varchar (255)</td></tr>
+<tr><td><code>fk_account</code></td><td>Banka hesabı</td><td>integer</td></tr>
+<tr><td><code>fk_user_author</code></td><td>Kaydı açan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>fk_user_rappro</code></td><td>Mutabakatı yapan kullanıcı</td><td>integer</td></tr>
+<tr><td><code>fk_type</code></td><td>Tür kodu</td><td>varchar (6)</td></tr>
+<tr><td><code>num_releve</code></td><td>Ekstre numarası</td><td>varchar (50)</td></tr>
+<tr><td><code>num_chq</code></td><td>Çek veya işlem numarası</td><td>varchar (50)</td></tr>
+<tr><td><code>numero_compte</code></td><td>Muhasebe hesabı</td><td>varchar (32)</td></tr>
+<tr><td><code>rappro</code></td><td>Mutabakat yapılıyor mu?</td><td>tinyint</td></tr>
+<tr><td><code>note</code></td><td>Not</td><td>text</td></tr>
+<tr><td><code>fk_bordereau</code></td><td>Çek bordrosu</td><td>integer</td></tr>
+<tr><td><code>position</code></td><td>Sıra</td><td>integer</td></tr>
+<tr><td><code>banque</code></td><td>Banka adı</td><td>varchar (255)</td></tr>
+<tr><td><code>emetteur</code></td><td>Çeki veren</td><td>varchar (255)</td></tr>
+<tr><td><code>author</code></td><td>Oluşturan</td><td>varchar (40)</td></tr>
+<tr><td><code>origin_id</code></td><td>Kaynak kaydın numarası</td><td>integer</td></tr>
+<tr><td><code>origin_type</code></td><td>Kaynak kaydın türü</td><td>varchar (64)</td></tr>
+<tr><td><code>import_key</code></td><td>İçe aktarma kimliği</td><td>varchar (14)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fk_account</code></td><td><a href="llx_bank_account.html"><code>llx_bank_account</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_author</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_user_rappro</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>rowid ile eşleşir</td></tr>
+<tr><td><code>fk_bordereau</code></td><td><a href="llx_bordereau_cheque.html"><code>llx_bordereau_cheque</code></a></td><td>rowid ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="llx_paiement.html"><code>llx_paiement</code></a>, <a href="llx_paiementfourn.html"><code>llx_paiementfourn</code></a>, <a href="llx_bank_url.html"><code>llx_bank_url</code></a>, <a href="llx_payment_various.html"><code>llx_payment_various</code></a>, <a href="llx_payment_vat.html"><code>llx_payment_vat</code></a>, <a href="llx_localtax.html"><code>llx_localtax</code></a>, <a href="llx_paiementcharge.html"><code>llx_paiementcharge</code></a>, <a href="llx_payment_expensereport.html"><code>llx_payment_expensereport</code></a>, <a href="llx_loan.html"><code>llx_loan</code></a>, <a href="llx_loan_schedule.html"><code>llx_loan_schedule</code></a>, <a href="llx_payment_loan.html"><code>llx_payment_loan</code></a>, <a href="llx_payment_donation.html"><code>llx_payment_donation</code></a>, <a href="llx_salary.html"><code>llx_salary</code></a>, <a href="llx_payment_salary.html"><code>llx_payment_salary</code></a>, <a href="llx_subscription.html"><code>llx_subscription</code></a></p>
+<p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/moduller/08-banka.md#llx_bank">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Dolibarr sürüm 24 kurulum dosyalarına göre hazırlandı. Tablolar sürüme ve açık modüllere göre değişir. Dolibarr'ın resmî dokümanı değildir. Dolibarr, Dolibarr Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/llx_bank.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>
