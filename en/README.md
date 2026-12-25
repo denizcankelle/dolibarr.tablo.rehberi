@@ -45,6 +45,8 @@ English reference for the database of the open source Dolibarr ERP and CRM (MySQ
 
 Search all programs together and compare their tables: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
 
+AI tools such as Claude can read table and field names straight from this guide: [AI connection (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md#english)
+
 ## Reading notes
 
 - **Table prefix:** your installation may use a prefix other than `llx_`. Type your own on the search page and the ready-made queries will use it.
