@@ -45,6 +45,8 @@ Açık kaynaklı Dolibarr ERP ve CRM programının veritabanı (MySQL, MariaDB) 
 
 Bütün programlarda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
 
+Claude gibi yapay zekâ araçları tablo ve alan adlarını doğrudan bu rehberden okuyabilir: [yapay zekâ bağlantısı (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md)
+
 ## Okuma notları
 
 - **Tablo ön eki:** kurulumunuzda `llx_` yerine başka bir ön ek olabilir. Arama sayfasına kendi ön ekinizi yazınca hazır sorgular ona göre değişir.
