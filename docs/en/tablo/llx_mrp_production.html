@@ -17,6 +17,7 @@
 <nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m11">Manufacturing</a></nav>
 <h1><code>llx_mrp_production</code> table</h1>
 <p>Material and output lines of a manufacturing order. Part of the Manufacturing module in the Dolibarr database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 2</a></p>
 <p class="not">Extra fields are in <code>llx_mrp_production_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
 <p>Primary key: <code>rowid</code></p>
 <h2>Fields</h2>
@@ -54,6 +55,8 @@
 <tr><td><code>fk_default_workstation</code></td><td><a href="llx_workstation_workstation.html"><code>llx_workstation_workstation</code></a></td><td>matches rowid</td></tr>
 <tr><td><code>fk_unit</code></td><td><a href="llx_c_units.html"><code>llx_c_units</code></a></td><td>matches rowid</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Open%20manufacturing%20orders">Open manufacturing orders</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/dolibarr-uretim-emirleri.html">Dolibarr: open manufacturing orders SQL query</a></li></ul>
 <p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/12-uretim.md#llx_mrp_production">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Based on the installation files of Dolibarr version 24. Tables vary by version and enabled modules. Not official Dolibarr documentation. Dolibarr is a trademark of the Dolibarr Foundation.</p>

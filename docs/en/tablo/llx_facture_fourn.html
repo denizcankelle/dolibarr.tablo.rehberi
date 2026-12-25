@@ -17,6 +17,7 @@
 <nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m6">Purchasing</a></nav>
 <h1><code>llx_facture_fourn</code> table</h1>
 <p>Vendor invoices. Part of the Purchasing module in the Dolibarr database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 4</a></p>
 <p class="not">Extra fields are in <code>llx_facture_fourn_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
 <p>Primary key: <code>rowid</code></p>
 <h2>Fields</h2>
@@ -99,6 +100,8 @@
 <tr><td><code>fk_transport_mode</code></td><td><a href="llx_c_transport_mode.html"><code>llx_c_transport_mode</code></a></td><td>matches rowid</td></tr>
 <tr><td><code>fk_multicurrency</code></td><td><a href="llx_multicurrency.html"><code>llx_multicurrency</code></a></td><td>matches rowid</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Payables">Payables</a></li><li><a href="../?g=sorgular&amp;q=VAT%20summary">VAT summary</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/dolibarr-kdv-ozeti.html">Dolibarr: VAT summary SQL query</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/dolibarr-tedarikci-borclari.html">Dolibarr: vendor payables SQL query</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="llx_societe_remise_except.html"><code>llx_societe_remise_except</code></a>, <a href="llx_prelevement.html"><code>llx_prelevement</code></a>, <a href="llx_prelevement_demande.html"><code>llx_prelevement_demande</code></a>, <a href="llx_facture_fourn_det.html"><code>llx_facture_fourn_det</code></a>, <a href="llx_paiementfourn_facturefourn.html"><code>llx_paiementfourn_facturefourn</code></a>, <a href="llx_categorie_supplier_invoice.html"><code>llx_categorie_supplier_invoice</code></a></p>
 <p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/07-satinalma.md#llx_facture_fourn">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

@@ -17,6 +17,7 @@
 <nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m2">Stock and Warehouses</a></nav>
 <h1><code>llx_entrepot</code> table</h1>
 <p>Warehouses. Part of the Stock and Warehouses module in the Dolibarr database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 2</a></p>
 <p class="not">Extra fields are in <code>llx_entrepot_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
 <p>Primary key: <code>rowid</code></p>
 <h2>Fields</h2>
@@ -53,6 +54,8 @@
 <tr><td><code>fk_barcode_type</code></td><td><a href="llx_c_barcode_type.html"><code>llx_c_barcode_type</code></a></td><td>matches rowid</td></tr>
 <tr><td><code>fk_user_author</code></td><td><a href="llx_user.html"><code>llx_user</code></a></td><td>matches rowid</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Stock%20on%20hand">Stock on hand</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/dolibarr-stok-miktari.html">Dolibarr: stock quantity SQL query</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="llx_societe.html"><code>llx_societe</code></a>, <a href="llx_product.html"><code>llx_product</code></a>, <a href="llx_product_stock.html"><code>llx_product_stock</code></a>, <a href="llx_product_warehouse_properties.html"><code>llx_product_warehouse_properties</code></a>, <a href="llx_stock_mouvement.html"><code>llx_stock_mouvement</code></a>, <a href="llx_stocktransfer_stocktransfer.html"><code>llx_stocktransfer_stocktransfer</code></a>, <a href="llx_stocktransfer_stocktransferline.html"><code>llx_stocktransfer_stocktransferline</code></a>, <a href="llx_inventory.html"><code>llx_inventory</code></a>, <a href="llx_inventorydet.html"><code>llx_inventorydet</code></a>, <a href="llx_propal.html"><code>llx_propal</code></a>, <a href="llx_commande.html"><code>llx_commande</code></a>, <a href="llx_expeditiondet.html"><code>llx_expeditiondet</code></a>, <a href="llx_expeditiondet_batch.html"><code>llx_expeditiondet_batch</code></a>, <a href="llx_facturedet.html"><code>llx_facturedet</code></a>, <a href="llx_receptiondet_batch.html"><code>llx_receptiondet_batch</code></a>, <a href="llx_bom_bom.html"><code>llx_bom_bom</code></a>, <a href="llx_mrp_mo.html"><code>llx_mrp_mo</code></a>, <a href="llx_mrp_production.html"><code>llx_mrp_production</code></a>, <a href="llx_user.html"><code>llx_user</code></a>, <a href="llx_categorie_warehouse.html"><code>llx_categorie_warehouse</code></a></p>
 <p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/03-stok.md#llx_entrepot">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

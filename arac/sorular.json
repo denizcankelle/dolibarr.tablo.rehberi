@@ -1,0 +1,13 @@
+[
+["dolibarr-acik-siparisler", "Dolibarr açık siparişler SQL sorgusu", "Dolibarr: open orders SQL query", ["llx_commande", "llx_commandedet", "llx_societe", "llx_product", "llx_expeditiondet"]],
+["dolibarr-aylik-satis", "Dolibarr aylık satış SQL sorgusu", "Dolibarr: monthly sales SQL query", ["llx_facture"]],
+["dolibarr-banka-bakiyeleri", "Dolibarr banka ve kasa bakiyesi SQL sorgusu", "Dolibarr: bank and cash balances SQL query", ["llx_bank_account", "llx_bank"]],
+["dolibarr-en-cok-satan-urunler", "Dolibarr en çok satan ürünler SQL sorgusu", "Dolibarr: best-selling products SQL query", ["llx_facturedet", "llx_facture", "llx_product"]],
+["dolibarr-hareketsiz-stok", "Dolibarr hareketsiz stok SQL sorgusu", "Dolibarr: slow-moving stock SQL query", ["llx_product", "llx_stock_mouvement"]],
+["dolibarr-kdv-ozeti", "Dolibarr KDV özeti SQL sorgusu", "Dolibarr: VAT summary SQL query", ["llx_facturedet", "llx_facture", "llx_facture_fourn_det", "llx_facture_fourn"]],
+["dolibarr-mizan", "Dolibarr mizan SQL sorgusu", "Dolibarr: trial balance SQL query", ["llx_accounting_bookkeeping"]],
+["dolibarr-musteri-acik-faturalari", "Dolibarr ödenmemiş müşteri faturaları SQL sorgusu", "Dolibarr: unpaid customer invoices SQL query", ["llx_societe", "llx_facture", "llx_societe_remise_except", "llx_paiement_facture"]],
+["dolibarr-stok-miktari", "Dolibarr stok miktarı SQL sorgusu", "Dolibarr: stock quantity SQL query", ["llx_product_stock", "llx_product", "llx_entrepot"]],
+["dolibarr-tedarikci-borclari", "Dolibarr tedarikçi borçları SQL sorgusu", "Dolibarr: vendor payables SQL query", ["llx_facture_fourn", "llx_societe", "llx_societe_remise_except", "llx_paiementfourn_facturefourn"]],
+["dolibarr-uretim-emirleri", "Dolibarr açık üretim emirleri SQL sorgusu", "Dolibarr: open manufacturing orders SQL query", ["llx_mrp_mo", "llx_product", "llx_mrp_production"]]
+]

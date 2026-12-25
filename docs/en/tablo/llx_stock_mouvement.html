@@ -17,6 +17,7 @@
 <nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m2">Stock and Warehouses</a></nav>
 <h1><code>llx_stock_mouvement</code> table</h1>
 <p>Stock movements. Part of the Stock and Warehouses module in the Dolibarr database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 2</a></p>
 <p class="not">Extra fields are in <code>llx_stock_mouvement_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
 <p>Primary key: <code>rowid</code></p>
 <h2>Fields</h2>
@@ -49,6 +50,8 @@
 <tr><td><code>fk_project</code></td><td><a href="llx_projet.html"><code>llx_projet</code></a></td><td>matches rowid</td></tr>
 <tr><td><code>fk_projet</code></td><td><a href="llx_projet.html"><code>llx_projet</code></a></td><td>matches rowid</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Slow%20moving%20stock">Slow-moving stock</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/dolibarr-hareketsiz-stok.html">Dolibarr: slow-moving stock SQL query</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="llx_inventorydet.html"><code>llx_inventorydet</code></a>, <a href="llx_mrp_production.html"><code>llx_mrp_production</code></a></p>
 <p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/03-stok.md#llx_stock_mouvement">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
