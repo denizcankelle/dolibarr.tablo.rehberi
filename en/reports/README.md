@@ -16,6 +16,15 @@
 | [Trial balance](10-mizan.sql) | Debit, credit and balance by account from the ledger |
 | [VAT summary](11-kdv-ozeti.sql) | Tax base and VAT by rate on sales and purchase invoices |
 | [Open manufacturing orders](12-uretim-emirleri.sql) | Planned and produced quantity |
+| [Shipments not invoiced](13-faturalanmamis-sevkiyatlar.sql) | Validated shipments without an invoice |
+| [Sales by sales representative](14-satis-temsilcisi-cirosu.sql) | Sales by the representative assigned to the customer |
+| [Open purchase orders](15-acik-satinalma-siparisleri.sql) | Supplier orders not fully received |
+| [Open proposals](16-acik-teklifler.sql) | Validated proposals waiting for an answer |
+| [Customer statement](17-musteri-ekstresi.sql) | Invoices and payments with a running balance |
+| [Expiring services](18-biten-hizmet-sozlesmeleri.sql) | Open contract lines near or past their end date |
+| [Project time](19-proje-zamani.sql) | Planned and spent hours by task |
+| [Expense reports](20-masraf-raporlari.sql) | Approved and paid expenses by employee |
+| [Open support tickets](21-acik-destek-talepleri.sql) | Tickets not closed yet and their age |
 
 ## Before you run them
 

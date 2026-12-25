@@ -37,8 +37,8 @@ English reference for the database of the open source Dolibarr ERP and CRM (MySQ
 
 - [List of all tables](https://denizcankelle.github.io/dolibarr.tablo.rehberi/en/tablolar.html): a separate page for each table
 - [Quick start: most used tables, basic concepts and codes](guide/tables.md)
-- [Ready-made reports](reports/README.md): customer ageing, payables, stock, low stock, open orders, sales, profit, bank, trial balance, VAT, manufacturing
-- [Table relations](guide/relations.md)
+- [Ready-made reports](reports/README.md): customer ageing, payables, stock, low stock, open orders, sales, profit, bank, trial balance, VAT, manufacturing, shipments not invoiced, sales representatives, proposals, customer statement, contracts, projects, expenses, support
+- [Table relations](guide/relations.md) ([view on the site](https://denizcankelle.github.io/erp.tablo.rehberi/en/sema/dolibarr.html))
 - [Common mistakes](guide/common-mistakes.md)
 - [Checking against your own system](../dogrulama/README.md) (in Turkish)
 - [Changelog](CHANGELOG.md)
