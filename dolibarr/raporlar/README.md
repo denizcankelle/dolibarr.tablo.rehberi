@@ -16,6 +16,15 @@
 | [Mizan](10-mizan.sql) | Muhasebe defterinden hesap bazında borç, alacak ve bakiye |
 | [KDV özeti](11-kdv-ozeti.sql) | Satış ve alış faturalarında oran bazında matrah ve KDV |
 | [Açık üretim emirleri](12-uretim-emirleri.sql) | Planlanan ve üretilen miktar |
+| [Faturalanmamış sevkiyatlar](13-faturalanmamis-sevkiyatlar.sql) | Onaylı ama faturalanmamış sevkiyatlar |
+| [Satış temsilcisi cirosu](14-satis-temsilcisi-cirosu.sql) | Müşteriye atanmış temsilci bazında satış |
+| [Açık satınalma siparişleri](15-acik-satinalma-siparisleri.sql) | Teslim alınması bitmemiş tedarikçi siparişleri |
+| [Açık teklifler](16-acik-teklifler.sql) | Onaylı ve cevap bekleyen teklifler |
+| [Müşteri ekstresi](17-musteri-ekstresi.sql) | Faturalar ve tahsilatlar, yürüyen bakiyeyle |
+| [Süresi biten hizmetler](18-biten-hizmet-sozlesmeleri.sql) | Bitiş tarihi yaklaşan veya geçen açık sözleşme satırları |
+| [Proje zamanı](19-proje-zamani.sql) | Görev bazında planlanan ve harcanan saat |
+| [Masraf raporları](20-masraf-raporlari.sql) | Çalışan bazında onaylanan ve ödenen masraflar |
+| [Açık destek talepleri](21-acik-destek-talepleri.sql) | Kapanmamış talepler ve bekleme süresi |
 
 ## Çalıştırmadan önce
 

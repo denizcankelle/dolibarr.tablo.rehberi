@@ -37,8 +37,8 @@ Açık kaynaklı Dolibarr ERP ve CRM programının veritabanı (MySQL, MariaDB) 
 
 - [Bütün tabloların listesi](https://denizcankelle.github.io/dolibarr.tablo.rehberi/tablolar.html): her tablo için ayrı sayfa
 - [Hızlı başlangıç: en çok kullanılan tablolar, temel kavramlar ve kodlar](dolibarr/tablolar.md)
-- [Hazır raporlar](dolibarr/raporlar/README.md): müşteri yaşlandırma, tedarikçi borçları, stok, kritik stok, açık siparişler, satış, kâr, banka, mizan, KDV, üretim
-- [Tablo ilişki şeması](dolibarr/iliski-semasi.md)
+- [Hazır raporlar](dolibarr/raporlar/README.md): müşteri yaşlandırma, tedarikçi borçları, stok, kritik stok, açık siparişler, satış, kâr, banka, mizan, KDV, üretim, faturalanmamış sevkiyat, satış temsilcisi, teklif, müşteri ekstresi, sözleşme, proje, masraf, destek
+- [Tablo ilişki şeması](dolibarr/iliski-semasi.md) ([sitede görün](https://denizcankelle.github.io/erp.tablo.rehberi/sema/dolibarr.html))
 - [Sık yapılan hatalar](dolibarr/sik-yapilan-hatalar.md)
 - [Kendi sisteminizle doğrulama](dogrulama/README.md)
 - [Sürüm ve değişiklikler](DEGISIKLIKLER.md)
