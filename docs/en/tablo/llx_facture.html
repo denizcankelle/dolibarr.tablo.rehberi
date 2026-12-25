@@ -17,6 +17,7 @@
 <nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m5">Customer Invoices</a></nav>
 <h1><code>llx_facture</code> table</h1>
 <p>Customer invoices. Part of the Customer Invoices module in the Dolibarr database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 10</a></p>
 <p class="not">Extra fields are in <code>llx_facture_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
 <p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>rowid</code></p>
@@ -114,6 +115,8 @@
 <tr><td><code>fk_transport_mode</code></td><td><a href="llx_c_transport_mode.html"><code>llx_c_transport_mode</code></a></td><td>matches rowid</td></tr>
 <tr><td><code>fk_multicurrency</code></td><td><a href="llx_multicurrency.html"><code>llx_multicurrency</code></a></td><td>matches rowid</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Customer%20ageing">Customer ageing</a></li><li><a href="../?g=sorgular&amp;q=Monthly%20sales">Monthly sales</a></li><li><a href="../?g=sorgular&amp;q=Best%20selling%20products">Best-selling products</a></li><li><a href="../?g=sorgular&amp;q=VAT%20summary">VAT summary</a></li><li><a href="../?g=sorgular&amp;q=Sales%20by%20sales%20representative">Sales by sales representative</a></li><li><a href="../?g=sorgular&amp;q=Customer%20statement">Customer statement</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/dolibarr-aylik-satis.html">Dolibarr: monthly sales SQL query</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/dolibarr-en-cok-satan-urunler.html">Dolibarr: best-selling products SQL query</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/dolibarr-kdv-ozeti.html">Dolibarr: VAT summary SQL query</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/dolibarr-musteri-acik-faturalari.html">Dolibarr: unpaid customer invoices SQL query</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="llx_societe_remise_except.html"><code>llx_societe_remise_except</code></a>, <a href="llx_facturedet.html"><code>llx_facturedet</code></a>, <a href="llx_paiement_facture.html"><code>llx_paiement_facture</code></a>, <a href="llx_prelevement.html"><code>llx_prelevement</code></a>, <a href="llx_prelevement_demande.html"><code>llx_prelevement_demande</code></a>, <a href="llx_prelevement_rejet.html"><code>llx_prelevement_rejet</code></a>, <a href="llx_facture_fourn.html"><code>llx_facture_fourn</code></a>, <a href="llx_expensereport_det.html"><code>llx_expensereport_det</code></a>, <a href="llx_eventorganization_conferenceorboothattendee.html"><code>llx_eventorganization_conferenceorboothattendee</code></a>, <a href="llx_categorie_invoice.html"><code>llx_categorie_invoice</code></a></p>
 <p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/06-satis-fatura.md#llx_facture">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

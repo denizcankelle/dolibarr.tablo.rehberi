@@ -17,6 +17,7 @@
 <nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m9">Taxes, Expenses and Loans</a></nav>
 <h1><code>llx_expensereport</code> table</h1>
 <p>Expense reports. Part of the Taxes, Expenses and Loans module in the Dolibarr database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not">Extra fields are in <code>llx_expensereport_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
 <p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>rowid</code></p>
@@ -80,6 +81,8 @@
 <tr><td><code>fk_bank_account</code></td><td><a href="llx_bank_account.html"><code>llx_bank_account</code></a></td><td>matches rowid</td></tr>
 <tr><td><code>fk_multicurrency</code></td><td><a href="llx_multicurrency.html"><code>llx_multicurrency</code></a></td><td>matches rowid</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Expense%20reports">Expense reports</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="llx_expensereport_det.html"><code>llx_expensereport_det</code></a>, <a href="llx_payment_expensereport.html"><code>llx_payment_expensereport</code></a>, <a href="llx_paymentexpensereport_expensereport.html"><code>llx_paymentexpensereport_expensereport</code></a></p>
 <p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/10-vergi-gider.md#llx_expensereport">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

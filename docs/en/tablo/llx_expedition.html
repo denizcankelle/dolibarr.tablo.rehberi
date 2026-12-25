@@ -17,6 +17,7 @@
 <nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m4">Shipping and Delivery</a></nav>
 <h1><code>llx_expedition</code> table</h1>
 <p>Shipments. Part of the Shipping and Delivery module in the Dolibarr database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not">Extra fields are in <code>llx_expedition_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
 <p>Primary key: <code>rowid</code></p>
 <h2>Fields</h2>
@@ -69,6 +70,8 @@
 <tr><td><code>fk_shipping_method</code></td><td><a href="llx_c_shipment_mode.html"><code>llx_c_shipment_mode</code></a></td><td>matches rowid</td></tr>
 <tr><td><code>fk_incoterms</code></td><td><a href="llx_c_incoterms.html"><code>llx_c_incoterms</code></a></td><td>matches rowid</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Shipments%20not%20invoiced">Shipments not invoiced</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="llx_expeditiondet.html"><code>llx_expeditiondet</code></a>, <a href="llx_expedition_package.html"><code>llx_expedition_package</code></a></p>
 <p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/05-sevkiyat.md#llx_expedition">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

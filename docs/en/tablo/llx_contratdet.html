@@ -17,6 +17,7 @@
 <nav><a href="../">Dolibarr Table Guide</a> / <a href="../tablolar.html#m3">Quotations and Sales Orders</a></nav>
 <h1><code>llx_contratdet</code> table</h1>
 <p>Contract lines. Part of the Quotations and Sales Orders module in the Dolibarr database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not">Extra fields are in <code>llx_contratdet_extrafields</code>; join with <code>fk_object = rowid</code>.</p>
 <p>Primary key: <code>rowid</code></p>
 <h2>Fields</h2>
@@ -80,6 +81,8 @@
 <tr><td><code>fk_unit</code></td><td><a href="llx_c_units.html"><code>llx_c_units</code></a></td><td>matches rowid</td></tr>
 <tr><td><code>fk_multicurrency</code></td><td><a href="llx_multicurrency.html"><code>llx_multicurrency</code></a></td><td>matches rowid</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Expiring%20services">Expiring services</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="llx_facturedet.html"><code>llx_facturedet</code></a>, <a href="llx_facturedet_rec.html"><code>llx_facturedet_rec</code></a></p>
 <p><a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/blob/main/en/modules/04-satis.md#llx_contratdet">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dolibarr.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
